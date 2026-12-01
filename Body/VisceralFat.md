@@ -51,7 +51,7 @@ exercise, and the **last gained**.
 |        7 | Chromium picolinate                                           | 200 to 400 µg                   | **With breakfast**                                 |
 |        8 | [Ceylon cinnamon](../Food/Spices/Cinnamon.md)                 | 1 to 6 g (½ to 2 tsp)           | **With meals** or in morning coffee                |
 |        9 | [Apple cider vinegar](../Food/Fermented/AppleCiderVinegar.md) | 1 or 2 tbsp in water            | **15–30 min before meals**                         |
-|       10 | Curcumin See [Turmeric](../Food/Spices/Turmeric.md).          | 500 to 1,000 mg (with piperine) | **With meals** (fat + black pepper for absorption) |
+|       10 | Curcumin (See [Turmeric](../Food/Spices/Turmeric.md))          | 500 to 1,000 mg (with piperine) | **With meals** (fat + black pepper for absorption) |
 |       11 | CoQ10                                                         | 200 mg                          | **With lunch or dinner** (fat-containing meal)     |
 
 **Quick-start stack (first 3):** 

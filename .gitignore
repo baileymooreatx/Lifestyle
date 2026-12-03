@@ -1,4 +1,7 @@
-/Lifestyle.iml
-/.idea/**/*
-/binary/**/*
+/.idea/
 /.venv/
+/AGENTS.md
+/binary/
+/Lifestyle.iml
+/requirements-dev.txt
+/scripts/

@@ -17,9 +17,9 @@
 
 # Fried Foods
 
-Fried foods are unhealthy for several interconnected reasons. Frying 
-transforms otherwise reasonable foods into calorie-dense, pro-inflammatory, 
-cholesterol-worsening items that carry measurable risks for heart disease, 
+Fried foods are unhealthy for several interconnected reasons. Frying
+transforms otherwise reasonable foods into calorie-dense, pro-inflammatory,
+cholesterol-worsening items that carry measurable risks for heart disease,
 diabetes, obesity, and possibly cancer.
 
 ## High Caloric Density

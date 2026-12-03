@@ -51,16 +51,16 @@ avocados derive most of their calories from **monounsaturated fats**.
 A single large avocado (approx. 201g) provides a dense concentration of
 essential nutrients:
 
-* **Healthy Fats:** Contains roughly 30g of fat, predominantly heart-healthy
+- **Healthy Fats:** Contains roughly 30g of fat, predominantly heart-healthy
   **monounsaturated fatty acids (MUFAs)** like oleic acid.
-* **Fiber:** One avocado delivers about **13g of fiber**, covering nearly half
+- **Fiber:** One avocado delivers about **13g of fiber**, covering nearly half
   the recommended daily intake for adults. This includes both soluble fiber
   (which slows digestion) and insoluble fiber (which adds bulk to stool).
-* **Vitamins:** It is an excellent source of **vitamin K** (30% DV), **Folate**
+- **Vitamins:** It is an excellent source of **vitamin K** (30% DV), **Folate**
   (40% DV), **vitamin C** (20% DV), **vitamin E**, and B-vitamins like B6.
-* **Minerals:** Avocados provide significant amounts of **Potassium** (nearly
+- **Minerals:** Avocados provide significant amounts of **Potassium** (nearly
   30% DV, more than bananas), **Magnesium**, and copper.
-* **Antioxidants:** Rich in carotenoids like **lutein** and **zeaxanthin**,
+- **Antioxidants:** Rich in carotenoids like **lutein** and **zeaxanthin**,
   which are critical for eye and brain health.
 
 ## Heart Health and Cholesterol Management
@@ -86,11 +86,11 @@ contain almost no digestible carbohydrates or natural sugars.
 Avocados are unique among fruits because they have an **effective Glycemic
 Index (GI) of zero**.
 
-* **Net Carbohydrates:** A half avocado contains roughly 9g of total
+- **Net Carbohydrates:** A half avocado contains roughly 9g of total
   carbohydrates, but about 7g is **fiber**. This leaves only ~2g of net
   (digestible) carbs, which is insufficient to trigger a measurable blood
   glucose spike.
-* **Glycemic Load:** The glycemic load is **< 1**, considered negligible.
+- **Glycemic Load:** The glycemic load is **< 1**, considered negligible.
   Standard testing protocols often cannot assign a GI value to avocados because
   one would need to eat approximately 28 avocados to reach the 50g of available
   carbohydrate threshold required for testing.
@@ -110,9 +110,9 @@ to a meal can reduce the overall glycemic response by **20% to 40%**.
 
 Regular consumption is linked to better insulin function. The monounsaturated
 fats (specifically oleic acid) and antioxidants in avocados help reduce
-inflammation and oxidative stress, which are key drivers of 
-[insulin resistance](../../Body/InsulinResistance.md). Studies suggest that diets rich 
-in these healthy fats can lower fasting blood glucose and improve the body's 
+inflammation and oxidative stress, which are key drivers of
+[insulin resistance](../../Body/InsulinResistance.md). Studies suggest that diets rich
+in these healthy fats can lower fasting blood glucose and improve the body's
 ability to utilize insulin effectively.
 
 #### Enhancing Satiety
@@ -127,11 +127,11 @@ snacks.
 For individuals managing diabetes or prediabetes, avocados are considered a
 **"free food"** or highly beneficial addition.
 
-* **No Spikes:** They do not cause the sharp glucose elevations associated with
+- **No Spikes:** They do not cause the sharp glucose elevations associated with
   high-carb fruits like bananas or mangoes.
-* **Meal Buffer:** Pairing avocado with high-carb foods (e.g., toast, rice, or
+- **Meal Buffer:** Pairing avocado with high-carb foods (e.g., toast, rice, or
   pasta) acts as a buffer, flattening the glucose curve of the entire meal.
-* **Long-term Control:** Observational studies have associated regular avocado
+- **Long-term Control:** Observational studies have associated regular avocado
   consumption with lower **HbA1c levels** (a marker of long-term blood sugar
   control) and a reduced risk of developing type 2 diabetes.
 
@@ -150,8 +150,8 @@ strengthens immune function and reduces systemic inflammation.
 Avocados are one of the few dietary sources of **lutein** and **zeaxanthin**.
 These antioxidants accumulate in the brain and eyes, helping to:
 
-* Improve cognitive function and memory in older adults.
-* Protect eyes from harmful UV rays and reduce the risk of age-related macular
+- Improve cognitive function and memory in older adults.
+- Protect eyes from harmful UV rays and reduce the risk of age-related macular
   degeneration and cataracts.
 
 ## Pregnancy and Bone Health
@@ -171,9 +171,9 @@ absorbed by the body.
 Adding avocado to meals can increase the absorption of these nutrients
 significantly.
 
-* Adding avocado to salsa or salad can increase carotenoid absorption (such as
+- Adding avocado to salsa or salad can increase carotenoid absorption (such as
   beta-carotene and lycopene) by **2 to 15 times**.
-* This makes avocados an ideal companion for vegetable-heavy meals, ensuring you
+- This makes avocados an ideal companion for vegetable-heavy meals, ensuring you
   maximize the nutritional value of your diet.
 
 ## Medication Interactions
@@ -188,14 +188,14 @@ for those on certain heart, blood pressure, and psychiatric medications.
 The most documented interaction involves **warfarin**, an anticoagulant that
 works by inhibiting vitamin K.
 
-* **The Interaction:** Avocados contain moderate amounts of **vitamin K** (
+- **The Interaction:** Avocados contain moderate amounts of **vitamin K** (
   approx. 21 mcg per 100g). Consuming large or inconsistent amounts of avocado
   can counteract warfarin's effect, lowering your INR (International Normalized
   Ratio) and increasing the risk of blood clots.
-* **Management:** You do not need to avoid avocados entirely, but you must keep
+- **Management:** You do not need to avoid avocados entirely, but you must keep
   your intake **consistent** (e.g., the same amount every week) so your doctor
   can adjust your dosage accordingly.
-* **Note:** This interaction does **not** apply to newer direct oral
+- **Note:** This interaction does **not** apply to newer direct oral
   anticoagulants (DOACs) like apixaban (Eliquis) or rivaroxaban (Xarelto), which
   are not affected by dietary vitamin K.
 
@@ -204,18 +204,18 @@ works by inhibiting vitamin K.
 Individuals taking **ACE inhibitors** or **ARBs** face a risk of
 **hyperkalemia** (dangerously high potassium levels).
 
-* **The Interaction:** These medications cause the kidneys to retain potassium.
+- **The Interaction:** These medications cause the kidneys to retain potassium.
   Since avocados are very high in potassium (more than bananas), combining them
   can lead to excessive potassium buildup, potentially causing irregular heart
   rhythms or muscle weakness.
-* **Management:** Patients with kidney issues or those on these drugs should
+- **Management:** Patients with kidney issues or those on these drugs should
   limit portion sizes and monitor their blood potassium levels regularly.  
 
 **ACE inhibitors** (Angiotensin-Converting Enzyme inhibitor) and **ARBs** (
 Angiotensin II Receptor Blockers) are two classes of prescription medications
 primarily used to treat **high blood pressure (hypertension)**, **heart
 failure**, and **kidney disease** (especially in diabetics). Both work by
-relaxing blood vessels to lower blood pressure, but they target different 
+relaxing blood vessels to lower blood pressure, but they target different
 steps in the body's renin-angiotensin-aldosterone system (RAAS).
 
 #### Angiotensin-Converting Enzyme (ACE) Inhibitors
@@ -225,15 +225,15 @@ ACE inhibitors prevent the conversion of **angiotensin I** (inactive) into *
 this enzyme, they reduce vasoconstriction and lower blood volume by decreasing
 aldosterone secretion.
 
-* **Common Medications:** All end in **"-pril"**.
-    * Lisinopril (Zestril, Prinivil)
-    * Enalapril (Vasotec)
-    * Ramipril (Altace)
-    * Benazepril (Lotensin)
-    * Captopril (Capoten)
-* **Key Side Effects:** Because they also prevent the breakdown of
+- **Common Medications:** All end in **"-pril"**.
+  - Lisinopril (Zestril, Prinivil)
+  - Enalapril (Vasotec)
+  - Ramipril (Altace)
+  - Benazepril (Lotensin)
+  - Captopril (Capoten)
+- **Key Side Effects:** Because they also prevent the breakdown of
   **bradykinin** (a substance that dilates vessels), they frequently cause a
-  **persistent dry cough** (up to 20% of users) and carry a higher risk of 
+  **persistent dry cough** (up to 20% of users) and carry a higher risk of
   **angioedema** (swelling of the face/lips).
 
 #### Angiotensin II Receptor Blockers (ARBs)  
@@ -243,13 +243,13 @@ angiotensin II from binding** to its receptors on blood vessels and the adrenal
 glands. This prevents the hormone from exerting its constricting effects,
 achieving a similar result to ACE inhibitors but via a different mechanism.
 
-* **Common Medications:** All end in **"-sartan"**.
-    * Losartan (Cozaar)
-    * Valsartan (Diovan)
-    * Telmisartan (Micardis)
-    * Irbesartan (Avapro)
-    * Candesartan (Atacand)
-* **Key Side Effects:** ARBs generally do **not** affect bradykinin levels, so
+- **Common Medications:** All end in **"-sartan"**.
+  - Losartan (Cozaar)
+  - Valsartan (Diovan)
+  - Telmisartan (Micardis)
+  - Irbesartan (Avapro)
+  - Candesartan (Atacand)
+- **Key Side Effects:** ARBs generally do **not** affect bradykinin levels, so
   they rarely cause a cough or angioedema. They are often prescribed as an
   alternative for patients who cannot tolerate ACE inhibitors due to these
   specific side effects.
@@ -271,29 +271,29 @@ For those taking **Monoamine Oxidase Inhibitors (MAOIs)** (e.g.,
 tranylcypromine, phenelzine) for depression or Parkinson’s disease, avocados can
 be dangerous.
 
-* **The Interaction:** Avocados (especially if overripe) contain **tyramine**,
+- **The Interaction:** Avocados (especially if overripe) contain **tyramine**,
   an amino acid that MAOIs prevent the body from breaking down. High tyramine
   levels can trigger a **hypertensive crisis** (a sudden, severe spike in blood
   pressure).
-* **Management:** Many clinicians recommend avoiding avocados entirely while on
+- **Management:** Many clinicians recommend avoiding avocados entirely while on
   MAOIs.
 
 ### Diabetes Medications (Specific Extracts Only)
 
-* **Whole Fruit:** Eating fresh avocado is generally safe and beneficial for
+- **Whole Fruit:** Eating fresh avocado is generally safe and beneficial for
   those on diabetes meds like metformin or insulin, as it helps stabilize blood
   sugar.
-* **Avocado Sugar Extract:** Caution is required with **supplements** containing
+- **Avocado Sugar Extract:** Caution is required with **supplements** containing
   avocado sugar extract (persenose A). Studies suggest this specific extract can
   **increase blood sugar levels**, potentially interfering with the
   effectiveness of diabetes medications and requiring dosage adjustments.
 
 ### Absorption Issues (High Fiber & Fat)
 
-* **Thyroid Meds:** The high fiber content may delay the absorption of
+- **Thyroid Meds:** The high fiber content may delay the absorption of
   levothyroxine if taken simultaneously. It is best to take thyroid medication
   on an empty stomach and wait before eating high-fiber foods.
-* **Fat-Soluble Drugs:** The high fat content can increase the absorption of
+- **Fat-Soluble Drugs:** The high fat content can increase the absorption of
   certain fat-soluble drugs (like some antifungals), potentially increasing
   their potency or side effects.
 
@@ -305,13 +305,13 @@ dietary changes if you are on prescription medication.*
 Avocados are versatile and can be consumed without cooking. Common methods
 include:
 
-* **Toast:** Mashed on whole-grain toast with salt and pepper.
-* **Salads:** Sliced or diced to add creaminess and healthy fats.
-* **Smoothies:** Blended to create a rich, creamy texture without altering the
+- **Toast:** Mashed on whole-grain toast with salt and pepper.
+- **Salads:** Sliced or diced to add creaminess and healthy fats.
+- **Smoothies:** Blended to create a rich, creamy texture without altering the
   flavor significantly.
-* **Substitution:** Used as a substitute for butter or oil in baking to reduce
+- **Substitution:** Used as a substitute for butter or oil in baking to reduce
   saturated fat content.
-* **Guacamole:** Mashed with lime, onions, and tomatoes for a nutrient-dense
+- **Guacamole:** Mashed with lime, onions, and tomatoes for a nutrient-dense
   dip.
 
 While highly beneficial, moderation is key due to their calorie content (approx.
@@ -320,7 +320,7 @@ recommended to reap the health benefits without excessive calorie intake.
 
 ## Selecting a Ripe Avocado
 
-To pick a perfectly ripe avocado, rely on **color**, **firmness**, and the 
+To pick a perfectly ripe avocado, rely on **color**, **firmness**, and the
 **stem test** rather than just appearance.
 
 ### Check the Color
@@ -328,9 +328,9 @@ To pick a perfectly ripe avocado, rely on **color**, **firmness**, and the
 Look at the skin color to narrow down your choices, but don't rely on it alone
 as varieties differ:
 
-* **Hass Avocados** (the most common variety with bumpy skin): Change from
+- **Hass Avocados** (the most common variety with bumpy skin): Change from
   **green** (unripe) to **dark purple or nearly black** (ripe).
-* **Green-Skin Varieties** (e.g., Fuerte, Zutano): Remain green even when ripe,
+- **Green-Skin Varieties** (e.g., Fuerte, Zutano): Remain green even when ripe,
   so you must rely heavily on touch for these.
 
 ### The Gentle Squeeze Test
@@ -338,11 +338,11 @@ as varieties differ:
 This is the most reliable method. Hold the avocado in your palm (not just your
 fingertips, to avoid bruising) and squeeze gently:
 
-* **Unripe:** Feels rock hard and does not yield to pressure. These need 4–7
+- **Unripe:** Feels rock hard and does not yield to pressure. These need 4–7
   days to ripen at room temperature.
-* **Ripe:** Yields to **gentle pressure**, feeling slightly soft but not mushy.
+- **Ripe:** Yields to **gentle pressure**, feeling slightly soft but not mushy.
   It should feel like pressing the tip of your nose.
-* **Overripe:** Feels very soft, mushy, or sunken. The skin may feel loose or
+- **Overripe:** Feels very soft, mushy, or sunken. The skin may feel loose or
   shriveled.
 
 ### The Stem Trick
@@ -350,10 +350,10 @@ fingertips, to avoid bruising) and squeeze gently:
 If the avocado feels right, but you want to be sure, pop off the small dry stem
 cap at the top.
 
-* **Green underneath:** The avocado is **perfectly ripe** and ready to eat.
-* **Brown underneath:** The avocado is likely **overripe** or has brown spots
+- **Green underneath:** The avocado is **perfectly ripe** and ready to eat.
+- **Brown underneath:** The avocado is likely **overripe** or has brown spots
   inside.
-* **Difficult to remove / White underneath:** The avocado is **unripe**.
+- **Difficult to remove / White underneath:** The avocado is **unripe**.
 
 ### Quick Selection Guide
 
@@ -378,10 +378,10 @@ whether they have been cut.
 Store firm, unripe avocados **on the counter at room temperature**, away from
 direct sunlight.
 
-* **To Speed Up Ripening:** Place them in a **paper bag** with an
+- **To Speed Up Ripening:** Place them in a **paper bag** with an
   ethylene-producing fruit like a **banana** or **apple**. This traps the
   ethylene gas they naturally emit, ripening them in 1–2 days.
-* **To Slow Down Ripening:** If you need to delay ripening for a few days, you
+- **To Slow Down Ripening:** If you need to delay ripening for a few days, you
   can store firm, uncut avocados in the refrigerator, though this may slightly
   alter the texture.
 
@@ -389,8 +389,8 @@ direct sunlight.
 
 Once an avocado yields to gentle pressure, it is ripe.
 
-* **Immediate Use:** Eat within 1–2 days if left on the counter.
-* **Extended Storage:** Place the whole, uncut avocado in the **refrigerator**.
+- **Immediate Use:** Eat within 1–2 days if left on the counter.
+- **Extended Storage:** Place the whole, uncut avocado in the **refrigerator**.
   The cold temperature halts the ripening process, keeping it perfectly ripe for
   **3–5 days** (sometimes up to a week).
 
@@ -436,6 +436,6 @@ also exhibits a sour smell, slimy texture, or mold, which indicate spoilage.
 For storage up to **4–6 months**, freezing is the only option, though the
 texture will become softer (best for smoothies or guacamole).
 
-* **Method:** Mash the avocado with a little **lemon juice** (to prevent
+- **Method:** Mash the avocado with a little **lemon juice** (to prevent
   browning) and store in an airtight freezer bag or container. You can also
   freeze halves, but they may discolor more easily.

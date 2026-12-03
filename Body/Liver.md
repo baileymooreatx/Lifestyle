@@ -37,7 +37,7 @@ major categories.
   needed to maintain stable blood sugar
 - **Lipid:** Synthesizes cholesterol, converts dietary fats into triglycerides,
   and produces lipoproteins to transport fats
-- **Protein/Amino acid:** Regulates blood amino acid levels; converts toxic 
+- **Protein/Amino acid:** Regulates blood amino acid levels; converts toxic
   **ammonia** (a byproduct of protein breakdown) into **urea** for excretion —
   the process whose failure causes the hepatic encephalopathy discussed earlier
 
@@ -45,9 +45,9 @@ major categories.
 
 - Filters **~1.5 liters of blood per minute** through its dual blood supply
   (hepatic artery and portal vein)
-- Metabolizes **drugs, [alcohol](../Avoid/Alcohol.md)**, and environmental toxins 
-  via **Phase I** (oxidation by cytochrome P450 enzymes) and **Phase II** 
-  (conjugation) reactions, making them water-soluble for excretion in urine or 
+- Metabolizes **drugs, [alcohol](../Avoid/Alcohol.md)**, and environmental toxins
+  via **Phase I** (oxidation by cytochrome P450 enzymes) and **Phase II**
+  (conjugation) reactions, making them water-soluble for excretion in urine or
   bile
 - Inactivates excess hormones (estrogen, aldosterone, thyroid hormones)
 
@@ -61,7 +61,7 @@ major categories.
 
 ## Protein Synthesis
 
-- Manufactures **albumin** (maintains blood volume/osmotic pressure) and 
+- Manufactures **albumin** (maintains blood volume/osmotic pressure) and
   **clotting factors** (fibrinogen, prothrombin, factors V, VII, VIII, X, XI,
   XII) — deficiency leads to easy bruising and bleeding
 
@@ -154,14 +154,14 @@ partially reversible if caught before it progresses to cirrhosis.
 
 1. [Cruciferous vegetables](https://en.wikipedia.org/wiki/Cruciferous_vegetables)
    are high in sulforaphane.  
-2. [Garlic](../Food/Vegetables/Garlic.md) is antibacterial, antifungal, antiviral and 
+2. [Garlic](../Food/Vegetables/Garlic.md) is antibacterial, antifungal, antiviral and
    anti-inflammatory.
-3. [Turmeric](../Food/Spices/Turmeric.md) is high in curcumin which is a very 
+3. [Turmeric](../Food/Spices/Turmeric.md) is high in curcumin which is a very
    powerful anti-inflammatory. Detoxifies heavy metals.
-4. [Beets](../Supplements/BeetrootPowder.md) protect the liver and help 
+4. [Beets](../Supplements/BeetrootPowder.md) protect the liver and help
    release bile salts.
 5. [Mushrooms](../Food/Vegetables/Mushroom.md) are high in glutathione.
-6. [Avocados](../Food/Vegetables/Avocado.md) are anti-inflammatory and high in 
+6. [Avocados](../Food/Vegetables/Avocado.md) are anti-inflammatory and high in
    glutathione.
 7. [Extra virgin olive oil](../Food/Fats/ExtraVirginOliveOil.md) is full of
    polyphenols and anti-inflammatory
@@ -177,7 +177,7 @@ partially reversible if caught before it progresses to cirrhosis.
 7. [Kefir](../Food/Fermented/Kefir.md) contains both friendly bacteria and yeast
 8. [Walnuts](../Food/Nuts/Walnut.md)  
 9. Chocolate chips (sugarless)  
-10. Herbs   
+10. Herbs  
     - Thyme  
     - Sage  
     - Oregano  
@@ -202,10 +202,10 @@ partially reversible if caught before it progresses to cirrhosis.
 ### Key Dietary Strategies
 
 [This video](https://www.youtube.com/watch?v=EthLKTthXr0) by
-*[Dr. Leonid Kim](https://www.youtube.com/@LeonidKimMD)* provides an 
-evidence-based protocol for naturally and rapidly reversing **fatty liver 
-disease**. Dr. Kim explains that while weight loss is the standard medical 
-advice, more specific, actionable dietary changes can lead to improvements in 
+*[Dr. Leonid Kim](https://www.youtube.com/@LeonidKimMD)* provides an
+evidence-based protocol for naturally and rapidly reversing **fatty liver
+disease**. Dr. Kim explains that while weight loss is the standard medical
+advice, more specific, actionable dietary changes can lead to improvements in
 just days or weeks.
 
 - **Eliminate Fructose:** The most critical step is restricting fructose,
@@ -227,8 +227,8 @@ just days or weeks.
 
 ### Lifestyle Tips
 
-- **Avoid Alcohol:** [Alcohol](../Avoid/Alcohol.md) directly worsens liver fat 
-  accumulation and increases the risk of disease progression, including fibrosis 
+- **Avoid Alcohol:** [Alcohol](../Avoid/Alcohol.md) directly worsens liver fat
+  accumulation and increases the risk of disease progression, including fibrosis
   and cancer.
 - **Coffee Consumption:** There is some evidence suggesting
   [coffee](../Food/Drinks/Coffee.md) may have a **protective effect** against liver
@@ -244,7 +244,7 @@ just days or weeks.
    - Helps remedy metabolic dysfunction
    - Stimulates glucose uptake through GLUT4 transporters in muscle and fat
      cells
-   - Regulates [AMPK](https://en.wikipedia.org/wiki/AMP-activated_protein_kinase) 
+   - Regulates [AMPK](https://en.wikipedia.org/wiki/AMP-activated_protein_kinase)
      pathway, like Metformin does
    - Regulates gene expression of glucose transporters in the pancreas which
      stimulates natural insulin secretion
@@ -290,7 +290,7 @@ From [Beverages to Reverse Fatty Liver](https://www.youtube.com/watch?v=zZAvjULZ
 Dr. Berg's list of [foods that are toxic to the liver](https://www.youtube.com/watch?v=1B98PDEe4vU)
 
 1. **Soy Protein Isolates** are chemically isolated from soy using hexane, a
-   solvent that is neurotoxic. Soy is GMO and contaminated with 
+   solvent that is neurotoxic. Soy is GMO and contaminated with
    [glyphosate](https://en.wikipedia.org/wiki/Roundup_(herbicide))
 2. **Fructose** can only be metabolized by the liver. Commonly sourced from GMO
    crops treated with glyphosate.

@@ -44,7 +44,7 @@ Creatine is one of the most extensively researched supplements, proven to
 enhance **high-intensity exercise performance**, **increase muscle mass**, and
 support **brain health**. While popular among athletes, emerging evidence
 suggests significant benefits for older adults, vegetarians, and clinical
-populations. Creatine improves body composition even 
+populations. Creatine improves body composition even
 [without exercise](https://pubmed.ncbi.nlm.nih.gov/42578920/).
 
 ## Why Creatine Matters After 40
@@ -124,7 +124,7 @@ enhancing overall physical function and quality of life.
 
 Since dietary creatine is found primarily in red meat and fish, vegetarians and
 vegans often have lower baseline stores. Supplementation in these groups can
-lead to more dramatic improvements in both **physical performance** and 
+lead to more dramatic improvements in both **physical performance** and
 -*cognitive function** compared to omnivores, effectively restoring optimal
 levels.
 
@@ -168,20 +168,20 @@ studies lasting up to five years showing no adverse effects.
   bloating, or digestive discomfort if taken in excessive amounts without enough
   water.
 - **Contraindications:** Individuals with pre-existing **kidney disease** or
-  **bipolar disorder** should consult a healthcare provider before use. 
+  **bipolar disorder** should consult a healthcare provider before use.
   Combining high doses of creatine with caffeine may diminish its performance
   benefits or cause discomfort.
 
-[This video](https://www.youtube.com/watch?v=G-NmkPy2g6w), presented by Ben 
-Azadi, argues that for individuals over 40, creatine is a vital tool for 
+[This video](https://www.youtube.com/watch?v=G-NmkPy2g6w), presented by Ben
+Azadi, argues that for individuals over 40, creatine is a vital tool for
 -*cellular energy** and **metabolic health**.
 
 ### Poor Absorption
 
 The video emphasizes that many people "waste" their creatine because it never
-effectively enters the muscle cell. The transport mechanism for creatine is 
--*sodium-dependent**. Taking *creatine* with plain water, on an empty stomach, 
-or while dehydrated often prevents proper absorption, leading to it being 
+effectively enters the muscle cell. The transport mechanism for creatine is
+-*sodium-dependent**. Taking *creatine* with plain water, on an empty stomach,
+or while dehydrated often prevents proper absorption, leading to it being
 excreted.
 
 ### Protocol for Effective Results  
@@ -189,9 +189,9 @@ excreted.
 To maximize absorption, *Ben Azadi* recommends the following routine.
 
 1. **Consistency:** Take **5 grams daily**; do not cycle or skip days.
-2. **Pairing:** Consume with a meal (containing protein and some carbs) to 
+2. **Pairing:** Consume with a meal (containing protein and some carbs) to
    trigger a healthy insulin response, which aids transport.
-3. **Hydration:** Always prioritize hydration and ensure adequate 
+3. **Hydration:** Always prioritize hydration and ensure adequate
    **sodium/electrolyte intake** before or during consumption.
 4. **Post-Workout:** If you have just performed an intense workout or used a
    sauna, **rehydrate first** before taking creatine.
@@ -239,7 +239,7 @@ Stacking creatine with **beta-alanine** is considered one of the most effective
 combinations for performance.
 
 - **Complementary Mechanisms:** Creatine fuels explosive, short-duration
-  efforts (0 to 10 seconds) by regenerating ATP. Beta-alanine buffers acid to 
+  efforts (0 to 10 seconds) by regenerating ATP. Beta-alanine buffers acid to
   delay fatigue in efforts lasting 1 to 4 minutes.
 - **Combined Effect:** Research indicates that taking both together leads to
   greater improvements in strength, lean mass, and exercise capacity than taking
@@ -247,7 +247,7 @@ combinations for performance.
 
 ### Carbohydrates
 
-Consuming creatine with **carbohydrates** (e.g., a meal) can accelerate muscle 
+Consuming creatine with **carbohydrates** (e.g., a meal) can accelerate muscle
 saturation.
 
 - **Insulin Spike:** Carbs trigger an insulin release, which acts as a "shuttle"
@@ -308,7 +308,7 @@ should still be avoided to ensure maximum shelf life.
 Once creatine is dissolved in liquid, the degradation clock speeds up
 dramatically.
 
-- **Mix Fresh:** Always mix creatine with water or protein shakes **immediately 
+- **Mix Fresh:** Always mix creatine with water or protein shakes **immediately
   before drinking**.
 - **Don't Pre-Mix:** Avoid mixing large batches for later use. In solution,
   creatine begins converting to creatinine within hours, especially in acidic

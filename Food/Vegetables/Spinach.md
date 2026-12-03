@@ -56,9 +56,9 @@
 
 # Spinach
 
-Spinach is a nutrient-dense [superfood](../Superfood.md) that offers a wide 
-array of health benefits due to its rich profile of vitamins, minerals, 
-antioxidants, and fiber. Despite being extremely low in calories, it provides 
+Spinach is a nutrient-dense [superfood](../Superfood.md) that offers a wide
+array of health benefits due to its rich profile of vitamins, minerals,
+antioxidants, and fiber. Despite being extremely low in calories, it provides
 significant amounts of essential nutrients that support overall health.  
 
 ## Nutritional Profile
@@ -80,11 +80,11 @@ several critical nutrients:
 
 - **Vitamin K**: ~145 mcg (**121% DV**) – Essential for blood clotting and bone
   health.  
-- **Vitamin A**: ~141 mcg RAE (**56% DV**) – Supports vision, immune function, 
+- **Vitamin A**: ~141 mcg RAE (**56% DV**) – Supports vision, immune function,
   and skin health.  
-- **Folate (Vitamin B9)**: ~58 mcg (**15% DV**) – Essential for DNA synthesis 
+- **Folate (Vitamin B9)**: ~58 mcg (**15% DV**) – Essential for DNA synthesis
   and cell division.  
-- **Vitamin C**: ~8.4 mg (**14% DV**) – An antioxidant that boosts immunity and 
+- **Vitamin C**: ~8.4 mg (**14% DV**) – An antioxidant that boosts immunity and
   aids collagen production.  
 - **Manganese**: ~0.3 mg (**12% DV**) – Important for metabolism and bone
   formation.
@@ -98,7 +98,7 @@ Spinach is also rich in other nutrients.
 
 ### Notable Compounds
 
-Raw spinach is also rich in antioxidants like **lutein** and **zeaxanthin** 
+Raw spinach is also rich in antioxidants like **lutein** and **zeaxanthin**
 (approx. 3.6 mg per cup), which are critical for eye health, and contains
 nitrates that may support cardiovascular function. While it provides iron and
 calcium, the presence of oxalates in raw spinach can slightly inhibit the
@@ -199,7 +199,7 @@ uptake of specific vitamins:
 
 - **Vitamins A, E, and K**: These essential vitamins require fat to dissolve and
   be transported across the intestinal wall. Studies indicate that consuming
-  spinach with fat can increase the absorption of these vitamins by 
+  spinach with fat can increase the absorption of these vitamins by
   **several-fold** compared to eating it fat-free.
 - **Vitamin K**: Critical for bone health and blood clotting, vitamin K
   absorption is negligible without fat. Even a small amount of oil can ensure
@@ -224,13 +224,13 @@ You do not need large amounts of fat to see benefits; moderation is key.
 - **Quantity**: As little as **1/2 to 1 teaspoon** of oil per serving is often
   sufficient to trigger maximal absorption.
 - **Best Sources**:
-    - **Extra Virgin Olive Oil**: Rich in monounsaturated fats and polyphenols,
-      it pairs perfectly with sautéed spinach.
-    - **Avocado**: Provides healthy fats and fiber, excellent in raw salads.
-    - **Nuts and Seeds**: Walnuts, almonds, or sesame seeds add texture and
-      healthy fats.
-    - **[Egg](../Protein/Egg.md) Yolks**: The natural fat in eggs makes them
-      an excellent vehicle for spinach absorption (e.g., in omelets or quiches).
+  - **Extra Virgin Olive Oil**: Rich in monounsaturated fats and polyphenols,
+    it pairs perfectly with sautéed spinach.
+  - **Avocado**: Provides healthy fats and fiber, excellent in raw salads.
+  - **Nuts and Seeds**: Walnuts, almonds, or sesame seeds add texture and
+    healthy fats.
+  - **[Egg](../Protein/Egg.md) Yolks**: The natural fat in eggs makes them
+    an excellent vehicle for spinach absorption (e.g., in omelets or quiches).
 
 ### Practical Application
 
@@ -396,7 +396,7 @@ most contaminated produce item.
 
 ### Unmatched Pesticide Reduction
 
-According to the 2026 Environmental Working Group (EWG) ["Dirty Dozen"](../Produce.md) 
+According to the 2026 Environmental Working Group (EWG) ["Dirty Dozen"](../Produce.md)
 list, spinach holds the **top spot** for the second consecutive year.
 
 - **High Contamination**: Nearly **96%** of conventional spinach samples test
@@ -465,14 +465,14 @@ reaction.
 The formation of nitrites and nitrosamines presents specific physiological
 dangers:
 
-* **Carcinogenic Potential**: Long-term exposure to nitrosamines is linked to an
+- **Carcinogenic Potential**: Long-term exposure to nitrosamines is linked to an
   increased risk of various cancers and liver damage, including cirrhosis.
-* **Oxygen Transport Interference**: Nitrites can interfere with the blood's
+- **Oxygen Transport Interference**: Nitrites can interfere with the blood's
   ability to carry oxygen by converting hemoglobin into methemoglobin. This
   condition, known as **"Blue Baby Syndrome,"** is particularly dangerous for
   infants and young children, whose systems are more sensitive to these
   compounds.
-* **Cumulative Toxicity**: While the body can handle small amounts of nitrites,
+- **Cumulative Toxicity**: While the body can handle small amounts of nitrites,
   regular consumption of reheated spinach can lead to a buildup of these
   compounds, increasing the likelihood of adverse health effects over time.
 
@@ -485,9 +485,9 @@ conversion of nitrates to nitrites.
 
 **Critical timeframes:**
 
-* A critical level of nitrites can develop after just a **few hours** at room
+- A critical level of nitrites can develop after just a **few hours** at room
   temperature.
-* Rapid cooling and refrigeration within **two hours** of cooking significantly
+- Rapid cooling and refrigeration within **two hours** of cooking significantly
   slow this bacterial activity.
 
 Improper storage creates a "ticking time bomb" where the nitrite levels rise
@@ -501,12 +501,12 @@ Beyond the formation of harmful compounds, reheating spinach drastically reduces
 its nutritional value. Spinach is prized for its high content of **vitamin C**,
 folate, and other heat-sensitive nutrients.
 
-* **Vitamin C Loss**: This unstable vitamin begins to degrade as soon as the
+- **Vitamin C Loss**: This unstable vitamin begins to degrade as soon as the
   spinach is cut and is rapidly destroyed by heat. Reheating can eliminate a
   significant portion of the remaining vitamin C.
-* **Folate Reduction**: Essential for DNA synthesis, folate levels also drop
+- **Folate Reduction**: Essential for DNA synthesis, folate levels also drop
   considerably upon reheating.
-* **Texture and Flavor**: The cellular structure of the leaves breaks down,
+- **Texture and Flavor**: The cellular structure of the leaves breaks down,
   resulting in a soggy, unappetizing texture and a loss of fresh flavor, often
   described as a "sad, wilted mess."
 
@@ -531,8 +531,8 @@ protocols:
 
 ## Storage
 
-The best way to store spinach to retain nutrients is in an **airtight container 
-lined with paper towels** in the refrigerator's high-humidity crisper drawer. 
+The best way to store spinach to retain nutrients is in an **airtight container
+lined with paper towels** in the refrigerator's high-humidity crisper drawer.
 This method preserves up to **85–90% of nutrients** for 7 to 10 days,
 significantly outperforming standard plastic bag storage.
 

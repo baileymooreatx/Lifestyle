@@ -57,13 +57,13 @@ phytoestrogens do not meaningfully affect men's hormones or fertility.**
 ### Testosterone & Estrogen Levels
 
 Multiple meta-analyses (2010, 2021, 2025) of dozens of randomized trials found
-**no significant effect** of soy or isoflavone intake on total testosterone, 
-free testosterone, estradiol, or estrone in men, even at doses well above 
+**no significant effect** of soy or isoflavone intake on total testosterone,
+free testosterone, estradiol, or estrone in men, even at doses well above
 typical dietary intake.
 
-A 2025 dose-response meta-analysis did note a small, nonlinear increase in 
-**estradiol and sex hormone-binding globulin (SHBG)** at higher isoflavone 
-doses (~120 mg/day), but this did not translate into a meaningful drop in 
+A 2025 dose-response meta-analysis did note a small, nonlinear increase in
+**estradiol and sex hormone-binding globulin (SHBG)** at higher isoflavone
+doses (~120 mg/day), but this did not translate into a meaningful drop in
 testosterone or free androgen index.
 
 ### Fertility & Sperm
@@ -77,7 +77,7 @@ testosterone or free androgen index.
 
 ### Prostate Cancer
 
-Some observational and clinical data suggest isoflavones (particularly 
+Some observational and clinical data suggest isoflavones (particularly
 **genistein**) may be **protective** against prostate cancer — possibly by
 modulating androgen signaling and increasing apoptosis in prostate tissue.
 

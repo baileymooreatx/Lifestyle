@@ -37,13 +37,13 @@ micronutrients.
 
 One medium tomato provides significant amounts of:
 
-* **Vitamin C**: Approximately 28% of the Daily Value (DV), crucial for immune
+- **Vitamin C**: Approximately 28% of the Daily Value (DV), crucial for immune
   function, collagen production, and iron absorption.
-* **Potassium**: About 8% of the DV, essential for blood pressure control, heart
+- **Potassium**: About 8% of the DV, essential for blood pressure control, heart
   function, and nerve transmission.
-* **Vitamin K**: Important for blood clotting and bone health.
-* **Folate (Vitamin B9)**: Vital for tissue growth and DNA synthesis.
-* **Fiber**: Around 1.5 grams per tomato, supporting digestive health and blood
+- **Vitamin K**: Important for blood clotting and bone health.
+- **Folate (Vitamin B9)**: Vital for tissue growth and DNA synthesis.
+- **Fiber**: Around 1.5 grams per tomato, supporting digestive health and blood
   sugar regulation.
 
 They also contain small amounts of vitamin A, vitamin E, and B-complex vitamins.
@@ -54,16 +54,16 @@ The most notable health benefit of tomatoes comes from their high concentration
 of antioxidants, particularly **lycopene**, a carotenoid responsible for their
 red color.
 
-* **Lycopene**: Tomatoes are the major dietary source of this potent
+- **Lycopene**: Tomatoes are the major dietary source of this potent
   antioxidant. Research links lycopene to a reduced risk of heart disease and
   certain cancers (particularly prostate cancer). Unlike many other nutrients,
   lycopene absorption is **increased when tomatoes are cooked** and consumed
   with a healthy fat (like olive oil).
-* **Beta-carotene**: Converts to vitamin A in the body, supporting vision and
+- **Beta-carotene**: Converts to vitamin A in the body, supporting vision and
   immune health.
-* **Naringenin and Chlorogenic Acid**: Flavonoids and phenolic compounds that
+- **Naringenin and Chlorogenic Acid**: Flavonoids and phenolic compounds that
   help reduce inflammation and protect against chronic diseases.
-* **Lutein and Zeaxanthin**: Carotenoids specifically beneficial for eye health,
+- **Lutein and Zeaxanthin**: Carotenoids specifically beneficial for eye health,
   helping to prevent age-related macular degeneration and cataracts.
 
 ## Anti-inflammatory
@@ -79,14 +79,14 @@ the body.
 Studies consistently show that tomato consumption lowers specific
 inflammatory biomarkers.
 
-* **TNF-α Reduction**: A meta-analysis of clinical trials found that tomato
+- **TNF-α Reduction**: A meta-analysis of clinical trials found that tomato
   intake significantly reduces **Tumor Necrosis Factor-alpha (TNF-α)**, a
   primary chemical messenger that promotes inflammation.
-* **CRP and IL-6**: While results vary slightly by study population, many trials
+- **CRP and IL-6**: While results vary slightly by study population, many trials
   report reductions in **C-reactive protein (CRP)** and **Interleukin-6 (IL-6)
   **, especially in overweight individuals or those with existing metabolic
   risks.
-* **Post-Meal Protection**: Eating tomatoes with high-fat meals has been shown
+- **Post-Meal Protection**: Eating tomatoes with high-fat meals has been shown
   to blunt the spike in inflammation (specifically IL-6) that typically occurs
   after such meals, protecting blood vessels from damage.
 
@@ -100,12 +100,12 @@ Concerns that tomatoes cause inflammation often stem from their classification
 as **nightshades** (Solanaceae family), which contain alkaloids like
 alpha-tomatine.
 
-* **Scientific Consensus**: Controlled human studies have found **no evidence**
+- **Scientific Consensus**: Controlled human studies have found **no evidence**
   that ripe tomatoes increase inflammation or worsen arthritis in the general
   population.
-* **Alkaloid Levels**: The concentration of alkaloids in ripe, red tomatoes is
+- **Alkaloid Levels**: The concentration of alkaloids in ripe, red tomatoes is
   too low to trigger a systemic inflammatory response in healthy individuals.
-* **Exceptions**: A small subset of people with specific autoimmune conditions (
+- **Exceptions**: A small subset of people with specific autoimmune conditions (
   e.g., rheumatoid arthritis) or gut sensitivities may experience symptom
   flare-ups. For these individuals, an elimination diet is the only way to
   confirm sensitivity.
@@ -146,9 +146,9 @@ cell damage and inflammation.
 
 ## Bone and Eye Health
 
-* **Bones**: Vitamin K, calcium, and lycopene contribute to bone strength and
+- **Bones**: Vitamin K, calcium, and lycopene contribute to bone strength and
   may help reduce the risk of fractures and osteoporosis.
-* **Eyes**: Vitamin A, lutein, and zeaxanthin are critical for maintaining good
+- **Eyes**: Vitamin A, lutein, and zeaxanthin are critical for maintaining good
   vision, preventing night blindness, and reducing the risk of macular
   degeneration.
 
@@ -179,31 +179,31 @@ and whether they are whole or cut.
 
 ### Whole Tomatoes
 
-* **Underripe (Firm/Green):** Keep on the **counter** away from direct sunlight.
+- **Underripe (Firm/Green):** Keep on the **counter** away from direct sunlight.
   Store them **stem-side down** to prevent moisture loss and bruising. Do not
   refrigerate, as cold temperatures halt the ripening process and can
   permanently damage flavor enzymes.
-* **Ripe (Red/Soft):** Ideally, keep on the **counter** and consume within 2 
+- **Ripe (Red/Soft):** Ideally, keep on the **counter** and consume within 2
   or 3 days for the best taste.
   **Exception:** If your kitchen is very warm, or you need to extend freshness
   by a few days, you can move fully ripe tomatoes to the **fridge**. Let
   them return to room temperature before eating to recover some flavor.
-* **Cherry/Grape Tomatoes:** Store in a single layer in a breathable container
+- **Cherry/Grape Tomatoes:** Store in a single layer in a breathable container
   on the counter. Avoid piling them deep, which can cause crushing.
 
 ### Cut Tomatoes
 
-* **Refrigerate Immediately:** Once cut, tomatoes are perishable and must be
+- **Refrigerate Immediately:** Once cut, tomatoes are perishable and must be
   stored in the **fridge** to prevent bacterial growth.
-* **Best Method:** Place the tomato **cut-side down** on a clean plate or in an
+- **Best Method:** Place the tomato **cut-side down** on a clean plate or in an
   airtight container. This minimizes exposure to air and prevents moisture loss.
-* **Shelf Life:** Use within **1–2 days** for best quality. Discard if they
+- **Shelf Life:** Use within **1–2 days** for best quality. Discard if they
   become slimy or develop an off odor.
 
 ### Key Storage Tips
 
-* **Avoid Ethylene Exposure:** Tomatoes emit ethylene gas, which speeds up
+- **Avoid Ethylene Exposure:** Tomatoes emit ethylene gas, which speeds up
   ripening. Keep them separate from other produce like leafy greens or cucumbers
   to prevent those items from spoiling quickly.
-* **Don't Wash Until Ready:** Moisture encourages mold growth. Only wash
+- **Don't Wash Until Ready:** Moisture encourages mold growth. Only wash
   tomatoes right before you plan to eat or cook them.

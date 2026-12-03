@@ -52,8 +52,8 @@ linked to higher risk. Harvard, Stanford, Johns Hopkins, and the American Heart
 Association all conclude that seed oils are **not inherently harmful** and may
 be heart-healthy when used in place of saturated fats.
 
-The real dietary concern is overconsumption of 
-[ultra-processed foods](../../Avoid/Ultra-processedFood.md) that happen to 
+The real dietary concern is overconsumption of
+[ultra-processed foods](../../Avoid/Ultra-processedFood.md) that happen to
 contain seed oils rather than the oils themselves.
 
 Here's a deeper dive into each of the main claims and what the evidence actually
@@ -68,11 +68,11 @@ prostaglandins, leukotrienes) → chronic inflammation → disease.
 The problem with this chain is the second step. The conversion of LA to AA in
 the human body is **extremely limited** (roughly 1–2% per pass through the
 delta-6 desaturase enzyme), and multiple Randomized Controlled Trials (RCTs)  
-have shown that increasing dietary LA does **not** meaningfully raise 
-circulating AA levels. A 2012 systematic review of RCTs in healthy adults 
-concluded: *"virtually no evidence is available from randomized, controlled 
-intervention studies among healthy, noninfant human beings to show that addition 
-of LA to the diet increases the concentration of inflammatory markers"* 
+have shown that increasing dietary LA does **not** meaningfully raise
+circulating AA levels. A 2012 systematic review of RCTs in healthy adults
+concluded: *"virtually no evidence is available from randomized, controlled
+intervention studies among healthy, noninfant human beings to show that addition
+of LA to the diet increases the concentration of inflammatory markers"*
 (CRP, IL-6, TNF-α, fibrinogen, etc.).
 
 More recent data goes further in the **opposite** direction:
@@ -120,13 +120,13 @@ support, and where the scientific consensus is strongest:
 - Seed oils are the **dominant cooking and processing fat** in the US food
   supply. They're in chips, crackers, fast food, baked goods, frozen meals, and
   most packaged snacks.
-- Diets high in [ultra-processed foods (UPFs)](../../Avoid/Ultra-processedFood.md) 
+- Diets high in [ultra-processed foods (UPFs)](../../Avoid/Ultra-processedFood.md)
   are robustly associated with cardiovascular disease, type 2 diabetes, obesity,
-  and earlier mortality. A 2026 study of 8.8 million people linked UPF 
+  and earlier mortality. A 2026 study of 8.8 million people linked UPF
   consumption to early death.
-- The health harms people observe are almost certainly driven by the 
-  **[sugar](../../Avoid/Sugar.md), [sodium](../../Avoid/Salt.md), 
-  [refined starches](../../Avoid/RefinedCarbohydrate.md), excess calories, and 
+- The health harms people observe are almost certainly driven by the
+  **[sugar](../../Avoid/Sugar.md), [sodium](../../Avoid/Salt.md),
+  [refined starches](../../Avoid/RefinedCarbohydrate.md), excess calories, and
   lack of fiber** in those foods — not the oil itself.
 - Stanford's Gardner puts it plainly: *"The real concern should be overeating
   ultra-processed foods, which may contain harmful ingredients such as
@@ -178,11 +178,11 @@ A 2026 narrative synthesis in *PubMed Central* argued that the **temporal
 correlation** between the adoption of LA-rich seed oils in the early 20th
 century and the rise in coronary heart disease mortality supports the hypothesis
 that LA may have *contributed* to the coronary heart disease (CHD) epidemic.  
-They applied Bradford Hill criteria and suggested further investigation. However, 
-this is a **hypothesis-generating** analysis based on ecological 
-(population-level) data, not a causal demonstration. Multiple confounders 
-(smoking, urbanization, physical inactivity, rise in trans fats) changed 
-simultaneously during that period. No RCT or well-controlled cohort has 
+They applied Bradford Hill criteria and suggested further investigation. However,
+this is a **hypothesis-generating** analysis based on ecological
+(population-level) data, not a causal demonstration. Multiple confounders
+(smoking, urbanization, physical inactivity, rise in trans fats) changed
+simultaneously during that period. No RCT or well-controlled cohort has
 confirmed a causal role for dietary LA in increasing CHD risk.
 
 ## American Heart Association: Conflict of Interest
@@ -194,13 +194,13 @@ presents**.
 
 ### What actually happened in 1948
 
-The claim goes: "Procter & Gamble paid the AHA \$1.7 million (≈$20M today) to 
-promote vegetable oils." The AHA has **directly disputed this**. On its own 
+The claim goes: "Procter & Gamble paid the AHA \$1.7 million (≈$20M today) to
+promote vegetable oils." The AHA has **directly disputed this**. On its own
 website, the AHA states:
 
-> "People across the country donated \$1.5 million in 1948 to the American 
-> Heart Association as part of a radio show contest. Procter & Gamble did not 
-> make the \$1.5 million donation to the American Heart Association. The 
+> "People across the country donated \$1.5 million in 1948 to the American
+> Heart Association as part of a radio show contest. Procter & Gamble did not
+> make the \$1.5 million donation to the American Heart Association. The
 > company sponsored
 > the radio show, and its Duz laundry soap and Ivory soap were promoted by the
 > host throughout the show but separately from the contest."
@@ -269,11 +269,11 @@ invalidate the findings.
 
 - **You don't need to avoid seed oils.** They're a source of essential fatty
   acids and, in RCTs, improve cholesterol profiles compared to saturated fats.
-- **The real dietary lever** is reducing 
+- **The real dietary lever** is reducing
  [ultra-processed food](../../Avoid/Ultra-processedFood.md) intake and
   increasing whole foods (vegetables, fruits, legumes, whole grains, fish).
 - **If you want to optimize**, focus on increasing omega-3 intake (fatty fish
-  2×/week, [walnuts](../Nuts/Walnut.md), [flaxseed](../Seeds/Flaxseed.md)) 
+  2×/week, [walnuts](../Nuts/Walnut.md), [flaxseed](../Seeds/Flaxseed.md))
   rather than cutting omega-6s.
 - **For cooking at home**, canola, soybean, and sunflower oils are fine at
   normal stovetop temperatures. If you're deep-frying, use the oil fresh and

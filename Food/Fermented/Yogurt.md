@@ -64,7 +64,7 @@ mandatory starter species.
 
 ## Lactobacillis reuteri  
 Dr. Davis' [instructions](https://web.archive.org/web/20251214180108/https://drdavisinfinitehealth.com/2019/07/how-to-make-l-reuteri-yogurt-step-by-step/)  
-YouTube [video](https://www.youtube.com/watch?v=aHfqE_zLPxE)   
+YouTube [video](https://www.youtube.com/watch?v=aHfqE_zLPxE)  
 [PDF Instructions](../../binary/EricBerg-L-Reuteri-Yogurt-Recipe.pdf)  
 Starter microbes [BioGaia Gastrus Probiotic Capsules](https://www.amazon.com/dp/B0FDX7DYP2)
 
@@ -105,9 +105,9 @@ figures as approximate.
 
 [Instant Pot](https://www.youtube.com/watch?v=uyG0K1Io5oM)  
 Glass or ceramic bowl or other vessel large enough to hold at least one quart of
-liquid. I use round 
-[Pyrex 7 cup bowls](https://www.amazon.com/Pyrex-Container-Non-Toxic-Dishwasher-Microwave/dp/B0BSJZ1QYZ/) 
-with [silicone slings](https://www.amazon.com/Silicone-Handles-Cooling-Bakeware-Roasting/dp/B0DSZYWL1F/) 
+liquid. I use round
+[Pyrex 7 cup bowls](https://www.amazon.com/Pyrex-Container-Non-Toxic-Dishwasher-Microwave/dp/B0BSJZ1QYZ/)
+with [silicone slings](https://www.amazon.com/Silicone-Handles-Cooling-Bakeware-Roasting/dp/B0DSZYWL1F/)
 to make it easier to lower them into the Instant Pot. They fit perfectly.  
 
 ### Ingredients
@@ -117,17 +117,17 @@ mixture of both)
 1 quart of organic **ulta-pasteurized** half-and-half  
 
 **Optional thickeners:**
-½ cup of non-fat powdered milk (more effective) 
+½ cup of non-fat powdered milk (more effective)
 1 tablespoon of inulin (less effective)  
 
-The powdered milk will make the yogurt thicker, but it must be heated added 
-to the half-and-half while it is cold. Then the mixture needs to be 
-pasteurized. The instant pot has a "Boil" setting to do this. Switch to this 
-mode by pressing the Yogurt button until the display says "boil." After the 
-pasteurization is complete, wait for the milk to cool to 105 °F prevent killing 
+The powdered milk will make the yogurt thicker, but it must be heated added
+to the half-and-half while it is cold. Then the mixture needs to be
+pasteurized. The instant pot has a "Boil" setting to do this. Switch to this
+mode by pressing the Yogurt button until the display says "boil." After the
+pasteurization is complete, wait for the milk to cool to 105 °F prevent killing
 the bacteria.  
 
-Mix the dairy with the starter and ferment in the Instant Pot for 36 hours 
+Mix the dairy with the starter and ferment in the Instant Pot for 36 hours
 using the "Yogurt" function set to "Less/Low."
 
 ### Benefits
@@ -223,7 +223,7 @@ some effects may not require live bacteria.
 ## Fermentation
 
 Both strains share the same optimal window, 36 hours at 97–100 °F, but they
-differ in *when* they actually start proliferating, which is the critical 
+differ in *when* they actually start proliferating, which is the critical
 detail.  
 
 |                                          | *L. gasseri*                     | *L. reuteri*                     |
@@ -310,20 +310,20 @@ water-holding at the cost of a slightly grainier, less silky texture.
 - **Use nonfat dry milk** because we already have 18% fat; we want the protein,
   not more fat.
 - **Dissolve it into the cold half-and-half before any heating.** Adding it to
-  hot milk causes stringy coagulation. See 
+  hot milk causes stringy coagulation. See
   [OSU Extension](https://extension.oregonstate.edu/sites/extd8/files/documents/8836/fs173emakingyogurt.pdf).
-- **The cold-start caveat:** The ultra-pasteurized half-and-half is already 
-  denatured, but the *powder's* whey proteins (~20% of its protein) are **not**. 
+- **The cold-start caveat:** The ultra-pasteurized half-and-half is already
+  denatured, but the *powder's* whey proteins (~20% of its protein) are **not**.
   Without a heat step, only the casein (~80%) contributes to cross-linking. A
-  Reddit user on r/yogurtmaking put it well: "the whey proteins in the added 
-  milk powder won't do anything to thicken the yogurt" without heat 
+  Reddit user on r/yogurtmaking put it well: "the whey proteins in the added
+  milk powder won't do anything to thicken the yogurt" without heat
   treatment. If you want the full benefit, heat the reconstituted mixture to
   ~180 °F for 10–20 min before inoculating. This denatures the powder's whey
   proteins so they can bind to casein and strengthen the network.
 - **Ratio:** ~⅓ cup (≈80 g) per quart of half-and-half is a good starting point.
   You can push higher for a Skyr-like result.
 
-Result: thicker, firmer, with less whey — but slightly coarser microstructure. 
+Result: thicker, firmer, with less whey — but slightly coarser microstructure.
 If you value the ultra-smooth mouthfeel of your current batches, start with a
 modest amount and dial up from there.
 
@@ -331,16 +331,16 @@ modest amount and dial up from there.
 
 **The "prebiotic food" claim is largely unsupported for these strains.**
 
-The standard pitch is that [inulin](../../Supplements/Inulin.md) feeds *L. reuteri* 
-and *L. gasseri*, boosting growth and CFU counts. But a PLOS study found that 
-*L. reuteri* DSM 17938 and ATCC PTA 6475 **cannot ferment inulin-type fructans 
-as a carbon source**. The r/ReuteriYogurt community has converged on the same 
-conclusion: "Studies have shown that *L. reuteri* does not effectively utilize 
-inulin-type fructans as a growth substrate." *L. gasseri* is in a similar 
+The standard pitch is that [inulin](../../Supplements/Inulin.md) feeds *L. reuteri*
+and *L. gasseri*, boosting growth and CFU counts. But a PLOS study found that
+*L. reuteri* DSM 17938 and ATCC PTA 6475 **cannot ferment inulin-type fructans
+as a carbon source**. The r/ReuteriYogurt community has converged on the same
+conclusion: "Studies have shown that *L. reuteri* does not effectively utilize
+inulin-type fructans as a growth substrate." *L. gasseri* is in a similar
 metabolic category. It's not a fructan fermenter.
 
-So the "extra food for the bacteria" rationale doesn't hold up for these 
-specific strains. As one user put it: "you have roughly three times more lactose 
+So the "extra food for the bacteria" rationale doesn't hold up for these
+specific strains. As one user put it: "you have roughly three times more lactose
 than you need… inulin is not necessary for the growth of 6475."
 
 **What inulin actually does in your system is physical, not biological:**
@@ -354,7 +354,7 @@ than you need… inulin is not necessary for the growth of 6475."
   found it "strengthened the gel network… provided a more refined, compact
   structure"
 - **Modest thickening** — a
-  [rheology study on *L.reuteri* yogurt specifically](https://www.researchgate.net/publication/348335471) 
+  [rheology study on *L.reuteri* yogurt specifically](https://www.researchgate.net/publication/348335471)
   found inulin concentration had "the greatest influence on G' and flow point"
   among tested variables — but also noted it had a **softening effect** overall,
   which is somewhat contradictory and suggests the effect is subtle and
@@ -380,7 +380,7 @@ tsp per quart) is a more direct fix for that.
 Adding extra lactose will **not** make your yogurt thicker. The thickness in
 your ferment comes from **protein coagulation**. As the bacteria convert
 lactose to lactic acid, the pH drops and casein proteins form a gel network.
-That process is **limited by pH, not by sugar availability**. The half-and-half 
+That process is **limited by pH, not by sugar availability**. The half-and-half
 already contains roughly three times more lactose than the cultures can consume
 before the pH hits its endpoint (~4.0 to 4.2), at which point growth stops
 regardless of remaining sugar.
@@ -394,8 +394,8 @@ sugar content."
 Cutting Edge Cultures (the maker of both the LR and LG Superfood starters)
 frames it simply: "You can keep reculturing for as long as your batch comes out
 thick and pleasantly tangy." For *L. gasseri* specifically, Nourish Me Organics
-suggests a slightly more conservative **6 or 7 generations** before quality 
-tends to dip, likely because *L. gasseri* is a slower grower and more sensitive 
+suggests a slightly more conservative **6 or 7 generations** before quality
+tends to dip, likely because *L. gasseri* is a slower grower and more sensitive
 to the nitrogen demands of milk.
 
 For a single-strain culture, the generational method can theoretically
@@ -419,7 +419,7 @@ Practical signals that it's time to reset:
 - Excess whey separation that wasn't there before
 - Off-flavors or off-smells
 
-You don't need a fixed generation count. Run each strain's chain as long as the 
-output stays consistent, and reset from a fresh capsule or sachet when you 
-notice decline. The frozen-starter backup is still wise as insurance against 
+You don't need a fixed generation count. Run each strain's chain as long as the
+output stays consistent, and reset from a fresh capsule or sachet when you
+notice decline. The frozen-starter backup is still wise as insurance against
 a bad batch, but it's a safety net, not a schedule.

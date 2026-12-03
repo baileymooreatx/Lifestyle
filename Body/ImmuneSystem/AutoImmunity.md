@@ -13,7 +13,7 @@
 chronic conditions in which the body's **adaptive immune system** mistakenly
 identifies its own healthy cells and tissues as foreign invaders and attacks
 them. Normally, the immune system distinguishes "self" from "non-self," but in
-autoimmunity this self-tolerance breaks down, leading to the production of 
+autoimmunity this self-tolerance breaks down, leading to the production of
 **autoantibodies** and **autoreactive T cells** that cause inflammation and
 tissue damage.
 
@@ -22,7 +22,7 @@ Key points:
 - **Prevalence:** More than 80 recognized autoimmune diseases exist (some
   estimates exceed 100), affecting roughly 5–10% of the population.
 - **Classification:** They are broadly divided into **organ-specific**
-  (targeting one organ, e.g., Hashimoto's disease targeting the thyroid) and 
+  (targeting one organ, e.g., Hashimoto's disease targeting the thyroid) and
   **systemic** (affecting multiple organs, e.g., systemic lupus erythematosus).
 - **Causes:** The exact trigger is unknown, but a combination of **genetic
   predisposition, environmental factors** (infections, smoking, diet), and

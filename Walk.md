@@ -2,7 +2,7 @@
 
 [10 Things That Change When You Start Walking Daily](https://www.youtube.com/watch?v=cB0zMr1y5l4)
 
-## Benefits 
+## Benefits
 
 1. **Brain reboot**  Walking helps prevent dementia and Alzheimer's  
    Increases hippocampus volume  
@@ -13,7 +13,7 @@
    Scrubbing arteries clean  
    Modulates blood pressure  
 4. **Expends Lung Capacity** an aerobic catalyst - toxin elimination
-5. **Pancreatic Reset**  Walking helps with glucose tolerance up to 6 times better than running 
+5. **Pancreatic Reset**  Walking helps with glucose tolerance up to 6 times better than running
    It lets the pancreas produce less insulin
 6. **Digestive engine improvement**  Walking stimulates peristalsis, lowering the risk of colon cancer
 7. **Muscle illusion**  10K steps can rival a gym membership

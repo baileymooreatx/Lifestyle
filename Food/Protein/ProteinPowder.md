@@ -59,9 +59,9 @@ recommended** for three practical reasons.
 **Quick toast method:** spread raw pepitas (shelled, unsalted) on a baking sheet
 and bake at **300 °F for 5–8 minutes**, then cool completely before grinding.
 
-Raw seeds have slightly higher **phytic acid**, which can modestly reduce 
-absorption of minerals like zinc and magnesium. Roasting reduces phytic acid, so 
-the lightly toasted version gives you a small edge on mineral bioavailability. 
+Raw seeds have slightly higher **phytic acid**, which can modestly reduce
+absorption of minerals like zinc and magnesium. Roasting reduces phytic acid, so
+the lightly toasted version gives you a small edge on mineral bioavailability.
 For protein specifically, it makes no difference.
 
 ## Cost Comparison
@@ -77,5 +77,5 @@ This recipe vs. a commercial scoop (25 g protein at ~$1.50–$2.50)
 | Whey protein (retail)          |                  ~$0.05–0.07 |
 | Plant protein powder (retail)  |                  ~$0.07–0.10 |
 
-Whole-food legumes are **3 to five times cheaper per gram of protein** than any 
+Whole-food legumes are **3 to five times cheaper per gram of protein** than any
 commercial powder.

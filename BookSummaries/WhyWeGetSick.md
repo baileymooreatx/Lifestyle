@@ -71,9 +71,9 @@ by Benjamin Bikman PhD
 *Why We Get Sick* by Benjamin Bikman, PhD, is built around a single central
 claim: **[insulin resistance](../Body/InsulinResistance.md) is the hidden, unifying
 root cause of most chronic diseases** — not just diabetes, but heart disease,
-Alzheimer's, cancer, polycystic ovary syndrome (PCOS), kidney failure, and 
-more. Bikman argues that over half of U.S. adults (and possibly up to 88%) are 
-already insulin resistant without knowing it, because conventional medicine 
+Alzheimer's, cancer, polycystic ovary syndrome (PCOS), kidney failure, and
+more. Bikman argues that over half of U.S. adults (and possibly up to 88%) are
+already insulin resistant without knowing it, because conventional medicine
 focuses on blood glucose rather than insulin levels.
 
 The book is organized into three parts:
@@ -85,12 +85,12 @@ The book is organized into three parts:
    promotes tumor growth, accelerates aging, and destroys kidney function. He
    frames metabolic syndrome not as a collection of unrelated criteria but as a
    downstream expression of one upstream problem.
-2. **The Causes** — He identifies what drives 
-   [insulin resistance](../Body/InsulinResistance.md): a modern diet heavy in 
+2. **The Causes** — He identifies what drives
+   [insulin resistance](../Body/InsulinResistance.md): a modern diet heavy in
    [refined carbohydrates](../Avoid/RefinedCarbohydrate.md) and  
    omega-6 fats, sedentary behavior, poor [sleep](../Sleep.md), environmental
    toxins (BPA, air pollution, pesticides), low-salt diets, and the natural
-   decline in insulin sensitivity with age and hormonal shifts. Genetics set 
+   decline in insulin sensitivity with age and hormonal shifts. Genetics set
    a baseline but do not determine fate.
 3. **The Solution** — Bikman offers an evidence-based lifestyle plan: a
    **low-carbohydrate diet** (targeting ~100 g/day of low-glycemic-load carbs,
@@ -98,7 +98,7 @@ The book is organized into three parts:
    (18 to 24 hour windows), regular **exercise** (at least 20 minutes most days,
    with progressive overload), and reduction of omega-6 fatty acids. He argues  
    this approach can reverse insulin resistance entirely, whereas drugs and
-   bariatric surgery treat symptoms and often fail long-term (~25% of surgical 
+   bariatric surgery treat symptoms and often fail long-term (~25% of surgical
    patients regain weight and insulin resistance).
 
 The book's tone is that of a scientist making a public-health case: "nothing I
@@ -122,11 +122,11 @@ insulin is a common driver of chronic disease**.
 ### Chapter 2: Insulin Resistance and Heart Health
 
 Details multiple mechanisms by which IR drives cardiovascular disease: it raises
-aldosterone (increasing blood pressure and [salt](../Avoid/Salt.md) retention), 
-stimulates endothelial growth, activates the sympathetic nervous system, 
-increases small dense LDL particles, promotes oxidative stress, and fuels 
-atherosclerotic plaque formation. Bikman also links IR to both dilated and 
-hypertrophic cardiomyopathy, and notes that no single factor is more strongly 
+aldosterone (increasing blood pressure and [salt](../Avoid/Salt.md) retention),
+stimulates endothelial growth, activates the sympathetic nervous system,
+increases small dense LDL particles, promotes oxidative stress, and fuels
+atherosclerotic plaque formation. Bikman also links IR to both dilated and
+hypertrophic cardiomyopathy, and notes that no single factor is more strongly
 associated with cardiovascular disease (CVD) than IR.
 
 ### Chapter 3: Insulin Resistance, the Brain, and Neurological Disorders
@@ -155,7 +155,7 @@ controllable risk factor among many.
 ### Chapter 6: Insulin and Aging, the Skin, Muscles, and Bones
 
 Discusses how chronic hyperinsulinemia accelerates aging, causes skin changes
-([acanthosis nigricans](https://en.wikipedia.org/wiki/Acanthosis_nigricans), 
+([acanthosis nigricans](https://en.wikipedia.org/wiki/Acanthosis_nigricans),
 skin tags), degrades muscle function, and weakens bone health.
 
 Acanthosis nigricans (AN) is a skin condition characterized by dark, thickened,
@@ -198,15 +198,15 @@ deterioration.
 Revisits the obesity–IR relationship, distinguishing between the two. Discusses
 lipodystrophy (inability to form new fat cells), ectopic fat deposition, and how
 muscles can become insulin-resistant even before fat tissue. Notes that
-[ceramides](https://en.wikipedia.org/wiki/Ceramide) are more harmful than 
+[ceramides](https://en.wikipedia.org/wiki/Ceramide) are more harmful than
 [triglycerides](https://en.wikipedia.org/wiki/Triglyceride) in driving IR.
 
 ### Chapter 12: Inflammation and Oxidative Stress
 
 Describes how chronic inflammation (from [visceral fat](../Body/VisceralFat.md)  
-hypertrophy, autoimmune conditions, infections) worsens IR, and how reactive 
-oxygen species (ROS) damage insulin signaling. Visceral fat releases 
-inflammatory mediators that recruit macrophages, creating a self-amplifying 
+hypertrophy, autoimmune conditions, infections) worsens IR, and how reactive
+oxygen species (ROS) damage insulin signaling. Visceral fat releases
+inflammatory mediators that recruit macrophages, creating a self-amplifying
 cycle.
 
 ### Chapter 13: Lifestyle Factors
@@ -258,7 +258,7 @@ A practical integration chapter.
 - **Tracking:** Fasting insulin < 6 is ideal; 7–17 warrants action. Insulin peak
   timing (30 min = good, 120 min = definite IR).
 - **Food rules:** Keep glycemic load < 15 when possible; avoid "sweet"
-  condiments; be "starch smart"; don't drink your carbs; use 
+  condiments; be "starch smart"; don't drink your carbs; use
   [stevia](../Food/OtherFoods/Stevia.md), erythritol, or monk fruit as sweeteners.
 - **Supplements/nutrients:** Cysteine (from methionine) may help prevent IR;
   vitamin D deficiency worsens IR; dairy may reduce IR risk.
@@ -491,7 +491,7 @@ A fuller list of smart foods to help control insulin, divided by food category
 - Barley pearls
 - Bean sprouts
 - Berries (blackberries, [blueberries](../Food/Fruits/Blueberry.md),
-  [cranberries](../Food/Fruits/Cranberry.md), raspberries, 
+  [cranberries](../Food/Fruits/Cranberry.md), raspberries,
   [strawberries](../Food/Fruits/Strawberry.md))
 - [Broccoli](../Food/Vegetables/Broccoli.md)
 - Brussels sprouts

@@ -119,8 +119,8 @@ cardiovascular disease.
 - **Gastrointestinal Health:** Contrary to the myth that spicy food causes
   ulcers, studies show that low doses of capsaicin **protect the stomach
   lining**. It stimulates the production of protective mucus and increases blood
-  flow to the gastric wall, shielding it from damage caused by 
-  [alcohol](../../Avoid/Alcohol.md) and NSAIDs (non-steroidal anti-inflammatory 
+  flow to the gastric wall, shielding it from damage caused by
+  [alcohol](../../Avoid/Alcohol.md) and NSAIDs (non-steroidal anti-inflammatory
   drugs).
 - **Cardiovascular Inflammation:** Regular consumption helps reduce vascular
   inflammation by increasing **nitric oxide** production, which relaxes blood
@@ -136,7 +136,7 @@ cayenne offers systemic benefits:
 - **Dosage:** Incorporating **1/4 to 1/2 teaspoon** of ground cayenne into meals
   daily is a practical way to achieve anti-inflammatory effects.
 - **Synergy:** It works synergistically with other anti-inflammatory foods (like
-  [turmeric](Turmeric.md) and [ginger](Ginger.md)) to combat chronic 
+  [turmeric](Turmeric.md) and [ginger](Ginger.md)) to combat chronic
   inflammation.
 - **Limitations:** Oral capsaicin may take longer to show effects on joint pain
   compared to topical application, and high doses can cause gastrointestinal
@@ -149,7 +149,7 @@ intake of **ground cayenne pepper** can cause significant adverse effects,
 ranging from temporary gastrointestinal distress to severe systemic reactions
 and dangerous drug interactions. While lethal overdose from food alone is rare
 due to the body's natural rejection mechanisms (vomiting), excessive
-consumption, particularly via supplements or extreme challenges, poses real 
+consumption, particularly via supplements or extreme challenges, poses real
 health risks.
 
 - **Culinary Use:** Start with a pinch (1/8 teaspoon) and work up to 1/2 or 1
@@ -215,7 +215,7 @@ specific long-term risks.
   found in concentrated extracts rather than culinary powder) must be
   metabolized by the liver and excreted by the kidneys, potentially straining
   these organs in susceptible individuals.
-- **Specific Contraindications:** Individuals with **active ulcers**, 
+- **Specific Contraindications:** Individuals with **active ulcers**,
   **inflammatory bowel disease (IBD)**, or **severe heart conditions** should
   strictly avoid high intake. Additionally, topical application of
   high-concentration capsaicin on broken skin can cause severe chemical burns.

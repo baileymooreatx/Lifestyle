@@ -45,7 +45,6 @@ peas** (USDA data):
 - Naturally low in sodium
 - Moderate glycemic index (~52)  
 
-
 Here are the key **health benefits** of black-eyed peas.
 
 ## Heart Health

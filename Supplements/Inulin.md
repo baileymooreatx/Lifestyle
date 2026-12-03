@@ -35,7 +35,7 @@ benefits as a [fiber supplement](Fiber.md) include:
 ## Practical Notes
 
 - Typical dose: **3 to 10 g/day**, started low and titrated up to limit
-  gas/bloating. One tablespoon is 8 to 10 grams depending on density. 
+  gas/bloating. One tablespoon is 8 to 10 grams depending on density.
 - Inulin is low-calorie and can partially replace sugar or fat in foods.
 - People with IBS or IBD may experience worsened symptoms; start slowly and stay
   hydrated.
@@ -47,7 +47,7 @@ benefits as a [fiber supplement](Fiber.md) include:
 Inulin fermentation involves a **two-tier system**: a small set of **primary
 degraders** that carry the inulinase (β-fructofuranosidase) enzymes to actually
 break the fructose–fructose bonds, and a larger set of **secondary responders**
-that cross-feed on the short-chain fatty acids (acetate, lactate, 
+that cross-feed on the short-chain fatty acids (acetate, lactate,
 [propionate](../Body/Propionate.md)) those primary degraders produce.
 
 ### Primary inulin degraders (validated inulinase activity)
@@ -64,10 +64,10 @@ that cross-feed on the short-chain fatty acids (acetate, lactate,
 ### Secondary responders (cross-feeders / indirect stimulators)
 
 These genera don't typically break inulin themselves but proliferate in response
-to the [SCFAs](../Body/ShortChainFattyAcid.md) and metabolic byproducts of the 
+to the [SCFAs](../Body/ShortChainFattyAcid.md) and metabolic byproducts of the
 primary degraders:
 
-- *Faecalibacterium* (*F. prausnitzii*) — major [butyrate](../Body/Butyrate.md) 
+- *Faecalibacterium* (*F. prausnitzii*) — major [butyrate](../Body/Butyrate.md)
   producer; consistently increases with inulin
 - *Blautia* — butyrate producer, Lachnospiraceae
 - *Collinsella* (*C. aerofaciens*) — Coriobacteriaceae

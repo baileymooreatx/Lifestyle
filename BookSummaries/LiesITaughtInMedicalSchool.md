@@ -23,7 +23,7 @@
 # _Lies I Taught in Medical School_
 
 _How Conventional Medicine Is Making You Sicker and What You Can Do to Save Your
-Own Life_   
+Own Life_  
 by Robert Lufkin, MD
 
 ## Synopsis
@@ -50,7 +50,7 @@ dismantling a foundational assumption of medical education:
   insulin.
 - **Type 2 diabetes** is a reversible metabolic condition, not a progressive,
   lifelong disease.
-- **Sugar and [refined carbs](../Avoid/RefinedCarbohydrate.md)**, not fat or 
+- **Sugar and [refined carbs](../Avoid/RefinedCarbohydrate.md)**, not fat or
   cholesterol, are the primary drivers of metabolic disease.
 - **Heart disease** is rooted in metabolic inflammation, not lipid accumulation;
   statins offer minimal absolute benefit.
@@ -109,7 +109,7 @@ disorders.
 Key concepts include:
 
 - **Macronutrient roles**: Proteins and fats are essential for metabolism;
-  overconsumption of carbohydrates, especially refined sugars, disrupts 
+  overconsumption of carbohydrates, especially refined sugars, disrupts
   metabolic pathways.
 - **Glycolysis and energy production**: Understanding how cells produce energy
   reveals the connection between diet and chronic disease.
@@ -147,10 +147,10 @@ fat or protein because of the different insulin responses each triggers.
 
 Instead of counting calories, Lufkin recommends focusing on:
 
-* Reducing [refined carbohydrates](../Avoid/RefinedCarbohydrate.md)  
-* Incorporating intermittent fasting (which lowers insulin and promotes fat
+- Reducing [refined carbohydrates](../Avoid/RefinedCarbohydrate.md)  
+- Incorporating intermittent fasting (which lowers insulin and promotes fat
   burning)  
-* Shifting toward a low-carb, higher-fat dietary pattern  
+- Shifting toward a low-carb, higher-fat dietary pattern  
 
 ## Chapter 4: The Diabetes Lie — "Sugar Is Harmless, Other Than Causing Weight Gain and Tooth Decay"
 
@@ -170,7 +170,7 @@ in disease. Key points:
   vicious cycle.
 - **Reversal through diet**: Reducing or eliminating sugar and
   [refined carbohydrates](../Avoid/RefinedCarbohydrate.md) can reverse type 2  
-  diabetes, contradicting the conventional narrative that it is a progressive, 
+  diabetes, contradicting the conventional narrative that it is a progressive,
   lifelong condition requiring escalating medication.
 
 Lufkin argues that the medical system has a financial incentive to perpetuate
@@ -289,7 +289,7 @@ Alzheimer's research.
   impairment, undermining the idea that plaques are the primary cause.
 - **"Type 3 Diabetes"**: Emerging evidence strongly links Alzheimer's to
   metabolic dysfunction, particularly [insulin resistance](../Body/InsulinResistance.md)
-  in the brain. Approximately **70% of people with type 2 diabetes** go on 
+  in the brain. Approximately **70% of people with type 2 diabetes** go on
   to develop Alzheimer's or another form of dementia.
 - **Multifactorial causes**: Beyond metabolism, contributing factors include
   chronic inflammation and infections, head trauma (TBI increases Alzheimer's
@@ -345,12 +345,12 @@ Lufkin challenges the traditional "wear and tear" model of aging.
   aging process could yield far greater gains in life expectancy than curing any
   single disease.
 - **Practical anti-aging strategies**:
-    - **Low-carbohydrate, high-fat diet** to keep mTOR low
-    - **Intermittent fasting** to activate autophagy (cellular repair and
-      recycling)
-    - **Regular exercise** to support metabolic health
-    - **Quality sleep** to regulate appetite hormones and maintain hormonal
-      balance
+  - **Low-carbohydrate, high-fat diet** to keep mTOR low
+  - **Intermittent fasting** to activate autophagy (cellular repair and
+    recycling)
+  - **Regular exercise** to support metabolic health
+  - **Quality sleep** to regulate appetite hormones and maintain hormonal
+    balance
 - **Metabolic health as the key**: Maintaining a metabolically healthy state is
   the most effective strategy for extending both life span and, more
   importantly, **health span**.
@@ -365,13 +365,13 @@ The final chapter synthesizes the book's findings into a practical action plan:
   arises from the body's internal environment; metabolic and inflammatory
   dysfunction is central.
 - **Dietary changes**:
-    - **Remove**: Sugar, grains,
-      [refined carbohydrates](../Avoid/RefinedCarbohydrate.md), and seed oils
-    - **Add**: Animal protein, healthy fats (avocado, olive oil, butter, coconut
-      oil), and non-starchy vegetables
-    - **Time-restricted eating**: Consume meals within an approximately 8-hour
-      window (e.g., 12 PM to 8 PM), allowing a 16-hour fasting window overnight
-      to lower insulin and activate autophagy
+  - **Remove**: Sugar, grains,
+    [refined carbohydrates](../Avoid/RefinedCarbohydrate.md), and seed oils
+  - **Add**: Animal protein, healthy fats (avocado, olive oil, butter, coconut
+    oil), and non-starchy vegetables
+  - **Time-restricted eating**: Consume meals within an approximately 8-hour
+    window (e.g., 12 PM to 8 PM), allowing a 16-hour fasting window overnight
+    to lower insulin and activate autophagy
 - **Exercise**: Prioritize **strength training** (resistance exercise) in
   addition to cardiovascular activity
 - **Sleep**: Prioritize 7 to 9 hours of quality sleep per night

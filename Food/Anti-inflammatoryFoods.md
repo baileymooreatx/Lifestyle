@@ -120,33 +120,33 @@ persists at a low level, damaging tissues and DNA over time.
 
 #### Antioxidant Activity  
 
-Foods rich in vitamins C and E, carotenoids, and polyphenols neutralize 
-**free radicals**. These unstable molecules cause oxidative stress, which 
-triggers inflammation and damages cell linings. By scavenging free radicals, 
-antioxidants prevent the cellular damage that initiates the inflammatory 
+Foods rich in vitamins C and E, carotenoids, and polyphenols neutralize
+**free radicals**. These unstable molecules cause oxidative stress, which
+triggers inflammation and damages cell linings. By scavenging free radicals,
+antioxidants prevent the cellular damage that initiates the inflammatory
 cycle.  
 
 #### Cytokine Regulation  
 
-Nutrients like **ω-3 fatty acids** (found in fatty fish) inhibit the production 
-of pro-inflammatory cytokines (signaling proteins like IL-6 and TNF-α) and 
-eicosanoids derived from ω-6 fatty acids. They also reduce the expression of 
-adhesion molecules, preventing white blood cells from sticking to blood vessel 
+Nutrients like **ω-3 fatty acids** (found in fatty fish) inhibit the production
+of pro-inflammatory cytokines (signaling proteins like IL-6 and TNF-α) and
+eicosanoids derived from ω-6 fatty acids. They also reduce the expression of
+adhesion molecules, preventing white blood cells from sticking to blood vessel
 walls, a key step in atherosclerosis.  
 
 #### Gut Microbiome Modulation  
 
-**Dietary fiber** increases the production of 
-[short-chain fatty acids (SCFAs)](../Body/ShortChainFattyAcid.md) in the 
-colon. SCFAs strengthen the gut barrier, preventing toxins (like 
-lipopolysaccharides) from leaking into the bloodstream and triggering systemic 
-inflammation. See [Microbiome](../Body/Microbiome.md) for more detail. 
+**Dietary fiber** increases the production of
+[short-chain fatty acids (SCFAs)](../Body/ShortChainFattyAcid.md) in the
+colon. SCFAs strengthen the gut barrier, preventing toxins (like
+lipopolysaccharides) from leaking into the bloodstream and triggering systemic
+inflammation. See [Microbiome](../Body/Microbiome.md) for more detail.
 
 #### Insulin Sensitivity  
 
-Low glycaemic index (GI) foods and monounsaturated fats (MUFA) improve insulin 
-resistance. High blood sugar and insulin spikes are potent drivers of 
-inflammation; stabilizing these levels reduces the metabolic stress that fuels 
+Low glycaemic index (GI) foods and monounsaturated fats (MUFA) improve insulin
+resistance. High blood sugar and insulin spikes are potent drivers of
+inflammation; stabilizing these levels reduces the metabolic stress that fuels
 chronic disease.  
 
 ## Disease Prevention Outcomes  
@@ -166,17 +166,17 @@ disease development.
 ### Type 2 Diabetes  
 
 Inflammation interferes with insulin signaling. Diets high in **whole grains**,
-**legumes**, and **fiber** regulate postprandial blood glucose (spikes after 
-meals) and reduce inflammatory markers associated with 
-[insulin resistance](../Body/InsulinResistance.md). This helps prevent the progression 
+**legumes**, and **fiber** regulate postprandial blood glucose (spikes after
+meals) and reduce inflammatory markers associated with
+[insulin resistance](../Body/InsulinResistance.md). This helps prevent the progression
 from pre-diabetes to type 2 diabetes.  
 
 ### Cancer  
 
 Oxidative stress causes DNA damage that can lead to malignant transformations.
-Phytochemicals and antioxidants found in cruciferous vegetables (e.g., 
-[broccoli](Vegetables/Broccoli.md)) and berries protect DNA integrity and may 
-inhibit the growth of cancer cells by modulating inflammatory pathways involved 
+Phytochemicals and antioxidants found in cruciferous vegetables (e.g.,
+[broccoli](Vegetables/Broccoli.md)) and berries protect DNA integrity and may
+inhibit the growth of cancer cells by modulating inflammatory pathways involved
 in tumor progression.  
 
 ### Neurodegenerative Conditions  
@@ -189,35 +189,35 @@ the brain.
 ## Key Food Components  
 
 The preventive power of these foods lies in their nutrient density rather than
-isolated compounds. The most effective dietary patterns, such as the 
+isolated compounds. The most effective dietary patterns, such as the
 **Mediterranean diet** and the **DASH diet**, emphasize:
 
 ### ω-3 Fatty Acids  
 
-Omega-3 fatty acids directly suppress inflammatory gene expression. They are 
-found in [salmon](Protein/Salmon.md), mackerel, sardines, 
-[walnuts](Nuts/Walnut.md), and [flaxseeds](Seeds/Flaxseed.md).   
+Omega-3 fatty acids directly suppress inflammatory gene expression. They are
+found in [salmon](Protein/Salmon.md), mackerel, sardines,
+[walnuts](Nuts/Walnut.md), and [flaxseeds](Seeds/Flaxseed.md).  
 
 ### Polyphenols & Flavonoids
 
 Polyphenols and flavonoids exhibit potent anti-inflammatory and
-antioxidant properties.  These are abundant in berries, dark chocolate, green 
+antioxidant properties.  These are abundant in berries, dark chocolate, green
 tea, and turmeric.  
 
 ### Monounsaturated Fats (MUFA)  
 
-Monounsaturated Fats reduce pro-inflammatory cytokines. Primary sources 
+Monounsaturated Fats reduce pro-inflammatory cytokines. Primary sources
 include extra virgin olive oil and [avocados](Vegetables/Avocado.md).  
 
 ### Fiber  
 
-Fiber supports a healthy gut microbiome that is essential for immune 
-regulation. It is plentiful in whole grains, beans, fruits, and vegetables.   
+Fiber supports a healthy gut microbiome that is essential for immune
+regulation. It is plentiful in whole grains, beans, fruits, and vegetables.  
 
 Conversely, preventing disease requires limiting **pro-inflammatory foods** such
-as [processed meats](../Avoid/ProcessedMeat.md), 
-[refined carbohydrates](../Avoid/RefinedCarbohydrate.md), sugary drinks, and 
-trans fats, which trigger the release of inflammatory messengers and promote 
+as [processed meats](../Avoid/ProcessedMeat.md),
+[refined carbohydrates](../Avoid/RefinedCarbohydrate.md), sugary drinks, and
+trans fats, which trigger the release of inflammatory messengers and promote
 oxidative stress.
 
 ## YouTube Videos  

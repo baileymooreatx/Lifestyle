@@ -33,9 +33,9 @@ cabbage." It was first cultivated in the Mediterranean region over 2,000 years
 ago and reached the U.S. via Italian immigrants in the 18th–19th centuries.  
 
 The most common variety is **Calabrese** (named after Calabria, Italy), with
-large 4–8 in. heads on thick stalks. All parts are edible: florets, stalk, and 
-leaves. It's one of the most nutrient-dense vegetables, particularly rich in 
-vitamins C and K, fiber, and sulfur-containing phytochemicals like 
+large 4–8 in. heads on thick stalks. All parts are edible: florets, stalk, and
+leaves. It's one of the most nutrient-dense vegetables, particularly rich in
+vitamins C and K, fiber, and sulfur-containing phytochemicals like
 sulforaphane.  
 
 ## Nutritional Profile
@@ -97,7 +97,7 @@ Light steaming (2–3 min) or eating raw preserves the most.
 One cup provides **92–102 mcg of vitamin K1** (77–85% DV). This is one of the
 richest vegetable sources. Vitamin K1:
 
-- Activates **osteocalcin**, the protein that binds calcium into bone matrix. 
+- Activates **osteocalcin**, the protein that binds calcium into bone matrix.
   Critical for preventing osteoporosis.
 - Is essential for normal **blood clotting** (activates clotting factors II,
   VII, IX, X)
@@ -130,11 +130,11 @@ then activates the **Nrf2 pathway** — a master genetic switch that:
 - Clinical trials in China showed broccoli sprout consumption **reduced DNA
   damage** from environmental carcinogens
 
-**Important caveat:** Raw broccoli has **10 times more bioavailable 
-sulforaphane** than cooked. However, one study found mild heating (140°F / 60°C) 
-can actually *increase* sulforaphane availability to ~98% by making the 
-precursor more accessible, while aggressive steaming (5+ min) drops it to ~4%. 
-Adding **mustard seed powder** (which contains its own myrosinase) to cooked 
+**Important caveat:** Raw broccoli has **10 times more bioavailable
+sulforaphane** than cooked. However, one study found mild heating (140°F / 60°C)
+can actually *increase* sulforaphane availability to ~98% by making the
+precursor more accessible, while aggressive steaming (5+ min) drops it to ~4%.
+Adding **mustard seed powder** (which contains its own myrosinase) to cooked
 broccoli can boost sulforaphane bioavailability by a **factor of 4**.
 
 ## Anti-Inflammatory & Antioxidant Compounds

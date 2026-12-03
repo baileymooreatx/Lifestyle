@@ -14,8 +14,8 @@ Horseradish is a root vegetable. It is the hardy, perennial root of the
 *Armoracia rusticana* plant, which belongs to the *Brassicaceae* family (also
 known as the mustard or cabbage family). This makes it closely related to other
 root vegetables and cruciferous vegetables like radishes, mustard, wasabi,
-[broccoli](Broccoli.md), and cabbage. It is primarily cultivated and consumed 
-as a pungent **condiment** or spice due to its intense heat, botanically and 
+[broccoli](Broccoli.md), and cabbage. It is primarily cultivated and consumed
+as a pungent **condiment** or spice due to its intense heat, botanically and
 culinarily, it is classified as a vegetable root.  
 
 ## Nutritional Profile  
@@ -43,8 +43,8 @@ Here's the nutrient profile for **1 teaspoon (5 g) of prepared horseradish**.
 | Zinc                                 | 0.04 mg    |                0% |
 | [Choline](../../Supplements/Choline.md) | 0.33 mg    |                0% |
 
-Values are based on prepared horseradish (USDA data). Raw horseradish differs 
-slightly, e.g., raw is higher in vitamin C (~1.25 mg per tsp) and lower in 
+Values are based on prepared horseradish (USDA data). Raw horseradish differs
+slightly, e.g., raw is higher in vitamin C (~1.25 mg per tsp) and lower in
 sodium.
 
 ## Health Benefits

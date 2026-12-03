@@ -57,13 +57,13 @@ The micronutrient profile is dominated by **vitamin A** (as beta-carotene), with
 100g providing significantly more than the daily recommended intake for adults.
 It is also a robust source of:
 
-* **Potassium**: ~486 mg (approx. 10% of Daily Value), crucial for blood
+- **Potassium**: ~486 mg (approx. 10% of Daily Value), crucial for blood
   pressure regulation.
-* **Vitamin C**: ~15–20 mg, supporting immune function and collagen synthesis.
-* **Manganese**: ~0.4 mg, essential for bone health and metabolism.
-* **Vitamin B6**: Supports neurotransmitter synthesis and homocysteine
+- **Vitamin C**: ~15–20 mg, supporting immune function and collagen synthesis.
+- **Manganese**: ~0.4 mg, essential for bone health and metabolism.
+- **Vitamin B6**: Supports neurotransmitter synthesis and homocysteine
   regulation.
-* **Magnesium & Iron**: Present in moderate amounts, contributing to energy
+- **Magnesium & Iron**: Present in moderate amounts, contributing to energy
   production and oxygen transport.
 
 ## Beta-Carotene Conversion to Vitamin A
@@ -122,27 +122,27 @@ levels.
 ## Blood Sugar Regulation
 
 Despite their starchy nature, sweet potatoes have a **medium glycemic index
-(GI)**, especially when boiled. Their high **fiber** content slows the 
-absorption of sugar into the bloodstream, preventing rapid spikes in blood 
-glucose. They also contain **resistant starch**, which improves insulin 
-sensitivity and helps regulate blood sugar levels, making them a suitable 
+(GI)**, especially when boiled. Their high **fiber** content slows the
+absorption of sugar into the bloodstream, preventing rapid spikes in blood
+glucose. They also contain **resistant starch**, which improves insulin
+sensitivity and helps regulate blood sugar levels, making them a suitable
 carbohydrate source for individuals with diabetes when consumed in moderation.
 
 Clinical studies suggest sweet potatoes, particularly specific extracts like
 **Caiapo** (from white-skinned varieties), improve glycemic control through
 multiple pathways:
 
-* **Insulin Sensitivity**: Compounds in sweet potatoes can lower **HbA1c**
+- **Insulin Sensitivity**: Compounds in sweet potatoes can lower **HbA1c**
   levels (a marker of long-term blood sugar control) by improving how cells
   respond to insulin.
-* **Enzyme Inhibition**: Flavonoids and phenolic acids inhibit **α-amylase** and
+- **Enzyme Inhibition**: Flavonoids and phenolic acids inhibit **α-amylase** and
   **α-glucosidase**, enzymes responsible for breaking down starch into glucose.
   This slows carbohydrate digestion, preventing rapid post-meal blood sugar
   spikes.
-* **Pancreatic Protection**: Animal studies indicate that sweet potato extracts
+- **Pancreatic Protection**: Animal studies indicate that sweet potato extracts
   may protect pancreatic beta cells (which produce insulin) from oxidative
   stress and damage, preserving the body's natural insulin production.
-* **Gene Expression**: Orange-fleshed varieties have been shown to upregulate 
+- **Gene Expression**: Orange-fleshed varieties have been shown to upregulate
   **[GLP-1](../../Body/SatietyHormones.md)** (a hormone that stimulates insulin
   secretion) and downregulate **DPP-4** (an enzyme that breaks down GLP-1).
 
@@ -186,19 +186,19 @@ alone.
 The method of preparation drastically alters the bioavailability and retention
 of nutrients:
 
-* **Boiling (Best for Beta-Carotene)**: Boiling retains up to **92%** of
+- **Boiling (Best for Beta-Carotene)**: Boiling retains up to **92%** of
   beta-carotene, significantly higher than baking. The moist heat softens cell
   walls, making the nutrient more absorbable. It also results in a lower
   glycemic index compared to baking.
-* **Baking/Roasting (Highest Nutrient Loss)**: Prolonged exposure to high dry
+- **Baking/Roasting (Highest Nutrient Loss)**: Prolonged exposure to high dry
   heat can destroy over **50%** of beta-carotene and up to two-thirds of
   antioxidants in the skin. It also caramelizes natural sugars, raising the
   glycemic index.
-* **Air-frying** preserves more nutrients than traditional baking when making
+- **Air-frying** preserves more nutrients than traditional baking when making
   chips or fries.
-* **Microwaving**: A rapid method that preserves water-soluble vitamins (like
+- **Microwaving**: A rapid method that preserves water-soluble vitamins (like
   vitamin C) well due to short cooking times and minimal water usage.
-* **Cooling (Resistant Starch)**: Refrigerating cooked sweet potatoes
+- **Cooling (Resistant Starch)**: Refrigerating cooked sweet potatoes
   (regardless of initial cooking method) increases **resistant starch** content
   by retrogradation. This starch acts as a prebiotic and further lowers the
   glycemic response upon reheating or eating cold.
@@ -213,18 +213,18 @@ The most significant distinction between organic and conventional sweet potatoes
 lies in pesticide exposure, though the risk profile for sweet potatoes is
 generally low compared to other produce.
 
-* **Residue Levels**: According to USDA data, just under **60%** of conventional
+- **Residue Levels**: According to USDA data, just under **60%** of conventional
   sweet potato samples contain any detectable pesticide residues, significantly
   lower than the **90–95%** found in white potatoes.
-* **Chemical Specifics**: Unlike white potatoes, conventional sweet potatoes are
+- **Chemical Specifics**: Unlike white potatoes, conventional sweet potatoes are
   rarely treated with **chlorpropham** (a sprout inhibitor banned in the EU);
   less than **1%** of samples show detectable levels.
-* **EWG Ranking**: The Environmental Working Group (EWG) typically places sweet
+- **EWG Ranking**: The Environmental Working Group (EWG) typically places sweet
   potatoes near the **"Clean Fifteen"** list (low pesticide load), though some
   recent 2025/2026 reports have flagged them for increased monitoring.
   Regardless, their thick skin acts as a natural barrier, making conventional
   options a safe choice for most consumers.
-* **Organic Advantage**: Certified organic sweet potatoes have **no detected
+- **Organic Advantage**: Certified organic sweet potatoes have **no detected
   synthetic pesticide residues**, eliminating even the minimal risk associated
   with conventional farming and avoiding cross-contamination issues common in
   storage facilities.
@@ -234,17 +234,17 @@ generally low compared to other produce.
 Research indicates that the farming method has a **negligible impact** on the
 core macronutrient and vitamin profile of the vegetable.
 
-* **Core Nutrients**: Both organic and conventional sweet potatoes provide
+- **Core Nutrients**: Both organic and conventional sweet potatoes provide
   identical amounts of **beta-carotene (vitamin A)**, **fiber**, **potassium**,
   and **vitamin C**. The variety (orange vs. purple) and growing conditions (
   soil quality, climate) influence nutrient levels far more than organic status.
-* **Antioxidant Variance**: Some studies suggest organic sweet potatoes may
+- **Antioxidant Variance**: Some studies suggest organic sweet potatoes may
   contain **slightly higher levels of antioxidants** (phenolics and
   anthocyanins). This is attributed to the "stress response" in organic plants,
   which produce more defensive compounds in the absence of synthetic pesticides.
   However, this difference is often marginal and unlikely to impact overall
   health significantly in the context of a balanced diet.
-* **Contaminants**: Organic potatoes avoid synthetic fungicides and herbicides
+- **Contaminants**: Organic potatoes avoid synthetic fungicides and herbicides
   entirely, whereas conventional ones may carry trace amounts within regulatory
   limits.
 
@@ -265,11 +265,11 @@ Washing and scrubbing them thoroughly is sufficient to minimize residue.
 
 Choosing **organic** is primarily beneficial for:
 
-* **Risk Aversion**: Individuals wishing to eliminate *all* synthetic pesticide
+- **Risk Aversion**: Individuals wishing to eliminate *all* synthetic pesticide
   exposure, however small.
-* **Skin Consumption**: Those who frequently eat the skin (where residues
+- **Skin Consumption**: Those who frequently eat the skin (where residues
   concentrate) and want to avoid peeling.
-* **Environmental Ethics**: Consumers prioritizing support for sustainable
+- **Environmental Ethics**: Consumers prioritizing support for sustainable
   farming practices that reduce chemical runoff and improve soil carbon.
 
 ## Storage
@@ -285,13 +285,13 @@ the potatoes are subsequently fried or roasted at high heat.
 
 The optimal storage environment mimics a root cellar:
 
-* **Temperature**: Maintain a cool range between **55°F and 60°F (13°C–16°C)**.
+- **Temperature**: Maintain a cool range between **55°F and 60°F (13°C–16°C)**.
   Temperatures above 60°F encourage sprouting, while those below 50°F cause
   chilling injury and nutrient degradation.
-* **Humidity**: Aim for **85–90% relative humidity**. This prevents the tubers
+- **Humidity**: Aim for **85–90% relative humidity**. This prevents the tubers
   from shriveling and losing moisture-soluble vitamins like **vitamin C**, while
   avoiding excess dampness that promotes mold.
-* **Light & Air**: Store in a **dark, well-ventilated** area. Exposure to light
+- **Light & Air**: Store in a **dark, well-ventilated** area. Exposure to light
   can trigger the production of solanine (though less common than in regular
   potatoes) and degrade light-sensitive nutrients. Good airflow prevents the
   buildup of carbon dioxide and ethylene gas.
@@ -312,10 +312,10 @@ before cooking** to preserve the protective skin barrier.
 Once cut, the protective skin is breached, making the flesh vulnerable to
 oxidation (browning) and nutrient loss.
 
-* **Method**: Submerge cut pieces completely in **cold water** in an airtight
+- **Method**: Submerge cut pieces completely in **cold water** in an airtight
   container.
-* **Location**: Refrigerate immediately.
-* **Duration**: Use within **24 hours** for maximum nutrient retention; they
+- **Location**: Refrigerate immediately.
+- **Duration**: Use within **24 hours** for maximum nutrient retention; they
   remain safe for up to 3–4 days, but water-soluble vitamins (like vitamin C and
   B vitamins) will leach into the water over time.
 
@@ -324,12 +324,12 @@ oxidation (browning) and nutrient loss.
 Cooked sweet potatoes should be cooled completely and stored in an airtight
 container in the refrigerator.
 
-* **Duration**: They remain safe and nutritious for **3 to 5 days**.
-* **Nutrient Boost**: Interestingly, refrigerating cooked sweet potatoes
+- **Duration**: They remain safe and nutritious for **3 to 5 days**.
+- **Nutrient Boost**: Interestingly, refrigerating cooked sweet potatoes
   increases their **resistant starch** content through retrogradation. This
   enhances their prebiotic benefits and lowers their glycemic index, making them
   even healthier for blood sugar control when reheated or eaten cold.
-* **Freezing**: For long-term storage, cooked sweet potatoes can be frozen for 
+- **Freezing**: For long-term storage, cooked sweet potatoes can be frozen for
   **10–12 months**. Blanching or fully cooking before freezing preserves texture
   and nutrients better than freezing raw.
 
@@ -339,8 +339,8 @@ For those growing their own or buying in bulk, **curing** is a critical step
 before long-term storage. Immediately after harvest, sweet potatoes should be
 held at **80–85°F (27–29°C)** with **85–90% humidity** for **7–10 days**.
 
-* **Purpose**: This process heals minor cuts and bruises, thickens the skin to
-  prevent decay, and converts starches to sugars, enhancing flavor and 
+- **Purpose**: This process heals minor cuts and bruises, thickens the skin to
+  prevent decay, and converts starches to sugars, enhancing flavor and
   **beta-carotene** availability.
-* **Result**: Properly cured potatoes have a significantly longer shelf life and
+- **Result**: Properly cured potatoes have a significantly longer shelf life and
   higher nutritional stability during storage than uncured ones.

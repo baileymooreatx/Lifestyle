@@ -20,9 +20,9 @@
 # Tart Cherries
 
 Tart cherries (*Prunus cerasus*, especially the **Montmorency** variety) support
-sleep. A 2012 randomized controlled trial found that drinking Montmorency tart 
-cherry juice for 7 days increased melatonin levels and improved both sleep 
-duration and efficiency compared to placebo. The effect is thought to be more 
+sleep. A 2012 randomized controlled trial found that drinking Montmorency tart
+cherry juice for 7 days increased melatonin levels and improved both sleep
+duration and efficiency compared to placebo. The effect is thought to be more
 gradual and sustained than a melatonin supplement because it supports the  
 body's own production rather than delivering a single large dose.
 
@@ -77,37 +77,37 @@ but lose nearly all the fiber and get a more concentrated sugar load.
 
 ### Anti-inflammatory & antioxidant
 
-The high anthocyanin concentration (highest of any common cherry) inhibits 
-COX-1/COX-2 enzymes, reducing inflammatory cascades. Some studies compare the 
+The high anthocyanin concentration (highest of any common cherry) inhibits
+COX-1/COX-2 enzymes, reducing inflammatory cascades. Some studies compare the
 effect to low-dose ibuprofen. This is the single most well-supported benefit.
 
 ### Muscle recovery & exercise performance  
 
-A 2021 meta-analysis (14 studies, ~294 people) found moderate benefits for 
-strength/power recovery. Marathon runners who drank tart cherry juice for 5 days 
-before a race recovered strength faster and showed ~12% less muscle pain. A 2025 
+A 2021 meta-analysis (14 studies, ~294 people) found moderate benefits for
+strength/power recovery. Marathon runners who drank tart cherry juice for 5 days
+before a race recovered strength faster and showed ~12% less muscle pain. A 2025
 review found ~9% greater strength recovery vs. placebo.
 
 ### Sleep  
 
 Tart cherries (*Prunus cerasus*, especially the **Montmorency** variety) support
 sleep through a combination of compounds working together:
-  - **Melatonin** — They're one of the few natural food sources of this
-    sleep-regulating hormone (about 2–13 ng per gram). The amount is small, but
-    studies show consuming tart cherry juice significantly raises urinary
-    melatonin levels.
-  - **Tryptophan** — An essential amino acid the body converts to serotonin and
-    then to melatonin, giving your body raw materials to produce *more* of its own
-    melatonin.
-  - **Procyanidin B-2** — A compound that inhibits the IDO enzyme, which normally
-    breaks down tryptophan, leaving more available for melatonin production.
-  - **Anthocyanins** — Anti-inflammatory antioxidants that reduce inflammation, a
-    known disruptor of sleep architecture.
-
+- **Melatonin** — They're one of the few natural food sources of this
+  sleep-regulating hormone (about 2–13 ng per gram). The amount is small, but
+  studies show consuming tart cherry juice significantly raises urinary
+  melatonin levels.
+- **Tryptophan** — An essential amino acid the body converts to serotonin and
+  then to melatonin, giving your body raw materials to produce *more* of its own
+  melatonin.
+- **Procyanidin B-2** — A compound that inhibits the IDO enzyme, which normally
+  breaks down tryptophan, leaving more available for melatonin production.
+- **Anthocyanins** — Anti-inflammatory antioxidants that reduce inflammation, a
+  known disruptor of sleep architecture.
+  
 - **Gout & arthritis** — Associated with fewer gout flares (lower uric acid).
   The evidence here is observational; no large controlled trial has confirmed it
   yet, but the anti-inflammatory mechanism is plausible.
-
+  
 - **Cardiometabolic health** — Modest effects on lowering blood pressure,
   improving lipid profiles, and modulating blood glucose. The polyphenols
   support endothelial function.
@@ -118,12 +118,12 @@ sleep through a combination of compounds working together:
 
 ### Bone health (emerging)  
 
-Novel research suggests a gut–bone axis whereby tart cherry polyphenols may 
+Novel research suggests a gut–bone axis whereby tart cherry polyphenols may
 enhance bone formation, though this is still early-stage.
 
 ### Cognitive function  
 
-Some evidence for improved memory and brain function, but human trials are 
+Some evidence for improved memory and brain function, but human trials are
 limited.
 
 ## Key Caveats
@@ -136,5 +136,5 @@ limited.
   replace medical care for gout, cardiovascular disease, or chronic pain.
 
 ## My Preferred Brand  
- 
+
 [Herbaila Dried Montmorency Tart Cherries](https://www.amazon.com/dp/B08Z5QXBK1/)

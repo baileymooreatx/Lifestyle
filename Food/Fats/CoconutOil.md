@@ -158,8 +158,8 @@ consumed.
 ## Supplementation
 
 While coconut oil is a natural source of MCTs, it contains only about 54% MCTs
-(mostly lauric acid), whereas purified MCT oil is concentrated (often 100% C8 
-and C10). For therapeutic benefits like rapid ketosis or weight loss, purified 
+(mostly lauric acid), whereas purified MCT oil is concentrated (often 100% C8
+and C10). For therapeutic benefits like rapid ketosis or weight loss, purified
 MCT oil is generally more effective than coconut oil. A typical effective dose
 ranges from **15 to 30 grams (1 or 2 tablespoons) per day**, though it is
 recommended to start with smaller amounts (e.g., 1 teaspoon) to assess
@@ -197,13 +197,13 @@ Coconut oil is naturally shelf-stable and **does not require refrigeration**
 under normal conditions. It remains solid below **76°F (24°C)** and liquefies
 above this temperature; cycling between these states does not harm the oil.
 
-* **Pantry/Cupboard:** Ideal for daily use. Keep the container in a dark
+- **Pantry/Cupboard:** Ideal for daily use. Keep the container in a dark
   cupboard away from the stove or oven to prevent heat exposure.
-* **Refrigeration:** Optional but beneficial in hot climates or for long-term
+- **Refrigeration:** Optional but beneficial in hot climates or for long-term
   storage. Refrigeration slows oxidation and can extend the shelf life of virgin
   coconut oil to **3+ years** (compared to 2 or 3 years in a pantry). Note that
   refrigerated oil becomes very hard and difficult to scoop.
-* **Freezing:** Suitable for bulk storage. Freezing preserves nutritional value
+- **Freezing:** Suitable for bulk storage. Freezing preserves nutritional value
   almost indefinitely without damaging the fat structure. Portioning oil into
   ice cube trays before freezing allows for easy use.
 
@@ -212,11 +212,11 @@ above this temperature; cycling between these states does not harm the oil.
 The choice of container and handling practices significantly impacts nutrient
 retention.
 
-* **Airtight Seals:** Always keep the lid tightly sealed to minimize exposure to
+- **Airtight Seals:** Always keep the lid tightly sealed to minimize exposure to
   oxygen, the main driver of rancidity.
-* **Material:** **Glass jars** are preferred over plastic to prevent chemical
+- **Material:** **Glass jars** are preferred over plastic to prevent chemical
   leaching. Dark or opaque glass offers extra protection against light.
-* **Contamination Prevention:** Moisture introduces bacteria and mold. Always
+- **Contamination Prevention:** Moisture introduces bacteria and mold. Always
   use **clean, dry utensils** and avoid double-dipping. Never introduce water
   into the jar.
 
@@ -234,9 +234,9 @@ antioxidants in less processed oils fight rancidity:
 
 Even with proper storage, check for signs of rancidity before use. Discard the
 oil if it develops a **sour, stale, or "off" smell** (resembling old paint),
-changes color to yellow, or tastes bitter. Solidification or melting alone is 
+changes color to yellow, or tastes bitter. Solidification or melting alone is
 **not** a sign of spoilage.
 
 ## My Preferred Brand  
 
-[Parachute Naturalz Organic Virgin Coconut Oil, Cold Pressed, Unrefined, Non-Hydrogenated ](https://www.amazon.com/dp/B0DZCZCTVK/)  
+[Parachute Naturalz Organic Virgin Coconut Oil, Cold Pressed, Unrefined, Non-Hydrogenated](https://www.amazon.com/dp/B0DZCZCTVK/)  

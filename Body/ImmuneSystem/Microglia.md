@@ -19,18 +19,18 @@
 for ~5–10% of all brain cells and are the *only* leukocytes that reside within
 the brain parenchyma behind the blood-brain barrier (BBB).  
 
-In health, they patrol, prune synapses, and support neurons. In disease, they 
-become the primary engine of **neuroinflammation**, making them both protectors 
+In health, they patrol, prune synapses, and support neurons. In disease, they
+become the primary engine of **neuroinflammation**, making them both protectors
 and destroyers of the central nervous system.
 
 ## Origin
 
-Unlike other glial cells (astrocytes, oligodendrocytes) which derive from 
+Unlike other glial cells (astrocytes, oligodendrocytes) which derive from
 **neuroectoderm**, microglia originate from **erythro-myeloid progenitors (EMPs)
 in the embryonic yolk sac**. They invade the developing brain around embryonic
-day 8.5 to 9.5 (mouse) or ~4.5 to 5.5 weeks gestation (human), before the 
-BBB is fully formed. Once established, they **self-renew locally** throughout 
-life and are **not** replenished by circulating monocytes under homeostatic 
+day 8.5 to 9.5 (mouse) or ~4.5 to 5.5 weeks gestation (human), before the
+BBB is fully formed. Once established, they **self-renew locally** throughout
+life and are **not** replenished by circulating monocytes under homeostatic
 conditions — making them a truly distinct tissue-resident population.
 
 ## Two Morphological States
@@ -69,7 +69,7 @@ This transition (ramified → amoeboid) is the CNS analog of macrophage
 
 ## Pattern Recognition Receptor (PRR) Expression  
 
-Microglia express the same PRR families discussed in 
+Microglia express the same PRR families discussed in
 [Pattern Recognition Receptor](PatternRecognitionReceptor.md).  
 
 | Pattern Recognition Receptor                | Ligand                            | Output                                                  |
@@ -88,7 +88,7 @@ disease** (α-synuclein).
 
 ## Connection to the Microbiome
 
-Gut-derived [short chain fatty acids (SCFAs)](../ShortChainFattyAcid.md), 
+Gut-derived [short chain fatty acids (SCFAs)](../ShortChainFattyAcid.md),
 especially [butyrate](../Butyrate.md), reach the brain via:
 
 - Circulating metabolites crossing the BBB

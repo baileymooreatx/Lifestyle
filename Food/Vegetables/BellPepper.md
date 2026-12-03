@@ -21,8 +21,8 @@
 # Bell Peppers
 
 Bell peppers are nutrient-dense vegetables (botanically fruits) that offer
-significant health advantages, particularly due to their exceptionally high 
-**vitamin C** content and diverse antioxidant profile. Unlike chili peppers, 
+significant health advantages, particularly due to their exceptionally high
+**vitamin C** content and diverse antioxidant profile. Unlike chili peppers,
 bell
 peppers lack capsaicin, making them sweet and non-irritating while still
 providing robust nutritional value.
@@ -33,18 +33,18 @@ Bell peppers are low in calories but rich in essential vitamins, minerals, and
 fiber. A single medium red bell pepper provides approximately **169% of the
 daily recommended intake (RDI)** for vitamin C, surpassing many citrus fruits.
 
-* **Vitamin C:** Critical for immune function, collagen synthesis, and iron
+- **Vitamin C:** Critical for immune function, collagen synthesis, and iron
   absorption. Red peppers contain nearly three times more vitamin C than green
   peppers.
-* **Vitamin A (Beta-Carotene):** Abundant in red and orange varieties, this
+- **Vitamin A (Beta-Carotene):** Abundant in red and orange varieties, this
   provitamin supports vision and skin health. One cup of red peppers can provide
   nearly the entire daily requirement.
-* **Vitamin B6 and Folate (B9):** Essential for red blood cell formation,
+- **Vitamin B6 and Folate (B9):** Essential for red blood cell formation,
   nervous system health, and fetal development during pregnancy.
-* **Vitamin K1 and vitamin E:** Important for blood clotting, bone health, and
+- **Vitamin K1 and vitamin E:** Important for blood clotting, bone health, and
   protecting nerves and muscles from oxidative damage.
-* **Potassium:** Helps regulate blood pressure and fluid balance.
-* **Fiber:** A medium pepper provides about 2–3 grams of fiber, aiding digestion
+- **Potassium:** Helps regulate blood pressure and fluid balance.
+- **Fiber:** A medium pepper provides about 2–3 grams of fiber, aiding digestion
   and gut health.
 
 ## Immune and Cellular Health
@@ -66,7 +66,7 @@ beta-carotene, which the body converts to vitamin A, essential for night vision.
 
 ## Cardiovascular and Metabolic Health
 
-Regular consumption supports heart health through multiple mechanisms. 
+Regular consumption supports heart health through multiple mechanisms.
 **Potassium** helps manage blood pressure, while **fiber** aids in lowering LDL
 cholesterol. Antioxidants like **lycopene** (in red peppers) and **capsanthin**
 reduce inflammation and oxidative stress within the cardiovascular system.
@@ -97,13 +97,13 @@ Bell peppers are generally safe for daily consumption and are a staple in
 anti-inflammatory diets. However, individuals with specific sensitivities should
 note:
 
-* **Digestive Sensitivity:** The fiber content may cause gas or bloating in some
+- **Digestive Sensitivity:** The fiber content may cause gas or bloating in some
   people if consumed in large quantities.
-* **Nightshade Family:** As members of the nightshade family, peppers may
+- **Nightshade Family:** As members of the nightshade family, peppers may
   trigger inflammation or pain in individuals with specific autoimmune
   conditions or nightshade intolerances, though this is less common than with
   spicy peppers.
-* **Preparation:** Raw peppers retain the most vitamin C, as cooking can reduce
+- **Preparation:** Raw peppers retain the most vitamin C, as cooking can reduce
   this nutrient by up to 25%. However, cooking with a small amount of healthy
   fat can improve the absorption of fat-soluble vitamins like A and E.
 
@@ -112,15 +112,15 @@ note:
 The primary recommendation to buy organic bell peppers stems from their
 consistently high levels of **pesticide residue** when grown conventionally.
 Because they have thin, edible skins that absorb chemicals easily, they
-frequently appear on the 
-[Environmental Working Group's "Dirty Dozen" list](https://static.ewg.org/upload/pdf/EWG_SG-26_Guide-Print_C02.pdf), 
+frequently appear on the
+[Environmental Working Group's "Dirty Dozen" list](https://static.ewg.org/upload/pdf/EWG_SG-26_Guide-Print_C02.pdf),
 making them a top priority for organic purchase to minimize chemical exposure.  
 
 ### Pesticide Residue Concerns
 
 Conventional bell peppers are heavily treated with synthetic pesticides and
-herbicides to protect the crop from insects. Unlike produce with thick, 
-inedible peels (like avocados or pineapples), bell peppers are eaten whole, 
+herbicides to protect the crop from insects. Unlike produce with thick,
+inedible peels (like avocados or pineapples), bell peppers are eaten whole,
 meaning consumers ingest any residues present on the skin.
 
 Data from the Environmental Working Group indicates that nearly **90% of
@@ -138,11 +138,11 @@ into the flesh.
 Beyond pesticide avoidance, organic bell peppers may offer enhanced nutritional
 benefits, though the data is sometimes debated.
 
-* **Higher Antioxidant Levels:** Research, including a notable Polish study
+- **Higher Antioxidant Levels:** Research, including a notable Polish study
   published in the *Journal of the Science of Food and Agriculture*, found that
   organic bell peppers contain **significantly higher levels of vitamin C,
   carotenoids, and phenolic compounds** compared to conventional varieties.
-* **Soil Health:** Proponents suggest that organic farming practices, which
+- **Soil Health:** Proponents suggest that organic farming practices, which
   focus on building healthy soil without synthetic fertilizers, allow plants to
   develop stronger natural defenses, resulting in higher antioxidant production.
 
@@ -170,19 +170,19 @@ farming method alone.
 Deciding whether to buy organic bell peppers involves balancing health
 priorities, budget, and environmental values.
 
-* **Prioritize Organic:** If minimizing pesticide exposure is your top concern,
+- **Prioritize Organic:** If minimizing pesticide exposure is your top concern,
   especially for children or during pregnancy, organic is the clear choice given
   the high residue rates on conventional peppers.
-* **Budget Strategy:** If cost is a constraint, consider buying **frozen organic
+- **Budget Strategy:** If cost is a constraint, consider buying **frozen organic
   bell peppers**, which are often cheaper than fresh and retain high nutritional
-  value. Alternatively, focus your organic budget on the 
-  "[Dirty Dozen](../Produce.md#dirty-dozen)" items, 
+  value. Alternatively, focus your organic budget on the
+  "[Dirty Dozen](../Produce.md#dirty-dozen)" items,
   including bell peppers, and buy conventional for produce with thick skins.
-* **[Washing](../Produce.md#nontoxic-vegetable-wash):** 
+- **[Washing](../Produce.md#nontoxic-vegetable-wash):**
   If buying conventional, wash peppers thoroughly under running
   water to reduce surface residues, acknowledging that this will not remove all
   chemicals.
 
 Ultimately, while organic bell peppers offer distinct advantages in safety and
-potential nutrition, eating plenty of vegetables (organic or conventional) 
+potential nutrition, eating plenty of vegetables (organic or conventional)
 remains the most important factor for a healthy diet.

@@ -40,8 +40,8 @@
 
 # Strawberries
 
-Strawberries are a nutrient-dense [superfood](../Superfood.md) low in calories 
-but rich in essential vitamins, minerals, and powerful antioxidants. They offer 
+Strawberries are a nutrient-dense [superfood](../Superfood.md) low in calories
+but rich in essential vitamins, minerals, and powerful antioxidants. They offer
 significant benefits for heart health, immunity, and disease prevention.
 
 ## Key Nutrients
@@ -136,7 +136,7 @@ in humans:
   before a high-carbohydrate/fat meal significantly attenuates the spike in
   inflammatory markers (IL-6 and CRP) that typically occurs after eating. This
   "blunting" effect helps prevent the acute inflammatory stress that contributes
-  to [insulin resistance](../../Body/InsulinResistance.md) and endothelial damage over 
+  to [insulin resistance](../../Body/InsulinResistance.md) and endothelial damage over
   time.
 
 ## Key Anti-Inflammatory Compounds
@@ -166,10 +166,10 @@ Strawberries combat inflammation through multiple biological pathways:
   master switch that controls the expression of many inflammatory genes.
   Blocking this pathway prevents the cascade of inflammation before it starts.  
 - **[Gut Microbiome](../../Body/Microbiome.md) Modulation**: By promoting  
-  the growth of beneficial bacteria (like *Faecalibacterium*) that produce 
-  anti-inflammatory [short-chain fatty acids (SCFAs)](../../Body/ShortChainFattyAcid.md), 
-  strawberries improve gut barrier function. This prevents "leaky gut," a 
-  condition where toxins enter the bloodstream and trigger systemic 
+  the growth of beneficial bacteria (like *Faecalibacterium*) that produce
+  anti-inflammatory [short-chain fatty acids (SCFAs)](../../Body/ShortChainFattyAcid.md),
+  strawberries improve gut barrier function. This prevents "leaky gut," a
+  condition where toxins enter the bloodstream and trigger systemic
   inflammation.  
 - **Oxidative Stress Reduction**: Inflammation and oxidative stress are
    cyclical; one fuels the other. Strawberries' high antioxidant capacity
@@ -265,7 +265,7 @@ strawberry-specific flavonoids:
 
 With approximately 3 grams of fiber per cup, strawberries promote healthy
 digestion and prevent constipation. Emerging research also indicates that
-strawberry consumption can positively impact the [gut microbiome](../../Body/Microbiome.md), 
+strawberry consumption can positively impact the [gut microbiome](../../Body/Microbiome.md),
 increasing bacteria associated with lean body mass and longevity.
 
 Strawberries act as a prebiotic, actively reshaping the gut environment rather
@@ -273,10 +273,10 @@ than just feeding existing bacteria. Clinical interventions in healthy elderly
 adults revealed:
 
 - **Increase in Beneficial Bacteria**: Significant increases in
-  *Faecalibacterium* and *Prevotella*, genera known for producing 
+  *Faecalibacterium* and *Prevotella*, genera known for producing
   [short-chain fatty acids (SCFAs)](../../Body/ShortChainFattyAcid.md) like  
-  [butyrate](../../Body/Butyrate.md) and 
-  [propionate](../../Body/Propionate.md), which reduce inflammation and support 
+  [butyrate](../../Body/Butyrate.md) and
+  [propionate](../../Body/Propionate.md), which reduce inflammation and support
   gut lining integrity.  
 - **Decrease in Pathogens**: A reduction in potentially pathogenic bacteria and
   a lowered Firmicutes-to-Bacteroidetes ratio, a marker often associated with
@@ -291,7 +291,7 @@ adults revealed:
 The timing of strawberry consumption significantly impacts their metabolic
 benefits:
 
-- **Pre-Meal Advantage**: Consuming strawberries (or a strawberry beverage) 
+- **Pre-Meal Advantage**: Consuming strawberries (or a strawberry beverage)
   **two hours before a meal** results in significantly lower blood glucose levels
   over the subsequent 10 hours compared to eating them with or after the meal.
   This suggests they prime the body's insulin signaling.
@@ -356,8 +356,8 @@ the "fresh" fruit.
   transit and on shelves. During this time, vitamin C levels can drop by
   **30–50%**.
 
-A frozen strawberry picked and frozen at peak redness is often **more 
-nutritious** than a "fresh" strawberry that has been in transit for a week, even 
+A frozen strawberry picked and frozen at peak redness is often **more
+nutritious** than a "fresh" strawberry that has been in transit for a week, even
 if the fresh one looks firmer.  
 
 ### Practical Considerations
@@ -404,9 +404,9 @@ The most critical distinction lies in chemical safety, particularly for frozen
 products:
 
 - **"[Dirty Dozen](../Produce.md#dirty-dozen)" Status**: Strawberries
-  consistently top the Environmental   Working Group's "Dirty Dozen" list. USDA 
+  consistently top the Environmental   Working Group's "Dirty Dozen" list. USDA
   testing has found that **99% of conventional strawberries** contain detectable
-  pesticide residues, with nearly 30% containing 10 or more different 
+  pesticide residues, with nearly 30% containing 10 or more different
   pesticides.  
 - **Frozen Specifics**: Contrary to the belief that freezing reduces pesticides,
   residues are "locked in" during the flash-freezing process. Some data suggests
@@ -430,7 +430,7 @@ Recent market data indicates a significant but variable cost gap:
 - **Average Premium**: Organic berries generally command a **56% to 66% price
   premium** over conventional berries at the retail level. For frozen
   strawberries specifically, this often translates to organic options costing
-  roughly **$5.00 to $7.00 per pound** compared to **$3.00 to $4.50 per 
+  roughly **$5.00 to $7.00 per pound** compared to **$3.00 to $4.50 per
   pound** for conventional.
 - **Unit Pricing**: In standard 16 oz (1 lb) bags, conventional unsweetened
   frozen strawberries typically retail for **$3.00 to $5.00**, whereas organic
@@ -461,7 +461,7 @@ than the sticker price suggests. Since organic frozen strawberries contain
 (compared to detectable levels on 99% of conventional berries), the extra cost
 effectively pays for higher nutrient density and reduced toxic exposure. For
 consumers prioritizing the "[Dirty Dozen](../Produce.md#dirty-dozen)" list
-items, the premium is often considered a necessary investment in long-term 
+items, the premium is often considered a necessary investment in long-term
 health.  
 
 While both organic and conventional frozen strawberries offer excellent fiber

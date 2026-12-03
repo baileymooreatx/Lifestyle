@@ -1,5 +1,5 @@
 # Supplements  
-A list of my daily supplements    
+A list of my daily supplements  
   
 | **Supplement**                                                                                                          | **Dosage**                                                                                                                                                                                |
 |:------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -11,7 +11,7 @@ A list of my daily supplements
 | [Creatine](./Creatine.md)                                                                                               | 5g creatine monohydrate (micronized)<br/>Take in the morning, before meals, one hour before bed up to four times per day for (20 g total)                                                 |
 | [D3 & K2](https://www.amazon.com/dp/B07YMJLTR6)                                                                         | 10,000 IU D3 as cholecalciferol<br/>200 μg K2 as menaquinone-7 (MK-7)<br/>Take in the morning with fat                                                                                    |
 | [E-400](https://www.amazon.com/dp/B001F0R6AQ)                                                                           | 268 mg Vitamin E (as d-alpha Tocopherol Acetate)<br/>Take once per day with a meal                                                                                                        |
-| [Extra Virgin Olive Oil](../Food/Fats/ExtraVirginOliveOil.md)                                                           | 1 tablespoon<br/>Take in the morning, when hungry, and one hour before bed                                                                                                                | 
+| [Extra Virgin Olive Oil](../Food/Fats/ExtraVirginOliveOil.md)                                                           | 1 tablespoon<br/>Take in the morning, when hungry, and one hour before bed                                                                                                                |
 | [Fish Oil](https://www.amazon.com/dp/B07L45XQBR)                                                                        | Omega-3 Fish Oil 4,200 mg<br/>Total Omega-3 Fatty Acids 2,290 mg<br/>EPA (Eicosapentaenoic Acid) 1,200 mg<br/>DHA (Docosahexaenoic Acid) 900 mg<br/>Other Omega-3 Fatty Acids 190 mg      |
 | [Ginger powder](../Food/Spices/Ginger.md)                                                                               | 1 teaspoon<br/>Take in the morning and one hour before bed                                                                                                                                |
 | [Hydroxymethylbutyrate](HMB.md) ([HMB](https://www.amazon.com/dp/B0F5M5HXC3)) <br/>DEPRECATED                         | 1 g calcium β-Hydroxy β-methylbutyrate monohydrate in [coconut oil](../Food/Fats/CoconutOil.md)<br/>Take in the morning                                                                         |
@@ -23,7 +23,7 @@ A list of my daily supplements
 | [Methylated Multivitamin for Women](https://www.amazon.com/dp/B0F8FWJN2Q/)                                              | See Methylated Multivitamin for Women Details table below.<br/>Take 2 capsules with a meal                                                                                                |
 | [Niacin](https://www.amazon.com/NOW-Niacin-Sustained-Release-Tablets/dp/B00028LV8K) (sustained release) <br/>DEPRECATED | 500 mg niacin (B-6) as nicotinic acid<br/>Take one hour before bed                                                                                                                        |
 | [Turmeric](../Food/Spices/Turmeric.md) with [black pepper](../Food/Spices/BlackPepper.md)                               | 450 mg Turmeric Extract (Curcuma longa root)<br/>150 mg Turmeric Extract standardized to 95% Curcuminoids<br/>Ginger and Black Pepper extracts 2400 mg in MCT oil<br/>Take in the morning |
- 
+
 ## Methylated Multivitamin for Women Details  
 
 | **Nutrient**                                                                                    | **Amount** | **% Daily Value** |
@@ -36,7 +36,7 @@ A list of my daily supplements
 | Thiamine (as thiamin mononitrate) (B1)                                                          |       6 mg |              500% |
 | Riboflavin (as riboflavin 5' phosphate) (Activated B2)                                          |      10 mg |              769% |
 | Niacin (as niacinamide) (No Flush Niacin) (B3)                                                  |      16 mg |              100% |
-| Vitamin B6 (as pyridoxal 5' phosphate) (Activated B6)                                           |       8 mg |              471% | 
+| Vitamin B6 (as pyridoxal 5' phosphate) (Activated B6)                                           |       8 mg |              471% |
 | Folate (as L-5-Methyltetrahydrofolate) (Activated B9 Folate)                                    | 680 μg DFE |              170% |
 | Vitamin B12 (as methylcobalamin) (Activated B12)                                                |       1 mg |           41,667% |
 | Biotin (as d-biotin)                                                                            |       1 mg |            3,333% |

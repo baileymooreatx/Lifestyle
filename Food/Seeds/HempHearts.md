@@ -80,9 +80,9 @@ reducing inflammation and supporting cardiovascular health.
 A single serving contains nearly **5 grams of fat**, predominantly
 polyunsaturated fats, including:
 
-* **Alpha-linolenic acid (ALA)**: An essential omega-3 fatty acid linked to
+- **Alpha-linolenic acid (ALA)**: An essential omega-3 fatty acid linked to
   heart health.
-* **Gamma-linolenic acid (GLA)**: An omega-6 fatty acid with anti-inflammatory
+- **Gamma-linolenic acid (GLA)**: An omega-6 fatty acid with anti-inflammatory
   properties that may help with skin conditions and hormonal balance.
 
 Unlike animal sources of fat, hemp hearts are **cholesterol-free**.
@@ -92,18 +92,18 @@ Unlike animal sources of fat, hemp hearts are **cholesterol-free**.
 Hemp hearts are nutrient-dense, providing significant percentages of daily
 recommended values in a small serving:
 
-* **Magnesium**: A 3-tablespoon serving offers about **210 mg**, roughly **50%
+- **Magnesium**: A 3-tablespoon serving offers about **210 mg**, roughly **50%
   of the daily requirement**. Magnesium is vital for blood sugar regulation,
   bone density, and muscle function.
-* **Phosphorus**: Provides approximately **70% of the daily value**, essential
+- **Phosphorus**: Provides approximately **70% of the daily value**, essential
   for building strong bones and teeth.
-* **Iron**: Contains about **13% of the daily value**, which is particularly
+- **Iron**: Contains about **13% of the daily value**, which is particularly
   beneficial for plant-based eaters who need to monitor non-heme iron intake.
-* **Zinc**: Offers around **20% of the daily needs**, supporting immune system
+- **Zinc**: Offers around **20% of the daily needs**, supporting immune system
   health.
-* **Manganese**: A single serving can exceed **100% of the daily value**, aiding
+- **Manganese**: A single serving can exceed **100% of the daily value**, aiding
   in metabolism and bone formation.
-* **B Vitamins**: Rich in **Thiamine (B1)** and **vitamin E**, an antioxidant
+- **B Vitamins**: Rich in **Thiamine (B1)** and **vitamin E**, an antioxidant
   that protects cells from damage.
 
 ## Heart and Cardiovascular Health
@@ -137,18 +137,18 @@ age.
 Due to their soft texture and mild taste, hemp hearts require no grinding or
 soaking and can be eaten raw. Common ways to consume them include:
 
-* **Smoothies and Shakes**: Blended in for a protein boost without altering
+- **Smoothies and Shakes**: Blended in for a protein boost without altering
   flavor.
-* **Toppings**: Sprinkled over yogurt, oatmeal, cereal, or salads for added
+- **Toppings**: Sprinkled over yogurt, oatmeal, cereal, or salads for added
   crunch and nutrition.
-* **Baking**: Mixed into muffin, bread, or cookie batters.
-* **Hemp Milk**: Blended with water and strained to create a dairy-free milk
+- **Baking**: Mixed into muffin, bread, or cookie batters.
+- **Hemp Milk**: Blended with water and strained to create a dairy-free milk
   alternative.
 
 ## False Positive on Drug Screening
 
-It is **possible but highly unlikely** for consuming hemp hearts to cause a 
-failed drug test, provided they are from a reputable source and consumed in 
+It is **possible but highly unlikely** for consuming hemp hearts to cause a
+failed drug test, provided they are from a reputable source and consumed in
 normal dietary amounts.
 
 ### The Risk Factors
@@ -156,16 +156,16 @@ normal dietary amounts.
 While hemp hearts naturally contain negligible THC, the risk of a positive test
 stems from **external contamination** rather than the seed itself.
 
-* **Surface Contamination**: Research indicates that up to **90% of THC on hemp
+- **Surface Contamination**: Research indicates that up to **90% of THC on hemp
   seeds sits on the surface**, acquired during harvesting or processing when
   seeds contact resin-rich parts of the plant. Hulled hearts generally carry
   less risk than whole seeds because the outer shell (where contamination
   resides) is removed.
-* **Consumption Volume**: Experts suggest that an individual would need to
+- **Consumption Volume**: Experts suggest that an individual would need to
   consume **very large quantities** (e.g., an entire bag or more daily) to
   accumulate enough THC metabolites to exceed the standard federal screening
   cutoff of **50 ng/mL**.
-* **Product Quality**: The primary variable is manufacturing. Poorly cleaned
+- **Product Quality**: The primary variable is manufacturing. Poorly cleaned
   seeds or products mislabeled as "hemp hearts" that actually contain flower
   extracts can trigger positives.
 
@@ -187,12 +187,12 @@ It is crucial to distinguish between the two stages of drug testing:
 If you are subject to strict drug testing protocols (e.g., **DOT transportation,
 military, probation, or competitive sports**):
 
-* **Cease Consumption**: The safest approach is to stop eating hemp hearts and
+- **Cease Consumption**: The safest approach is to stop eating hemp hearts and
   other hemp-derived products **2–3 weeks** before a scheduled test to eliminate
   any risk of accumulation.
-* **Verify Sources**: Ensure products are third-party tested and explicitly
+- **Verify Sources**: Ensure products are third-party tested and explicitly
   state "THC-free" or comply with the **< 0.3% THC** federal limit.
-* **Disclose Usage**: If you test positive on an initial screen, immediately
+- **Disclose Usage**: If you test positive on an initial screen, immediately
   inform the Medical Review Officer (MRO) of your dietary hemp consumption; they
   can order the necessary confirmatory testing to clear your name.
 
@@ -204,4 +204,4 @@ they can last up to a year.
 
 ## My Preferred Brand
 
-[Micro Ingredients Organic Hemp Seeds Shelled Hemp Hearts ](https://www.amazon.com/dp/B0G2ZVFD3J)  
+[Micro Ingredients Organic Hemp Seeds Shelled Hemp Hearts](https://www.amazon.com/dp/B0G2ZVFD3J)  

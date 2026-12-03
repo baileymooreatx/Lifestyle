@@ -71,8 +71,8 @@ adults with elevated LDL. A separate study in the *Journal of the American
 College of Nutrition* reported that just a half-cup of beans daily dropped total
 and LDL cholesterol by **more than 8%** — compared to 2–3% from a half-cup of
 oatmeal. Black beans also contain **saponins and quercetin**, which have
-independent cholesterol-lowering and anti-atherosclerotic properties. In a 
-small randomized trial, participants' **blood pressures were lower** after 
+independent cholesterol-lowering and anti-atherosclerotic properties. In a
+small randomized trial, participants' **blood pressures were lower** after
 eating black beans, attributed to improved blood vessel relaxation.
 
 ## Blood Sugar & Insulin Resistance
@@ -85,25 +85,25 @@ in black beans also help the body respond to glucose in a more beneficial way.
 
 ## Gut Health & Microbiome
 
-The 15 g of fiber per cup (including resistant starch) feeds 
-[beneficial gut bacteria](../../Body/Microbiome.md) and stimulates 
-production of [short-chain fatty acids](../../Body/ShortChainFattyAcid.md) 
-like [butyrate](../../Body/Butyrate.md). The USDA Agricultural Research Service study 
-found black beans **restored the balance of gut bacteria** in obese mice, 
-decreasing the Firmicutes-to-Bacteroidetes ratio by 64% and significantly 
+The 15 g of fiber per cup (including resistant starch) feeds
+[beneficial gut bacteria](../../Body/Microbiome.md) and stimulates
+production of [short-chain fatty acids](../../Body/ShortChainFattyAcid.md)
+like [butyrate](../../Body/Butyrate.md). The USDA Agricultural Research Service study
+found black beans **restored the balance of gut bacteria** in obese mice,
+decreasing the Firmicutes-to-Bacteroidetes ratio by 64% and significantly
 reducing inflammatory bacteria such as *Blautia* and *Clostridium*.
 
-The **Firmicutes-to-Bacteroidetes (F/B) ratio** compares the relative abundance 
+The **Firmicutes-to-Bacteroidetes (F/B) ratio** compares the relative abundance
 of the two most abundant bacterial phyla in the human gut.
 
-* Firmicutes – more efficient at fermenting complex carbohydrates and extracting 
+- Firmicutes – more efficient at fermenting complex carbohydrates and extracting
   calories from fiber
-* Bacteroidetes – tend to dominate in leaner individuals and are associated 
+- Bacteroidetes – tend to dominate in leaner individuals and are associated
   with less aggressive calorie extraction
 
-A higher F/B ratio (Firmicutes dominance) has been linked in research to 
-obesity, type 2 diabetes, metabolic syndrome, and low-grade inflammation. The 
-proposed mechanism is that a Firmicutes-rich microbiome harvests more energy 
+A higher F/B ratio (Firmicutes dominance) has been linked in research to
+obesity, type 2 diabetes, metabolic syndrome, and low-grade inflammation. The
+proposed mechanism is that a Firmicutes-rich microbiome harvests more energy
 from the same diet, promoting fat storage.
 
 ## Weight Management
@@ -137,6 +137,6 @@ fiber content.
 
 - As with other legumes, the iron is [non-heme](NonHemeIron.md), so pairing
   black beans with a vitamin C source (lemon juice, tomatoes, peppers)
-  significantly improves absorption. 
-- Canned black beans can be high in sodium (~300+ mg per half cup), so draining 
+  significantly improves absorption.
+- Canned black beans can be high in sodium (~300+ mg per half cup), so draining
   and rinsing helps.

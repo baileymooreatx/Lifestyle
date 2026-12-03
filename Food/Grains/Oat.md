@@ -147,7 +147,7 @@ Phytic acid is the primary antinutrient in oats. It chelates iron, zinc, and
 calcium in the gut, making them unavailable. Here's the catch that surprises
 most people:
 
-**Commercial oats are kilned** (steamed at 100–120 °C before packaging), which 
+**Commercial oats are kilned** (steamed at 100–120 °C before packaging), which
 **destroys their natural phytase enzyme**. This means simply soaking them in
 water does very little — the enzyme that would break down phytic acid is already
 dead.
@@ -185,7 +185,7 @@ overnight oat** wins:
 
 1. **Soak oats in kefir or plain yogurt** (not just milk) for **12–16 hours** at
    room temperature or in the fridge.
-2. The live cultures produce **active phytase**, cutting phytic acid by 60–80%, 
+2. The live cultures produce **active phytase**, cutting phytic acid by 60–80%,
    far beyond what water soaking achieves on kilned oats.
 3. No heat means **low GI** and **intact beta-glucan** (the raw form releases
    more during digestion).

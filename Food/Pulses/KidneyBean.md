@@ -52,7 +52,7 @@ do for your body:
 
 ## Blood Sugar Control  
 
-The combination of fiber, protein, and resistant starch gives kidney beans a 
+The combination of fiber, protein, and resistant starch gives kidney beans a
 **low glycemic index** (~32–53). This slows glucose absorption after meals,
 making them a strong food choice for managing type 2 diabetes or insulin
 resistance.
@@ -71,10 +71,10 @@ starch-digesting inhibitors that further slow carb absorption.
 
 ## Gut & Colon Health  
 
-The fiber and resistant starch act as **prebiotics**, feeding beneficial 
-[gut bacteria](../../Body/Microbiome.md). Fermentation produces 
-[short-chain fatty acids](../../Body/ShortChainFattyAcid.md) 
-([butyrate](../../Body/Butyrate.md), [propionate](../../Body/Propionate.md)) 
+The fiber and resistant starch act as **prebiotics**, feeding beneficial
+[gut bacteria](../../Body/Microbiome.md). Fermentation produces
+[short-chain fatty acids](../../Body/ShortChainFattyAcid.md)
+([butyrate](../../Body/Butyrate.md), [propionate](../../Body/Propionate.md))
 that nourish colon cells and may reduce the risk of **colorectal cancer**.
 
 ## Rich in Micronutrients  
@@ -93,12 +93,12 @@ chronic inflammation.
 
 ## Caveats
 
-- Raw or undercooked kidney beans contain **phytohaemagglutinin**, a toxic 
+- Raw or undercooked kidney beans contain **phytohaemagglutinin**, a toxic
   lectin. Always boil them thoroughly (at least 10 minutes) before eating.
 - As with other legumes, the iron is [non-heme](NonHemeIron.md), so pairing
   kidney beans with a vitamin C source (lemon juice, tomatoes, peppers)
   significantly improves absorption.
-- Kidney beans contain **phytates** (phytic acid), which bind to the iron and 
-  make it even less available. So the actual amount of iron you absorb from a 
-  cup of kidney beans is considerably lower than the 5.2 mg on the label 
+- Kidney beans contain **phytates** (phytic acid), which bind to the iron and
+  make it even less available. So the actual amount of iron you absorb from a
+  cup of kidney beans is considerably lower than the 5.2 mg on the label
   suggests.

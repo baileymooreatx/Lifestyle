@@ -40,20 +40,20 @@ actively suppress inflammatory pathways in the body.
 
 ### Key Anti-Inflammatory Compounds
 
-The anti-inflammatory effect is largely attributed to **flavonoids** and 
+The anti-inflammatory effect is largely attributed to **flavonoids** and
 **limonoids**, which function differently than simple antioxidants:
 
-* **Hesperidin and Diosmin:** These are the predominant flavonoids in lemons.
+- **Hesperidin and Diosmin:** These are the predominant flavonoids in lemons.
   Studies show they inhibit the **NF-κB signaling pathway**, a primary regulator
   of the immune response to infection and inflammation. By blocking this
   pathway, hesperidin reduces the production of pro-inflammatory cytokines like
   **TNF-α**, **IL-1β**, and **IL-6**, which are markers for chronic diseases
   including arthritis and heart disease.
-* **Eriocitrin and Vicenin-2:** Unique to citrus, these compounds have
+- **Eriocitrin and Vicenin-2:** Unique to citrus, these compounds have
   demonstrated potent ability to reduce oxidative stress and inflammation in
   cellular studies, often outperforming common antioxidants in neutralizing free
   radicals that trigger inflammation.
-* **Limonene:** Found abundantly in the **peel and pith** (the white part), this
+- **Limonene:** Found abundantly in the **peel and pith** (the white part), this
   terpene has been shown to reduce inflammation in animal models of arthritis
   and colitis. It works by modulating immune cell activity and reducing
   swelling.
@@ -63,19 +63,19 @@ The anti-inflammatory effect is largely attributed to **flavonoids** and
 Research supports the therapeutic potential of lemons for specific inflammatory
 conditions.
 
-* **Arthritis and Joint Pain:** A study on adjuvant-induced arthritis in mice
+- **Arthritis and Joint Pain:** A study on adjuvant-induced arthritis in mice
   found that **lemon fruit peel extract** significantly reduced joint swelling,
   inflammatory cell infiltration, and bone destruction. The extract lowered
   markers like **C-reactive protein (CRP)** and **TNF-α** more effectively than
   some standard controls, suggesting the peel is a potent source of
   anti-inflammatory agents.
-* **Gout and Uric Acid:** Clinical observations indicate that consuming lemon
+- **Gout and Uric Acid:** Clinical observations indicate that consuming lemon
   juice can help lower **uric acid levels** in the blood. In a study involving
   patients with gout or hyperuricemia, daily consumption of lemon juice over six
   weeks reduced uric acid, likely by stimulating the release of calcium
   carbonate which neutralizes uric acid, thereby reducing the inflammation
   associated with gout attacks.
-* **Cardiovascular Inflammation:** The flavonoids in lemons help reduce systemic
+- **Cardiovascular Inflammation:** The flavonoids in lemons help reduce systemic
   inflammation linked to atherosclerosis (hardening of the arteries). By
   preventing the oxidation of LDL cholesterol and reducing vascular
   inflammation, these compounds contribute to heart health.
@@ -92,7 +92,7 @@ recommended.
    consume these critical compounds.
 2. **Combine with Healthy Fats:** Some flavonoids are fat-soluble. Consuming
    lemon with a source of healthy fat (like olive oil or
-   [avocado](../Vegetables/Avocado.md)) may improve the absorption of these 
+   [avocado](../Vegetables/Avocado.md)) may improve the absorption of these
    bioactive compounds.
 3. **Fresh vs. Processed:** Fresh lemon juice retains the highest level of
    active enzymes and vitamins. While "black lemon" (dried lemon) also shows
@@ -144,10 +144,10 @@ therapy" as a dietary treatment for patients prone to kidney stones.
 
 Consuming lemons alongside iron-rich foods significantly boosts the body's
 ability to absorb [non-heme iron](../Pulses/NonHemeIron.md), the type of iron
-found in plant sources. Vitamin C converts non-heme iron into a form that is 
-easier for the body to utilize. This is particularly beneficial for vegetarians 
-and vegans, as it helps prevent iron-deficiency anemia, a condition 
-characterized by fatigue and weakness due to insufficient oxygen transport in 
+found in plant sources. Vitamin C converts non-heme iron into a form that is
+easier for the body to utilize. This is particularly beneficial for vegetarians
+and vegans, as it helps prevent iron-deficiency anemia, a condition
+characterized by fatigue and weakness due to insufficient oxygen transport in
 the blood.
 
 ## Digestive Health and Weight Management
@@ -180,10 +180,10 @@ resulting in blistering or discoloration.
 
 ## Storage
 
-To maximize the retention of **vitamin C** and other nutrients in lemons, 
+To maximize the retention of **vitamin C** and other nutrients in lemons,
 **refrigeration** is significantly superior to room temperature storage. Research
 indicates that storing lemons at room temperature leads to a rapid decline in
-nutritional quality, with fruits losing up to **19% of their citric acid** and 
+nutritional quality, with fruits losing up to **19% of their citric acid** and
 **27% of volatile aroma compounds** within just 10 days. In contrast,
 refrigeration slows down the enzymatic reactions that degrade nutrients,
 effectively "locking in" vitamin C, flavonoids, and antioxidants.
@@ -195,11 +195,11 @@ refrigerator, ideally in a **sealed plastic bag or airtight container** with
 minimal excess air. This method maintains high humidity (around 80-90%),
 preventing the lemons from drying out while keeping them cool.
 
-* **Duration:** Properly stored this way, lemons remain fresh and nutrient-dense
+- **Duration:** Properly stored this way, lemons remain fresh and nutrient-dense
   for **4 to 6 weeks**.
-* **Comparison:** Lemons left on the counter typically last only **1 week**
+- **Comparison:** Lemons left on the counter typically last only **1 week**
   before becoming dry, moldy, or nutrient-depleted.
-* **Tip:** Bring refrigerated lemons to room temperature for about 30 minutes
+- **Tip:** Bring refrigerated lemons to room temperature for about 30 minutes
   before juicing to maximize juice yield, as cold lemons release less liquid.
 
 ### Freezing for Long-Term Nutrient Lock
@@ -209,14 +209,14 @@ preserve the full spectrum of nutrients. Freezing halts enzymatic activity
 almost completely, retaining vitamin C and bioactive compounds for **3 to 4
 months** (or up to a year with slight texture changes).
 
-* **Whole Fruit Benefit:** Freezing allows you to use the **entire lemon** (
+- **Whole Fruit Benefit:** Freezing allows you to use the **entire lemon** (
   peel, pith, and juice). The peel contains up to **10 times more vitamins**
   than the juice alone, including high concentrations of **d-limonene** and
   bioflavonoids often discarded in fresh usage.
-* **Method:** Wash and dry lemons thoroughly, place them in a freezer-safe bag,
+- **Method:** Wash and dry lemons thoroughly, place them in a freezer-safe bag,
   and freeze solid. You can grate the frozen lemon directly into dishes or thaw
   slightly to juice.
-* **Juice:** Squeezed lemon juice can also be frozen in ice cube trays,
+- **Juice:** Squeezed lemon juice can also be frozen in ice cube trays,
   preserving its acidity and vitamin C content for over 6 months with negligible
   nutrient loss.
 

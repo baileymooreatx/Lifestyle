@@ -41,7 +41,7 @@ cardiovascular health, brain function, and disease prevention due to their high
 content of **healthy fats**, **antioxidants**, **fiber**, and essential
 **micronutrients**.  
 
-They are a staple ingredient in chocolate spreads like *Nutella*, with most 
+They are a staple ingredient in chocolate spreads like *Nutella*, with most
 production centered in *Turkey*.
 
 ## Nutritional Profile
@@ -62,21 +62,21 @@ provides a concentrated source of energy and nutrients:
 
 ## Anti-Inflammatory and Antioxidant
 
-Hazelnuts contain a unique profile of healthy fats and potent antioxidants that 
-actively reduce inflammatory markers in the body, particularly 
+Hazelnuts contain a unique profile of healthy fats and potent antioxidants that
+actively reduce inflammatory markers in the body, particularly
 **high-sensitivity C-reactive protein (hs-CRP)**.
 
 ### Key Anti-Inflammatory Compounds
 
 The anti-inflammatory power of hazelnuts stems from three primary components.
 
-* **Proanthocyanidins:** Hazelnuts have the **highest concentration** of these
+- **Proanthocyanidins:** Hazelnuts have the **highest concentration** of these
   flavonoids among all tree nuts. Found primarily in the **skin**, they are
   powerful antioxidants that neutralize free radicals and inhibit inflammatory
   pathways.
-* **Monounsaturated Fats:** Rich in **oleic acid** (the same fat in olive oil),
+- **Monounsaturated Fats:** Rich in **oleic acid** (the same fat in olive oil),
   hazelnuts help lower systemic inflammation and improve endothelial function.
-* **Vitamin E & Magnesium:** These micronutrients work synergistically to
+- **Vitamin E & Magnesium:** These micronutrients work synergistically to
   protect cell membranes from oxidative stress, a primary trigger for chronic
   inflammation.
 
@@ -85,16 +85,16 @@ The anti-inflammatory power of hazelnuts stems from three primary components.
 Research demonstrates that regular hazelnut consumption can significantly lower
 inflammation, though results can vary by study design and population:
 
-* **Reduction in CRP:** A notable study involving individuals with high
+- **Reduction in CRP:** A notable study involving individuals with high
   cholesterol found that a diet where hazelnuts comprised 18–20% of total
   calories significantly reduced **hs-CRP** and other inflammatory markers after
   just four weeks. Another study showed that consuming **60 grams** daily for 12
   weeks reduced inflammation in overweight and obese individuals.
-* **Gene Expression:** A 2019 pilot study revealed that eating **40 grams** of
+- **Gene Expression:** A 2019 pilot study revealed that eating **40 grams** of
   hazelnuts daily for six weeks upregulated genes responsible for antioxidant
   defense (such as *SOD1* and *CAT*) and anti-inflammatory activity, suggesting
   a genetic mechanism for their benefits.
-* **Mixed Results:** Some systematic reviews note that while hazelnuts
+- **Mixed Results:** Some systematic reviews note that while hazelnuts
   consistently improve lipid profiles, their effect on inflammatory markers like
   **IL-6** is sometimes modest or non-significant in healthy,
   normocholesterolemic populations, indicating they may be most effective for
@@ -104,12 +104,12 @@ inflammation, though results can vary by study design and population:
 
 To harness the full anti-inflammatory potential:
 
-* **Eat the Skin:** Since **proanthocyanidins** are concentrated in the brown
+- **Eat the Skin:** Since **proanthocyanidins** are concentrated in the brown
   skin, choose **raw, unblanched** hazelnuts. Roasting is acceptable, but avoid
   removing the skin.
-* **Consistent Dosage:** Studies showing benefits typically used doses between
+- **Consistent Dosage:** Studies showing benefits typically used doses between
   **30 and 60 grams** (approx. 20 to 40 kernels) per day.
-* **Replace, Don't Add:** To avoid weight gain (which can increase
+- **Replace, Don't Add:** To avoid weight gain (which can increase
   inflammation), use hazelnuts to replace less healthy fats (like processed
   snacks or saturated fats) rather than simply adding them to your current diet.
 
@@ -157,29 +157,29 @@ stabilize blood sugar levels.
 
 ## Key Benefits for Older Adults
 
-* **Cholesterol and Lipid Management:** Hazelnuts are exceptionally rich in
+- **Cholesterol and Lipid Management:** Hazelnuts are exceptionally rich in
   **monounsaturated fats** (specifically oleic acid), which have been shown to
   significantly lower **LDL ("bad") cholesterol** and triglycerides while
   maintaining or increasing **HDL ("good") cholesterol**. A systematic review
   confirmed that daily consumption (29–69 grams) leads to measurable
   improvements in lipid profiles, reducing the risk of atherosclerosis and heart
   disease.
-* **Blood Sugar and Insulin Sensitivity:** Research indicates that hazelnuts can
+- **Blood Sugar and Insulin Sensitivity:** Research indicates that hazelnuts can
   improve **insulin sensitivity** and reduce fasting insulin levels. In a
   12-week study involving 50 adults with metabolic syndrome, a daily intake of
   just 7.5 grams of hazelnuts (as part of a mixed nut diet) led to significant
-  decreases in fasting insulin and 
-  [HOMA-IR](../../Body/InsulinResistance.md#homeostatic-model-assessment-of-insulin-resistance-homa-ir) 
+  decreases in fasting insulin and
+  [HOMA-IR](../../Body/InsulinResistance.md#homeostatic-model-assessment-of-insulin-resistance-homa-ir)
   (a marker of insulin resistance).
   Their high fiber content also helps stabilize post-meal blood glucose spikes.
-* **Vitamin E and Magnesium Boost:** Older adults are often deficient in
+- **Vitamin E and Magnesium Boost:** Older adults are often deficient in
   **vitamin E** and **magnesium**, two nutrients critical for metabolic health.
   Hazelnuts are one of the best dietary sources of vitamin E (alpha-tocopherol),
   a potent antioxidant that protects cells from oxidative stress and
   inflammation. Studies specifically in adults over 55 show that daily hazelnut
   consumption significantly increases blood magnesium levels and improves
   vitamin E status, supporting both bone health and cognitive function.
-* **Inflammation Reduction:** The high concentration of antioxidants, including
+- **Inflammation Reduction:** The high concentration of antioxidants, including
   **proanthocyanidins**, helps lower systemic inflammation. Chronic inflammation
   is a root cause of metabolic syndrome, and reducing markers like C-reactive
   protein (CRP) and interleukin-6 (IL-6) is crucial for long-term management.
@@ -203,8 +203,8 @@ to support heart health and provide essential nutrients like **vitamin E** and
 Some nutritional guidelines suggest slight variations based on gender and
 caloric needs.
 
-* **Women:** Approximately **20–25 grams** (15–20 hazelnuts) per day.
-* **Men:** Approximately **30–35 grams** (20–25 hazelnuts) per day.
+- **Women:** Approximately **20–25 grams** (15–20 hazelnuts) per day.
+- **Men:** Approximately **30–35 grams** (20–25 hazelnuts) per day.
 
 These adjusted portions account for differences in average daily energy
 requirements while ensuring the intake of beneficial nutrients remains
@@ -214,13 +214,13 @@ effective.
 
 Depending on your dietary objectives, the ideal serving may shift:
 
-* **Weight Loss:** Limit intake to **10–15 hazelnuts** (roughly 15 grams) to
+- **Weight Loss:** Limit intake to **10–15 hazelnuts** (roughly 15 grams) to
   manage calorie density while still gaining satiety benefits.
-* **Heart Health:** Studies suggest that consuming up to **1.5 ounces (42
+- **Heart Health:** Studies suggest that consuming up to **1.5 ounces (42
   grams)** daily can significantly improve cholesterol levels and reduce
   cardiovascular risk, provided these calories replace less healthy fats in the
   diet.
-* **Athletic Performance:** Active individuals may benefit from the higher end
+- **Athletic Performance:** Active individuals may benefit from the higher end
   of the spectrum (**30+ grams**) to support energy needs and muscle recovery.
 
 ### Practical Measurement
@@ -228,10 +228,10 @@ Depending on your dietary objectives, the ideal serving may shift:
 Since counting individual nuts can be tedious, use these visual cues for portion
 control:
 
-* **Volume:** A scant **¼ cup** or a small handful that fits comfortably in a
+- **Volume:** A scant **¼ cup** or a small handful that fits comfortably in a
   cupped hand.
-* **Weight:** If using a kitchen scale, aim for **28–30 grams**.
-* **Context:** If consuming other nuts or high-fat foods on the same day, reduce
+- **Weight:** If using a kitchen scale, aim for **28–30 grams**.
+- **Context:** If consuming other nuts or high-fat foods on the same day, reduce
   the hazelnut portion to maintain a total nut intake of roughly **30 grams**.
 
 ## Roasted vs. Raw
@@ -245,14 +245,14 @@ and antioxidants while leaving minerals and healthy fats largely intact.
 The most significant nutritional impact of roasting is the reduction of
 heat-sensitive compounds.
 
-* **B Vitamins:** **Thiamine (Vitamin B1)** is highly susceptible to heat;
+- **B Vitamins:** **Thiamine (Vitamin B1)** is highly susceptible to heat;
   roasting above 120°C can destroy more than **50%** of thiamine content.
   **Riboflavin (Vitamin B2)** levels also decrease, typically by **18–30%**,
   depending on the variety and roasting duration.
-* **Vitamin E:** As a fat-soluble antioxidant, vitamin E experiences a modest
+- **Vitamin E:** As a fat-soluble antioxidant, vitamin E experiences a modest
   decline (up to **10%**) during roasting, particularly at higher temperatures (
   above 140°C).
-* **Polyphenols:** The total antioxidant capacity, specifically
+- **Polyphenols:** The total antioxidant capacity, specifically
   **proanthocyanidins** concentrated in the skin, can decrease with prolonged
   heating. However, some studies suggest that roasting may increase the
   bioavailability of certain remaining antioxidants, partially offsetting the
@@ -263,13 +263,13 @@ heat-sensitive compounds.
 Contrary to common concerns, the core macronutrients in hazelnuts remain
 remarkably stable during standard roasting processes.
 
-* **Healthy Fats:** The beneficial **monounsaturated fats** (oleic acid) are
+- **Healthy Fats:** The beneficial **monounsaturated fats** (oleic acid) are
   heat-stable. While there is a slight relative decrease in **polyunsaturated
   fats** (linoleic acid) due to oxidation at very high temperatures, the overall
   fatty acid profile remains heart-healthy. Significant formation of harmful
   *trans* fats is negligible unless nuts are roasted at extreme temperatures or
   for excessive durations.
-* **Minerals and Protein:** Essential minerals like **manganese**,
+- **Minerals and Protein:** Essential minerals like **manganese**,
   **magnesium**, and **copper** are heat-stable and remain unaffected by
   roasting. Similarly, **protein** content and amino acid profiles show minimal
   changes, although the amino acid **lysine** can diminish slightly (around
@@ -295,11 +295,11 @@ interactions and conditions to consider.
 The most significant medical concern involves **allergic cross-reactivity**,
 particularly for individuals with **birch pollen allergies** (hay fever).
 
-* **Oral Allergy Syndrome (OAS):** Adults sensitized to birch pollen often react
+- **Oral Allergy Syndrome (OAS):** Adults sensitized to birch pollen often react
   to hazelnuts due to the similarity between the **Bet v 1** pollen allergen and
   the **Cor a 1** hazelnut protein. This typically causes mild symptoms like
   itching or swelling in the mouth and throat.
-* **Severe Allergy:** In contrast, children and individuals without pollen
+- **Severe Allergy:** In contrast, children and individuals without pollen
   allergies may be sensitized to storage proteins (**Cor a 9** and **Cor a
   14**), which can trigger severe, systemic reactions including anaphylaxis,
   even to roasted or processed hazelnuts.
@@ -309,10 +309,10 @@ particularly for individuals with **birch pollen allergies** (hay fever).
 Hazelnuts contain **moderate-to-high levels of oxalates** (approximately 25–35
 mg per ounce).
 
-* **Calcium Oxalate Stones:** Individuals with a history of **calcium oxalate
+- **Calcium Oxalate Stones:** Individuals with a history of **calcium oxalate
   kidney stones** should limit their intake. Consuming high-oxalate foods
   without adequate calcium can increase the risk of stone formation.
-* **Management:** If consumed, pairing hazelnuts with calcium-rich foods (like
+- **Management:** If consumed, pairing hazelnuts with calcium-rich foods (like
   yogurt or milk) can help bind oxalates in the gut before they reach the
   kidneys.
 
@@ -321,12 +321,12 @@ mg per ounce).
 Direct drug interactions are rare, but physiological effects may influence
 certain conditions.
 
-* **Blood Thinners (Warfarin):** Current data indicates **no known direct
+- **Blood Thinners (Warfarin):** Current data indicates **no known direct
   interaction** between hazelnuts and warfarin. However, because hazelnuts are
   rich in **vitamin E** (which has mild blood-thinning properties), patients on
   anticoagulants should maintain a consistent intake rather than suddenly
   increasing consumption, to avoid fluctuating INR levels.
-* **Blood Pressure & Diabetes Medications:** Hazelnuts naturally lower blood
+- **Blood Pressure & Diabetes Medications:** Hazelnuts naturally lower blood
   pressure and improve insulin sensitivity. While beneficial, this could
   theoretically **potentiate the effects** of antihypertensive or diabetes
   medications, potentially leading to levels that are too low. Patients on these
@@ -348,15 +348,15 @@ hazelnuts is **freezing** in an **airtight container**.
 Because hazelnuts have a high fat content (approx. 60%), they are highly
 susceptible to oxidation when exposed to air, heat, and light.
 
-* **Freezer (Best for Long-Term):** Store shelled hazelnuts in a heavy-duty
+- **Freezer (Best for Long-Term):** Store shelled hazelnuts in a heavy-duty
   freezer bag or airtight container at **-18°C (0°F)**. This preserves **healthy
   fats**, **vitamin E**, and **antioxidants** for up to **2 years** with
   negligible nutrient loss. Freezing effectively halts the enzymatic activity
   that causes spoilage.
-* **Refrigerator (Good for Medium-Term):** For use within a year, store in an
+- **Refrigerator (Good for Medium-Term):** For use within a year, store in an
   airtight container in the fridge. This slows oxidation significantly compared
   to room temperature.
-* **Pantry (Short-Term Only):** Unshelled hazelnuts can last **6–12 months** in
+- **Pantry (Short-Term Only):** Unshelled hazelnuts can last **6–12 months** in
   a cool, dark place. Shelled hazelnuts should only be kept in the pantry for
   **3–4 months** before the risk of rancidity increases sharply.
 
@@ -380,10 +380,10 @@ susceptible to oxidation when exposed to air, heat, and light.
 
 Discard hazelnuts immediately if you detect:
 
-* **Odor:** A sharp, paint-like, or chemical smell (indicates rancid oil).
-* **Taste:** A bitter, sour, or metallic flavor.
-* **Texture:** Soft, rubbery, or shriveled kernels instead of crisp and firm.
-* **Visual:** Dark spots, mold, or insect damage.
+- **Odor:** A sharp, paint-like, or chemical smell (indicates rancid oil).
+- **Taste:** A bitter, sour, or metallic flavor.
+- **Texture:** Soft, rubbery, or shriveled kernels instead of crisp and firm.
+- **Visual:** Dark spots, mold, or insect damage.
 
 ## My Preferred Brand
 

@@ -15,10 +15,10 @@
 
 # Propionate
 
-Propionate is a three-carbon 
-[short-chain fatty acid (SCFA)](./ShortChainFattyAcid.md) produced primarily by 
-gut microbial fermentation of dietary fiber. Its metabolic functions are 
-distinct from other SCFAs, particularly acetate, and span energy production, 
+Propionate is a three-carbon
+[short-chain fatty acid (SCFA)](./ShortChainFattyAcid.md) produced primarily by
+gut microbial fermentation of dietary fiber. Its metabolic functions are
+distinct from other SCFAs, particularly acetate, and span energy production,
 glucose homeostasis, lipid regulation, and signaling.
 
 ## Core Metabolic Pathway
@@ -30,7 +30,7 @@ to the liver, where it is activated to **propionyl-CoA** by acyl-CoA synthetase
 **Propionyl-CoA → D-methylmalonyl-CoA → L-methylmalonyl-CoA → succinyl-CoA**
 (via B₁₂-dependent methylmalonyl-CoA mutase)
 
-This is the **only SCFA pathway that enables tricarboxylic acid (TCA) cycle 
+This is the **only SCFA pathway that enables tricarboxylic acid (TCA) cycle
 anaplerosis**, replenishing cycle intermediates when they are depleted.
 
 ## Key Metabolic Functions
@@ -64,8 +64,8 @@ to systemic homeostasis.
 ## Foods that Increase Propionate Production
 
 The key is targeting the specific fiber types that propionate-producing
-bacteria (*Bacteroides*, *Prevotella*, 
-*[Akkermansia](../Supplements/Akkermansia.md)*, *Dialister*, 
+bacteria (*Bacteroides*, *Prevotella*,
+*[Akkermansia](../Supplements/Akkermansia.md)*, *Dialister*,
 *Phascolarctobacterium*) prefer to ferment.
 
 ### Top Fiber Types for Propionate
@@ -84,15 +84,15 @@ bacteria (*Bacteroides*, *Prevotella*,
 - **Highest-impact single foods:** Jerusalem artichoke (~10–22% inulin by
   weight), chicory root, cooked-and-cooled potatoes, green bananas, oats, and
   apples with skin.
-- **Legumes** ([beans](../Food/Pulses/Pulses.md), 
-  [lentils](../Food/Pulses/Lentil.md), [chickpeas](../Food/Pulses/Chickpea.md)) 
-  are particularly effective because they combine 
-  [resistant starch](../Supplements/ResistantStarch.md), inulin-type 
+- **Legumes** ([beans](../Food/Pulses/Pulses.md),
+  [lentils](../Food/Pulses/Lentil.md), [chickpeas](../Food/Pulses/Chickpea.md))
+  are particularly effective because they combine
+  [resistant starch](../Supplements/ResistantStarch.md), inulin-type
   fructans, and pectin in one food.
-- **Cooking tip:** Boil potatoes/rice/pasta, then **cool for at least 12 
-  hours** before eating. This converts digestible starch to resistant starch 
+- **Cooking tip:** Boil potatoes/rice/pasta, then **cool for at least 12
+  hours** before eating. This converts digestible starch to resistant starch
   (RS3), roughly doubling the fermentable substrate that reaches the colon.
-- **Fermented foods** ([yogurt](../Food/Fermented/Yogurt.md), 
+- **Fermented foods** ([yogurt](../Food/Fermented/Yogurt.md),
   [kefir](../Food/Fermented/Kefir.md), sauerkraut) can support microbial
   diversity and cross-feeding, but they don't directly supply large amounts of
   propionate.

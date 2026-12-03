@@ -35,7 +35,7 @@ Almonds, _Prunus dulcis_, are nutrient-dense seeds packed with healthy fats,
 fiber, protein, and essential micronutrients. A standard 1-ounce serving
 (approximately 28 grams or 23 almonds) provides roughly **161–165 calories** and
 delivers a significant portion of daily recommended values for several key
-nutrients. 
+nutrients.
 
 Botanically, an almond is a **seed** inside a fruit, related to
 peaches and cherries. most are produced in California.
@@ -66,14 +66,14 @@ changes.
 Despite roasting, almonds remain a potent anti-inflammatory food because their
 core bioactive compounds are largely stable.
 
-* **Healthy Fats:** The high content of **monounsaturated fats (oleic acid)**
+- **Healthy Fats:** The high content of **monounsaturated fats (oleic acid)**
   remains intact during roasting. These fats actively reduce inflammation by
   lowering NF-kB activation and inflammatory adhesion molecules.
-* **Minerals & Fiber:** **Magnesium**, fiber, and protein levels are heat-stable
+- **Minerals & Fiber:** **Magnesium**, fiber, and protein levels are heat-stable
   and continue to support metabolic health and lower inflammatory markers like
   **C-reactive protein (CRP)** and **IL-6**.
-* **Clinical Evidence:** Studies indicate that consuming roasted almonds
-  (specifically dry-roasted) significantly improves gut barrier function and 
+- **Clinical Evidence:** Studies indicate that consuming roasted almonds
+  (specifically dry-roasted) significantly improves gut barrier function and
   reduces intestinal inflammation in individuals with metabolic syndrome.
 
 ### Factors That Reduce Potency
@@ -81,15 +81,15 @@ core bioactive compounds are largely stable.
 The roasting process introduces specific changes that can blunt the
 anti-inflammatory effect:
 
-* **Vitamin E Loss:** Roasting degrades **alpha-tocopherol (vitamin E)** by
+- **Vitamin E Loss:** Roasting degrades **alpha-tocopherol (vitamin E)** by
   **20–50%** depending on temperature. Since vitamin E is a primary antioxidant
   that protects cells from oxidative stress, this loss reduces the nut's total
   antioxidant capacity.
-* **Formation of AGEs:** Heating almonds creates **Advanced Glycation End
+- **Formation of AGEs:** Heating almonds creates **Advanced Glycation End
   products (AGEs)**. Roasted almonds can contain **~20% more AGEs** than raw
   ones. Dietary AGEs are known to promote oxidative stress and inflammation,
   partially counteracting the nut's natural benefits.
-* **Acrylamide & Aldehydes:** High-temperature roasting generates **acrylamide**
+- **Acrylamide & Aldehydes:** High-temperature roasting generates **acrylamide**
   and hazardous aldehydes. While typically within safe limits, these compounds
   are pro-inflammatory in high doses and add a slight inflammatory load that raw
   almonds do not have.
@@ -99,12 +99,12 @@ anti-inflammatory effect:
 The anti-inflammatory status of roasted almonds heavily depends on **how they
 are processed**:
 
-* **Dry-Roasted (Unsalted):** These remain **strongly anti-inflammatory**. The
+- **Dry-Roasted (Unsalted):** These remain **strongly anti-inflammatory**. The
   absence of added ingredients preserves the heart-healthy fat profile.
-* **Oil-Roasted:** Often cooked in refined vegetable oils high in **omega-6
+- **Oil-Roasted:** Often cooked in refined vegetable oils high in **omega-6
   fatty acids**. Excess omega-6 can promote inflammation if not balanced with
   omega-3s, potentially negating the almond's benefits.
-* **Salted/Flavored:** High sodium intake is linked to increased inflammation
+- **Salted/Flavored:** High sodium intake is linked to increased inflammation
   and blood pressure. Sugar coatings (e.g., honey-roasted) cause blood sugar
   spikes that trigger inflammatory responses.
 
@@ -189,13 +189,13 @@ compounds**.
 **Raw almonds** are superior for maximizing micronutrient intake, particularly
 heat-sensitive vitamins.
 
-* **Vitamin E:** Roasting significantly degrades alpha-tocopherol (vitamin E).
+- **Vitamin E:** Roasting significantly degrades alpha-tocopherol (vitamin E).
   Studies indicate a **20% loss** at moderate temperatures (284°F/140°C) and up
   to **54% loss** at higher temperatures (320–340°F/160–170°C).
-* **B Vitamins:** **Thiamine (B1)** levels decrease during roasting, with
+- **B Vitamins:** **Thiamine (B1)** levels decrease during roasting, with
   greater losses at higher temperatures. However, **Riboflavin (B2)** remains
   stable.
-* **Antioxidants:** While roasting reduces native antioxidants like vitamin E,
+- **Antioxidants:** While roasting reduces native antioxidants like vitamin E,
   the Maillard reaction (browning) can generate new antioxidant compounds,
   though the net antioxidant capacity is generally lower than in raw almonds.
 
@@ -204,46 +204,46 @@ heat-sensitive vitamins.
 The macronutrient profile (protein, fiber, total fat) remains largely identical,
 but **roasted almonds are slightly more calorie-dense** by weight.
 
-* **Calories:** Due to moisture loss during heating, roasted almonds have less
+- **Calories:** Due to moisture loss during heating, roasted almonds have less
   water weight. Consequently, a 1-ounce serving of dry-roasted almonds contains
   roughly **167 calories** compared to **161 calories** in raw almonds.
-* **Fat:** The fat content per ounce appears slightly higher in roasted
+- **Fat:** The fat content per ounce appears slightly higher in roasted
   versions (15g vs. 14g) simply because the nuts are lighter and drier, not
   because fat is added (unless oil-roasted).
-* **Fiber & Protein:** These remain stable and are unaffected by the roasting
+- **Fiber & Protein:** These remain stable and are unaffected by the roasting
   process.
 
 ### Digestibility and Anti-Nutrients
 
 **Roasted almonds** often offer better digestibility for sensitive individuals.
 
-* **Enzyme Inhibitors:** Raw almonds contain enzyme inhibitors and **phytic
+- **Enzyme Inhibitors:** Raw almonds contain enzyme inhibitors and **phytic
   acid**, which can interfere with mineral absorption and cause digestive
   discomfort. Roasting deactivates these compounds, potentially increasing the
   bioavailability of minerals like magnesium and zinc.
-* **Texture:** The breakdown of cell walls during roasting makes the nut easier
+- **Texture:** The breakdown of cell walls during roasting makes the nut easier
   to chew and digest, which may improve nutrient absorption for some people.
 
 ### Safety and Chemical Compounds
 
-* **Acrylamide:** This potentially harmful compound forms in starchy foods
+- **Acrylamide:** This potentially harmful compound forms in starchy foods
   heated above 250°F (120°C). **Raw almonds contain zero acrylamide**, while
   roasted almonds contain varying amounts depending on temperature and time.
   Light roasting minimizes this risk, while dark roasting increases it
   significantly.
-* **Bacterial Safety:** Raw almonds carry a slight risk of contamination (e.g.,
+- **Bacterial Safety:** Raw almonds carry a slight risk of contamination (e.g.,
   *Salmonella*), which is eliminated by roasting. Note that in the U.S., most
   "raw" almonds are actually pasteurized (via steam or chemical treatment) to
   mitigate this risk.
-* **Added Ingredients:** Commercial roasted almonds often contain added **salt,
+- **Added Ingredients:** Commercial roasted almonds often contain added **salt,
   sugar, or unhealthy oils**. Raw almonds and dry-roasted unsalted almonds avoid
   these additives entirely.
 
 ### Summary
 
-* **Choose Raw** if your priority is maximum **vitamin E intake**, avoiding
+- **Choose Raw** if your priority is maximum **vitamin E intake**, avoiding
   acrylamide completely, and minimizing calorie density.
-* **Choose Roasted** (specifically light, dry-roasted) if you prioritize
+- **Choose Roasted** (specifically light, dry-roasted) if you prioritize
   **flavor, crunch**, and easier **digestion**, accepting a modest reduction in
   heat-sensitive vitamins.
 
@@ -258,12 +258,12 @@ storage conditions must strictly control **temperature**, **light**, and
 Heat accelerates the oxidation of unsaturated fats, leading to nutrient loss and
 off-flavors.
 
-* **Best Option (Freezer):** Store at **0°F (-18°C)**. This virtually halts
+- **Best Option (Freezer):** Store at **0°F (-18°C)**. This virtually halts
   oxidation, preserving nutrients for **2–4 years**.
-* **Excellent Option (Refrigerator):** Store between **32°F to 40°F (0°C to
+- **Excellent Option (Refrigerator):** Store between **32°F to 40°F (0°C to
   4°C)**. This slows degradation significantly, keeping almonds fresh for **9
   months to 2 years**.
-* **Short-Term Only (Pantry):** Room temperature storage is only viable for **2
+- **Short-Term Only (Pantry):** Room temperature storage is only viable for **2
   to 4 weeks** after opening. Temperatures above **70°F (21°C)** rapidly degrade
   quality.
 
@@ -272,20 +272,20 @@ off-flavors.
 Almond oils are highly susceptible to **photo-oxidation** (damage from light)
 and oxygen.
 
-* **Light:** Store in **opaque containers** or dark cupboards. Direct sunlight
+- **Light:** Store in **opaque containers** or dark cupboards. Direct sunlight
   or bright kitchen lighting degrades vitamin E and healthy fats quickly.
-* **Air:** Transfer almonds immediately from open bags to **airtight containers
+- **Air:** Transfer almonds immediately from open bags to **airtight containers
   ** (glass jars, heavy-duty plastic, or vacuum-sealed bags). Minimizing
   headspace reduces oxygen exposure.
-* **Odors:** Almonds easily absorb strong smells; keep them away from onions,
+- **Odors:** Almonds easily absorb strong smells; keep them away from onions,
   garlic, or spices.
 
 ### Moisture Management
 
 Excess humidity promotes mold growth and hydrolytic rancidity.
 
-* **Humidity Levels:** Aim for relative humidity below **65%**.
-* **Condensation Warning:** When removing almonds from the freezer, let the
+- **Humidity Levels:** Aim for relative humidity below **65%**.
+- **Condensation Warning:** When removing almonds from the freezer, let the
   **sealed container reach room temperature** before opening. This prevents
   condensation from forming on the cold nuts, which introduces moisture.
 

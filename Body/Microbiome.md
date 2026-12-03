@@ -20,16 +20,16 @@ The **gut microbiome** is the collective community of microorganisms — roughly
 colonize the human gastrointestinal tract, with the highest density (~10¹¹–10¹²
 cells/g) in the colon. It is dominated by two phyla, **Bacteroidota**
 (Bacteroidetes) and **Bacillota** (Firmicutes), which together account for ~90%
-of the [commensal bacterial](CommensalBacteria.md) population, with ~300 to 
+of the [commensal bacterial](CommensalBacteria.md) population, with ~300 to
 1,000 species represented inside the [gut lumen](GutLumen.md).  
 
 It functions as a **metabolic and immunological organ**: fermenting indigestible
-dietary fiber into **short-chain fatty acids** ([butyrate](Butyrate.md), 
-[propionate](./Propionate.md), acetate), synthesizing vitamins (K, B₁₂, folate), 
-maintaining the intestinal epithelial barrier, training the immune system by 
-promoting [Tregs](ImmuneSystem/T-Cell.md) and driving [sIgA](ImmuneSystem/ImmunoglobulinA.md) production, providing 
-**colonization resistance** against pathogens, and communicating with the brain 
-via the vagus nerve and circulating metabolites (the 
+dietary fiber into **short-chain fatty acids** ([butyrate](Butyrate.md),
+[propionate](./Propionate.md), acetate), synthesizing vitamins (K, B₁₂, folate),
+maintaining the intestinal epithelial barrier, training the immune system by
+promoting [Tregs](ImmuneSystem/T-Cell.md) and driving [sIgA](ImmuneSystem/ImmunoglobulinA.md) production, providing
+**colonization resistance** against pathogens, and communicating with the brain
+via the vagus nerve and circulating metabolites (the
 [gut–brain axis](https://en.wikipedia.org/wiki/Gut%E2%80%93brain_axis)).
 
 The microbiome is established at birth (vaginal delivery, breast milk) and
@@ -52,11 +52,11 @@ tolerance**.
 
 ### Producing Key Metabolites
 
-Gut microbes ferment dietary fiber into 
-[short-chain fatty acids (SCFAs)](ShortChainFattyAcid.md) like 
-[butyrate](Butyrate.md), which: 
+Gut microbes ferment dietary fiber into
+[short-chain fatty acids (SCFAs)](ShortChainFattyAcid.md) like
+[butyrate](Butyrate.md), which:
 
-- Promote differentiation of **regulatory [T cells (Tregs)](ImmuneSystem/T-Cell.md)**, the 
+- Promote differentiation of **regulatory [T cells (Tregs)](ImmuneSystem/T-Cell.md)**, the
   immune system's "brakes" that prevent autoimmunity
 - Strengthen the intestinal epithelial barrier (tight junctions)
 - Suppress pro-inflammatory cytokines (IL-6, TNF-α)
@@ -89,8 +89,8 @@ The microbiome provides a frontline barrier through:
 
 Microbiome-derived metabolites don't stay in the gut — they enter circulation
 and influence immunity in the **liver, lungs, brain, and joints**. For example,
-[SCFAs](ShortChainFattyAcid.md) regulate [microglial cells](ImmuneSystem/Microglia.md) in 
-the brain and can modulate autoimmune responses in distant tissues. 
+[SCFAs](ShortChainFattyAcid.md) regulate [microglial cells](ImmuneSystem/Microglia.md) in
+the brain and can modulate autoimmune responses in distant tissues.
 
 ### Consequences of Dysbiosis  
 

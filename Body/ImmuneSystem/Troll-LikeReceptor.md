@@ -16,14 +16,14 @@
 # Toll-Like Receptors (TLRs)
 
 Toll-Like Receptors (TLRs) are a family of **type I transmembrane [pattern
-recognition receptors](PatternRecognitionReceptor.md)** that detect 
-pathogen-associated Molecular Patterns (PAMPs) and damage-associated Molecular 
-Patterns (DAMPs) at the **cell surface** or within **endosomes/lysosomes**. 
-They are the membrane-level complement to the [cytosolic](Cytosol.md) 
-[NOD-Like Receptors (NLRs)](NOD-LikeReceptor.md). 
+recognition receptors](PatternRecognitionReceptor.md)** that detect
+pathogen-associated Molecular Patterns (PAMPs) and damage-associated Molecular
+Patterns (DAMPs) at the **cell surface** or within **endosomes/lysosomes**.
+They are the membrane-level complement to the [cytosolic](Cytosol.md)
+[NOD-Like Receptors (NLRs)](NOD-LikeReceptor.md).
   
-They were first identified in *Drosophila* (fruit flies) as regulators of 
-embryonic polarity and later linked to antifungal immunity; the mammalian family 
+They were first identified in *Drosophila* (fruit flies) as regulators of
+embryonic polarity and later linked to antifungal immunity; the mammalian family
 was characterized in the late 1990s (Medzhitov, Janeway, and others).
 
 ## Structure
@@ -42,8 +42,8 @@ specificity.
 
 ## Family Members & Ligands
 
-A ligand (from Latin ligare, "to bind") is any molecule that binds to a specific 
-partner molecule, usually a protein, to form a complex and trigger a biological 
+A ligand (from Latin ligare, "to bind") is any molecule that binds to a specific
+partner molecule, usually a protein, to form a complex and trigger a biological
 effect.  
 
 **10 in humans** (TLR1–TLR10); **12 in mice** (adds TLR11, TLR12, TLR13).
@@ -69,7 +69,7 @@ and extracellular DNA/RNA, linking sterile inflammation to TLR signaling.
 
 **1. MyD88-dependent pathway** (all TLRs except TLR3; TLR4 uses it partially)
 
-```
+```text
 Ligand → TLR dimerization → TIRAP/MAL → MyD88 → IRAK4/IRAK1 → TRAF6
   → IKK complex → NF-κB (p65/p50) + MAPKs (p38, JNK, ERK)
   → Transcription: IL-6, TNF-α, IL-1β (proform), chemokines, co-stimulatory molecules
@@ -81,7 +81,7 @@ Ligand → TLR dimerization → TIRAP/MAL → MyD88 → IRAK4/IRAK1 → TRAF6
 
 **2. TRIF-dependent pathway** (TLR3 exclusively; TLR4 partially)
 
-```
+```text
 Ligand → TLR dimer (endosome) → TRAM → TRIF → TBK1 → IRF3/IRF7
   → Type I interferons (IFN-α/β)
 TRIF → RIP1 → RIP2 → TAK1 → NF-κB
@@ -104,7 +104,7 @@ TRIF → RIP1 → RIP2 → TAK1 → NF-κB
 
 ## Linking Innate to Adaptive Immunity
 
-TLRs are expressed on **dendritic cells**, **macrophages**, and **[B cells](B-Cell.md)**, 
+TLRs are expressed on **dendritic cells**, **macrophages**, and **[B cells](B-Cell.md)**,
 the key antigen-presenting cells. Upon TLR activation:
 
 1. APCs upregulate MHC and co-stimulatory molecules
@@ -131,7 +131,6 @@ adaptive immunity.
   with paradoxically low autoimmunity risk
 
 ## Relationship to NOD-Like Receptors (NLRs)
-
 
 | Feature     | TLRs                                            | NLRs                                                           |
 |-------------|-------------------------------------------------|----------------------------------------------------------------|

@@ -35,15 +35,15 @@ location.
 
 Mucosal epithelial cells have two distinct surfaces. They are polarized.
 
-* The **basolateral** surface is the side that faces away from the lumen and
+- The **basolateral** surface is the side that faces away from the lumen and
   toward the body's internal environment.
-* The **apical** surface is the side that faces the [lumen](../GutLumen.md), the
+- The **apical** surface is the side that faces the [lumen](../GutLumen.md), the
   open space or cavity on the "outside" of the tissue.
 
-A **polymeric immunoglobulin receptor (pIgR)** is the transmembrane protein on 
-the basolateral surface of mucosal epithelial cells. The pIGR binds dimeric IgA 
-(or pentameric IgM) via its J chain, mediates transcytosis, transfer across the 
-cell, and — after protein splitting at the apical surface — donates its 
+A **polymeric immunoglobulin receptor (pIgR)** is the transmembrane protein on
+the basolateral surface of mucosal epithelial cells. The pIGR binds dimeric IgA
+(or pentameric IgM) via its J chain, mediates transcytosis, transfer across the
+cell, and — after protein splitting at the apical surface — donates its
 extracellular domain (the **secretory component**) to form sIgA.
 
 The dimeric IgA produced by a plasma cell in the lamina propria binds pIgR
@@ -54,7 +54,7 @@ on this basolateral side, is internalized, shuttled across the cell
 
 sIgA is a four-part complex.
 
-```
+```text
 ┌─────────────────────────────────────────────────┐
 │  IgA monomer 1 ─── J chain ─── IgA monomer 2    │  ← dimeric IgA (dIgA)
 │         │                              │        │
@@ -68,19 +68,19 @@ sIgA is a four-part complex.
 - **Secretory component (SC)** (~70 kDa): The cleaved extracellular domain of
   the **polymeric immunoglobulin receptor (pIgR)**. It remains covalently
   attached to dIgA after transcytosis, providing:
-    - **Proteolytic protection** — shields the antibody from digestive enzymes
-      in the lumen
-    - **Mucus anchoring** — SC's heavy glycosylation (up to 20% of its mass)
-      allows non-covalent binding to the mucus layer
-    - **Innate recognition** — free SC (without IgA) can bind and exclude
-      bacteria on its own
+  - **Proteolytic protection** — shields the antibody from digestive enzymes
+    in the lumen
+  - **Mucus anchoring** — SC's heavy glycosylation (up to 20% of its mass)
+    allows non-covalent binding to the mucus layer
+  - **Innate recognition** — free SC (without IgA) can bind and exclude
+    bacteria on its own
 
 ### The Transcytosis Pathway (pIgR-Mediated)
 
 This is the unique "one-way street" that delivers IgA from the tissue into the
 lumen.
 
-```
+```text
 1. Plasma cell in lamina propria produces dIgA (with J chain)
          ↓
 2. dIgA binds pIgR on the BASOLATERAL surface of epithelial cells
@@ -170,7 +170,7 @@ cells) and pIgR.
 ## How IgA Is Connected
 
 - **Microbiome:** sIgA is the molecular interface between the immune system and
-  the commensal microbiota. It "decorates" bacteria, shapes community 
+  the commensal microbiota. It "decorates" bacteria, shapes community
   composition, and feeds tolerogenic signals to DCs. Loss of sIgA (pIgR
   knockout, IgA deficiency) → dysbiosis → inflammation
 - **Tolerance paradox:** sIgA is how the immune system *tolerates* 10¹⁴
@@ -180,6 +180,6 @@ cells) and pIgR.
 - **B cells:** sIgA production requires the full T-dependent GC reaction (Tfh →
   CD40L + TGF-β/IL-2 → class-switch to IgA → dimerization with J chain → pIgR
   transcytosis). This is why infants with immature GCs have low sIgA.
-- Allergies and arthritis both involve a failure of mucosal/systemic 
-  tolerance, the same regulatory logic that sIgA embodies at the gut barrier, 
+- Allergies and arthritis both involve a failure of mucosal/systemic
+  tolerance, the same regulatory logic that sIgA embodies at the gut barrier,
   but expressed (or broken) in other tissues.

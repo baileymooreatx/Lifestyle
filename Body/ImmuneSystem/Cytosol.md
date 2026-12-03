@@ -3,16 +3,16 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Cytosol](#cytosol)
-    - [What's in the Cytosol](#whats-in-the-cytosol)
-    - [What's *not* Cytosolic](#whats-not-cytosolic)
-    - [Why it matters in our discussion](#why-it-matters-in-our-discussion)
+  - [What's in the Cytosol](#whats-in-the-cytosol)
+  - [What's *not* Cytosolic](#whats-not-cytosolic)
+  - [Why it matters in our discussion](#why-it-matters-in-our-discussion)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Cytosol
 
 The cytosol is the fluid-filled interior of a cell that lies *between* the
-plasma membrane and the nucleus, and *around* (but excluding) the organelles. 
+plasma membrane and the nucleus, and *around* (but excluding) the organelles.
 **Cytosolic** means **located in the cytosol**.
 
 ### What's in the Cytosol
@@ -38,7 +38,7 @@ sensors," we meant they sit *in the fluid interior of the cell* and detect
 pathogens that have **breached the plasma membrane** — as opposed to TLRs and
 CLRs, which watch the cell surface or endosomes. The spatial logic is:
 
-```
+```text
 Outside cell  →  Surface TLRs / CLRs
 Inside membrane (endosome)  →  TLR3/7/8/9
 Inside cell (cytosol)  →  NLRs, RLRs, AIM2, cGAS   ← "cytosolic"

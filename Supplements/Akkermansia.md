@@ -22,8 +22,8 @@
 
 _Akkermansia muciniphila_ is a **Gram-negative, strictly anaerobic, non-motile,
 non-spore-forming** bacterium that colonizes the mucus layer lining the human
-[intestinal tract](../Body/GutLumen.md). It was first isolated from human feces 
-in **2004** by Muriel Derrien and Willem de Vos at Wageningen University in the 
+[intestinal tract](../Body/GutLumen.md). It was first isolated from human feces
+in **2004** by Muriel Derrien and Willem de Vos at Wageningen University in the
 Netherlands.
 
 **Key facts:**
@@ -53,9 +53,9 @@ microbial biomarkers for metabolic health.
 
 ### Metabolic Health (strongest human evidence)
 
-- **Insulin sensitivity** — the 2019 *Nature Medicine* randomized controlled 
-  trial (RCT) (Depommier et al.) showed ~30% improvement in insulin sensitivity 
-  with 3 months of pasteurized *A. muciniphila*. A 2025 RCT in overweight/obese 
+- **Insulin sensitivity** — the 2019 *Nature Medicine* randomized controlled
+  trial (RCT) (Depommier et al.) showed ~30% improvement in insulin sensitivity
+  with 3 months of pasteurized *A. muciniphila*. A 2025 RCT in overweight/obese
   T2D patients confirmed improved glycemic control and insulin sensitivity, with
   benefits concentrated in those with **low baseline levels**.
 - **Weight & fat mass** — animal studies consistently show reduced adiposity and
@@ -65,7 +65,7 @@ microbial biomarkers for metabolic health.
 - **Lipid profile** — reduced total cholesterol and triglycerides in human
   trials.
 - **[GLP-1 & satiety signaling](../Body/SatietyHormones.md)** — *A. muciniphila*
-  (particularly via its outer membrane protein Amuc_1100) stimulates GLP-1 and 
+  (particularly via its outer membrane protein Amuc_1100) stimulates GLP-1 and
   PYY secretion while reducing leptin, enhancing satiety and reducing appetite.
 
 ### Gut Barrier & Digestive Health
@@ -131,7 +131,7 @@ thickens or maintains that layer creates a favorable niche for it to thrive.
 The most evidence-supported ways to increase Akkermansia muciniphila are:  
 
 - **Polyphenol-rich foods**  
-  The strongest dietary signal. [Cranberry](../Food/Fruits/Cranberry.md) 
+  The strongest dietary signal. [Cranberry](../Food/Fruits/Cranberry.md)
   proanthocyanidins (PACs), red grapes, pomegranate (ellagitannins), berries,
   [green tea](../Food/Drinks/Matcha.md),
   [dark chocolate](../Food/OtherFoods/Cacao.md), and
@@ -140,9 +140,9 @@ The most evidence-supported ways to increase Akkermansia muciniphila are:
   models with some human confirmation (e.g., pomegranate extract in healthy
   volunteers).
 - **Prebiotic fiber**  
-  [Inulin](./Inulin.md) (chicory root, Jerusalem artichoke, asparagus, 
-  [garlic](../Food/Vegetables/Garlic.md), [onions](../Food/Vegetables/Onion.md), 
-  leeks), 
+  [Inulin](./Inulin.md) (chicory root, Jerusalem artichoke, asparagus,
+  [garlic](../Food/Vegetables/Garlic.md), [onions](../Food/Vegetables/Onion.md),
+  leeks),
   [fructooligosaccharides](https://en.wikipedia.org/wiki/Fructooligosaccharide)
   (FOS), and [resistant starch](ResistantStarch.md)
   (cooked-and-cooled potatoes/rice, slightly green bananas, oats). These feed
@@ -150,18 +150,18 @@ The most evidence-supported ways to increase Akkermansia muciniphila are:
   mucus layer *Akkermansia* depends on. Animal studies consistently show FOS
   promotes *Akkermansia* growth.
 - **Omega-3 fatty acids** — a human gut-simulator study found fish oil
-  supplementation increased *Akkermansia* abundance. Oily fish 2×/week 
+  supplementation increased *Akkermansia* abundance. Oily fish 2×/week
   ([salmon](../Food/Protein/Salmon.md), sardines, mackerel) or a supplement.
 - **[Intermittent fasting](../Fasting.md) / extended overnight fasts**
-  A small study showed *Akkermansia* abundance rose after a period of daily 
+  A small study showed *Akkermansia* abundance rose after a period of daily
   fasting, though evidence is preliminary.
 - **Regular exercise** — moderate physical activity is associated with higher
   *Akkermansia* levels and a more diverse microbiome.
 - **Supplements:** Viable *A. muciniphila* probiotic supplements (now
-  commercially available) have shown consistent benefit in animal studies for 
-  restoring abundance after a high-fat diet. HMOs like 2'-fucosyllactose have 
-  *in vitro* and early-life model data as a direct food source for the 
-  bacterium. [Berberine](./Berberine.md) has been shown to indirectly stimulate 
+  commercially available) have shown consistent benefit in animal studies for
+  restoring abundance after a high-fat diet. HMOs like 2'-fucosyllactose have
+  *in vitro* and early-life model data as a direct food source for the
+  bacterium. [Berberine](./Berberine.md) has been shown to indirectly stimulate
   *Akkermansia* by increasing mucin secretion.
 
 ## Detrimental Factors  

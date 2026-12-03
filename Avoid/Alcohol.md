@@ -16,8 +16,8 @@
 
 # Alcohol
 
-Alcohol slows overall metabolism and disrupts several core metabolic pathways, 
-which is why chronic drinking is tied to weight gain, insulin resistance, fatty 
+Alcohol slows overall metabolism and disrupts several core metabolic pathways,
+which is why chronic drinking is tied to weight gain, insulin resistance, fatty
 liver, and broader disease.
 
 The main mechanisms:
@@ -39,10 +39,10 @@ The main mechanisms:
   intestinal barrier, alters the microbiome, and reduces uptake of key
   nutrients (thiamine, B12, folate, zinc, magnesium), which further impairs
   metabolic and immune function.
-- **It throws off hormones and sleep.** It lowers growth hormone, 
-  [testosterone](../Body/Testosterone.md), and other metabolic hormones, 
-  disrupts [sleep](../Sleep.md), and increases cravings for calorie-dense food 
-  — all of which promote [visceral fat](../Body/VisceralFat.md) and 
+- **It throws off hormones and sleep.** It lowers growth hormone,
+  [testosterone](../Body/Testosterone.md), and other metabolic hormones,
+  disrupts [sleep](../Sleep.md), and increases cravings for calorie-dense food
+  — all of which promote [visceral fat](../Body/VisceralFat.md) and
   [insulin resistance](../Body/InsulinResistance.md).
 
 **The cumulative result** is a shift toward fat storage (especially

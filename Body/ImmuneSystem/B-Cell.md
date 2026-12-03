@@ -63,7 +63,7 @@ see.
 
 **T-Dependent (TD) Activation** — the dominant pathway for protein antigens:
 
-```
+```text
 1. B cell binds native antigen via BCR → internalization → processing → peptide loading onto MHC II
 2. B cell presents peptide to cognate Tfh cell (in T-B border zone)
 3. Tfh provides:
@@ -86,8 +86,8 @@ cannot mount a proper TD response to polysaccharide antigens.
 
 ## The Germinal Center (GC) Reaction
 
-The Germinal Center (GC) is the "upgrade shop" of B cell biology, a specialized 
-microanatomical structure within lymph node follicles where activated B cells 
+The Germinal Center (GC) is the "upgrade shop" of B cell biology, a specialized
+microanatomical structure within lymph node follicles where activated B cells
 undergo:
 
 **1. Somatic Hypermutation (SHM)**

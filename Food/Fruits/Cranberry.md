@@ -90,8 +90,8 @@ counts, making them a better option for blood sugar management.
 Based on a 2,000-calorie diet
 ([USDA FoodData Central](../NutritionLabelDailyValues.md)).
 
-All 16 g of sugar is natural fruit sugar (mostly glucose and fructose). It's 
-also a surprisingly good source of vitamin C for a dried fruit. 
+All 16 g of sugar is natural fruit sugar (mostly glucose and fructose). It's
+also a surprisingly good source of vitamin C for a dried fruit.
 
 ### Vitamins
 
@@ -174,15 +174,15 @@ should avoid them.
 ## Medication Interactions
 
 Unsweetened dried cranberries can interact with several types of medications,
-primarily due to their effect on liver enzymes and their natural chemical 
-composition. While the risk is often associated with high consumption or 
+primarily due to their effect on liver enzymes and their natural chemical
+composition. While the risk is often associated with high consumption or
 concentrated supplements, caution is advised when consuming them regularly
 alongside specific drugs.
 
 ### Blood Thinners (Anticoagulants)
 
 The most significant and well-documented interaction involves **warfarin
-(Coumadin)**. Cranberries contain compounds that may inhibit the enzyme 
+(Coumadin)**. Cranberries contain compounds that may inhibit the enzyme
 **CYP2C9**, which is responsible for metabolizing warfarin.
 
 - **Effect:** This inhibition can increase the concentration of warfarin in the
@@ -331,10 +331,10 @@ Even with proper storage, check for these signs before consumption.
 
 ### Fresh
 
-Store them **unwashed** in their original bag or an airtight container in the 
-fridge, and wash only the amount you plan to use right before cooking or 
-eating. Don't wash them as soon as you bring them home because moisture 
-accelerates mold and spoilage.   
+Store them **unwashed** in their original bag or an airtight container in the
+fridge, and wash only the amount you plan to use right before cooking or
+eating. Don't wash them as soon as you bring them home because moisture
+accelerates mold and spoilage.  
 
 **Sort, rinse, and dry.**
 

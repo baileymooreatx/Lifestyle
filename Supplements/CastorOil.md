@@ -21,31 +21,30 @@ benefits follow.
 
 ## Constipation relief  
 
-The only FDA-approved use. Taken orally, it acts as a stimulant laxative, 
-producing a bowel movement within 6 to 12 hours by triggering intestinal muscle 
+The only FDA-approved use. Taken orally, it acts as a stimulant laxative,
+producing a bowel movement within 6 to 12 hours by triggering intestinal muscle
 contractions.  
 
 ## Joint and muscle pain  
 
-Applied topically, its anti-inflammatory and analgesic effects may ease arthritis 
-and osteoarthritis pain. One study found it comparable to an NSAID for knee 
+Applied topically, its anti-inflammatory and analgesic effects may ease arthritis
+and osteoarthritis pain. One study found it comparable to an NSAID for knee
 osteoarthritis pain.  
-
 
 ## Wound healing  
 
-Its antimicrobial and anti-inflammatory properties help promote tissue repair 
-and reduce infection risk. It is used in medical ointments (e.g., Venelex) for 
+Its antimicrobial and anti-inflammatory properties help promote tissue repair
+and reduce infection risk. It is used in medical ointments (e.g., Venelex) for
 pressure ulcers.  
 
 ## Skin Moisturizing & Acne  
 
-Fatty acids hydrate and soften skin. Antimicrobial properties may help reduce 
+Fatty acids hydrate and soften skin. Antimicrobial properties may help reduce
 acne-causing bacteria.  
 
 ## Labor Induction  
 
-Some research suggests it may stimulate uterine contractions, though it should 
+Some research suggests it may stimulate uterine contractions, though it should
 only be used under medical supervision.  
 
 ## Dry eye relief  

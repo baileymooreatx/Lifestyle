@@ -16,7 +16,7 @@ hormone.
 ## How They Work Together
 
 - **Short-term (meal-by-meal):** CCK, GLP-1, PYY, and insulin spike within
-  minutes of eating, telling the brain to slow down and stop. It takes roughly 
+  minutes of eating, telling the brain to slow down and stop. It takes roughly
   **20 minutes** for these hormonal signals to fully register.
 - **Long-term:** Leptin provides a sustained signal about overall fat stores.
   High leptin should suppress appetite, but **leptin resistance** (common in

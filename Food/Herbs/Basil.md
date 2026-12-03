@@ -17,7 +17,7 @@ benefits are:
 Because typical servings are small (a few leaves), the per‑100‑g figures look
 high but a normal portion contributes only a modest amount.
 
-# Nutritional Profile
+## Nutritional Profile
 
 Here is the nutritional profile for 100 g of fresh sweet basil.
 

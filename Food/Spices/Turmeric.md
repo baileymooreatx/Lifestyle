@@ -124,7 +124,7 @@ indicating efficacy comparable to antidepressants like Prozac.
 Turmeric’s antioxidants may help balance **cholesterol levels** and blood
 pressure, reducing risk factors for cardiovascular disease. Research indicates
 that curcumin supplementation can significantly reduce fasting blood glucose and
-[insulin resistance](../../Body/InsulinResistance.md), showing potential in **diabetes 
+[insulin resistance](../../Body/InsulinResistance.md), showing potential in **diabetes
 prevention** and management.
 
 ## Absorption and Bioavailability Challenges
@@ -135,8 +135,8 @@ eliminated. To maximize the nutritional uptake of these beneficial compounds, it
 is essential to consume turmeric with **black pepper**, which contains
 **piperine**. Piperine has been shown to increase curcumin absorption by up to
 **2,000%**. Furthermore, because curcumin is fat-soluble, combining turmeric
-with healthy fats (such as coconut milk, olive oil, or full-fat dairy) 
-significantly enhances its absorption compared to consuming it alone or with 
+with healthy fats (such as coconut milk, olive oil, or full-fat dairy)
+significantly enhances its absorption compared to consuming it alone or with
 water.
 
 The primary limitation of turmeric for eye health is it cannot easily
@@ -144,12 +144,12 @@ cross the **blood-ocular barrier** to reach eye tissues. Oral consumption of raw
 turmeric powder or standard curcumin pills often fails to deliver therapeutic
 concentrations to the eye.
 
-* **Advanced Delivery Systems:** Recent breakthroughs utilize **nanoparticle
+- **Advanced Delivery Systems:** Recent breakthroughs utilize **nanoparticle
   formulations** and **liposomal delivery** to bypass intestinal and ocular
   barriers. For instance, researchers have developed curcumin nanoparticles
   that "hitch a ride" on transferrin receptors to penetrate the eye effectively,
   showing success in treating uveitis in animal models.
-* **Dietary Enhancement:** For dietary intake, combining turmeric with **black
+- **Dietary Enhancement:** For dietary intake, combining turmeric with **black
   pepper** (piperine) and **healthy fats** remains the most accessible method to
   enhance systemic absorption, though it may not reach the high concentrations
   achieved by specialized medical formulations.
@@ -186,37 +186,37 @@ Curcumin can interfere with liver enzymes (specifically **CYP3A4** and
 **CYP2C9**) and transport proteins (P-glycoprotein) responsible for metabolizing
 many blood pressure medications. This interference can:
 
-* **Increase drug levels:** Slowing down metabolism may cause the medication to
+- **Increase drug levels:** Slowing down metabolism may cause the medication to
   build up in the bloodstream, intensifying side effects. For example, studies
   suggest curcumin may increase the plasma concentration of drugs like
   **talinolol** and **losartan**.  
-* **Decrease drug efficacy:** In some cases, it may reduce the bioavailability
+- **Decrease drug efficacy:** In some cases, it may reduce the bioavailability
   of the medication, making it less effective.  
 
 ### Medical Consultation
 
-* **Consult a Professional:** Always speak with a healthcare provider before
+- **Consult a Professional:** Always speak with a healthcare provider before
   starting turmeric supplements if you are on medication.
-* Given the complexity of eye diseases and the need for precise dosing to cross
+- Given the complexity of eye diseases and the need for precise dosing to cross
   the blood-ocular barrier, patients should **consult an ophthalmologist**
   before relying on turmeric supplements as a treatment. Current evidence
   supports its role as a powerful **preventative adjunct** rather than a
   standalone cure.  
-* **Timing:** If approved by a doctor, maintain a gap of **3 to 4 hours**
+- **Timing:** If approved by a doctor, maintain a gap of **3 to 4 hours**
   between taking blood pressure medication and consuming high-dose turmeric or
   supplements to minimize absorption conflicts.  
-* **Monitoring:** Regularly monitor blood pressure at home when introducing
+- **Monitoring:** Regularly monitor blood pressure at home when introducing
   turmeric to ensure levels do not drop too low.  
-* **Surgery:** Discontinue high-dose turmeric supplements at least **two weeks
+- **Surgery:** Discontinue high-dose turmeric supplements at least **two weeks
   before scheduled surgery** due to increased bleeding risks, especially if
   taking blood thinners alongside blood pressure meds.  
 
-## Storage 
+## Storage
 
 ### Turmeric Powder
 
 To preserve the nutrient density and **curcumin** potency of ground turmeric,
-you must protect it from its four main enemies: **light**, **heat**, 
+you must protect it from its four main enemies: **light**, **heat**,
 **moisture**, and **oxygen**.
 
 **Container Selection**
@@ -234,7 +234,7 @@ Keep the container in a **cool, dry, and dark place**, ideally below **25°C (
 where heat and humidity fluctuate. Exposure to steam or moisture leads to
 clumping and creates a breeding ground for mold, which ruins the spice. Under
 these optimal conditions, ground turmeric retains peak potency for **12 to 18
-months**, though it remains safe to consume for up to 3 to 4 years with 
+months**, though it remains safe to consume for up to 3 to 4 years with
 diminished therapeutic effects.  
 
 ### Fresh Turmeric Root  
@@ -243,9 +243,9 @@ Fresh **turmeric root** requires different handling due to its high water
 content (70 to 80%), making it more perishable than the powder.
 
 **Refrigeration**
-For short-term use (up to **2 to 3 weeks**), wrap the unpeeled root loosely 
-in a **paper towel** to absorb excess moisture, then place it in a resealable 
-bag or airtight container in the refrigerator's crisper drawer. Do not wash the 
+For short-term use (up to **2 to 3 weeks**), wrap the unpeeled root loosely
+in a **paper towel** to absorb excess moisture, then place it in a resealable
+bag or airtight container in the refrigerator's crisper drawer. Do not wash the
 root until you are ready to use it, as added moisture accelerates rot.
 
 **Freezing**
@@ -260,11 +260,11 @@ temperature for more than a few days.
 Even with proper storage, turmeric eventually loses its efficacy. You can
 identify degraded turmeric by:
 
-* **Faded Color:** A shift from bright golden-yellow to a pale, dull yellow
+- **Faded Color:** A shift from bright golden-yellow to a pale, dull yellow
   indicates significant **curcumin loss**.
-* **Weak Aroma:** Fresh turmeric has a pungent, earthy scent; a lack of smell
+- **Weak Aroma:** Fresh turmeric has a pungent, earthy scent; a lack of smell
   suggests the volatile oils have evaporated.
-* **Clumping:** Hard clumps suggest moisture intrusion, which may lead to mold
+- **Clumping:** Hard clumps suggest moisture intrusion, which may lead to mold
   growth (discard immediately if musty).
 
 If your turmeric exhibits these signs, it is safe to eat but will provide
@@ -273,5 +273,5 @@ for maximum health impact.
 
 ## My Preferred Brand
 
-[Micro Ingredients Turmeric Curcumin Supplement with Black Pepper & Ginger Made with MCT Oil ](https://www.amazon.com/dp/B0DK66NCWL)  
+[Micro Ingredients Turmeric Curcumin Supplement with Black Pepper & Ginger Made with MCT Oil](https://www.amazon.com/dp/B0DK66NCWL)  
 [Organic Spice Resource - Organic Turmeric Powder](https://www.amazon.com/Organic-Turmeric-Powder-Resealable-Curcumin/dp/B081B8CRTG/)  

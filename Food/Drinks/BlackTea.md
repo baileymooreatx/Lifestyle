@@ -74,9 +74,9 @@ brewed black tea typically provides between **40 and 70 mg** of caffeine, with
 an average of approximately **47 to 50 mg**.
 
 This is roughly **half the amount** found in a comparable cup of brewed coffee,
-which usually contains 90 to 120 mg. The presence of the amino acid 
-**L-theanine** in black tea also modulates the effects of caffeine, promoting a 
-state of "calm alertness" rather than the sharp spike often associated with 
+which usually contains 90 to 120 mg. The presence of the amino acid
+**L-theanine** in black tea also modulates the effects of caffeine, promoting a
+state of "calm alertness" rather than the sharp spike often associated with
 coffee.
 
 ### Factors Influencing Caffeine Levels
@@ -84,15 +84,15 @@ coffee.
 The exact caffeine content in your cup can vary significantly based on several
 key factors.  
 
-* **Tea Variety:** Certain varieties like Assam naturally contain higher
-  caffeine levels (50 to 90 mg) compared to others like Ceylon or Earl Grey 
+- **Tea Variety:** Certain varieties like Assam naturally contain higher
+  caffeine levels (50 to 90 mg) compared to others like Ceylon or Earl Grey
   (40 to 60 mg).  
-* **Leaf Size:** Smaller, broken leaves (common in tea bags) release caffeine
+- **Leaf Size:** Smaller, broken leaves (common in tea bags) release caffeine
   more quickly and efficiently than whole loose leaves.  
-* **Brewing Time and Temperature:** Steeping tea for longer periods (4 to 5 
-  minutes vs. 2 to 3 minutes) and using boiling water extracts significantly 
+- **Brewing Time and Temperature:** Steeping tea for longer periods (4 to 5
+  minutes vs. 2 to 3 minutes) and using boiling water extracts significantly
   more caffeine.  
-* **Growing Conditions:** Tea plants grown at higher altitudes or harvested
+- **Growing Conditions:** Tea plants grown at higher altitudes or harvested
   during peak growth seasons often produce leaves with higher caffeine
   concentrations.  
 
@@ -114,7 +114,7 @@ While highly beneficial, black tea contains compounds that require moderation
 for certain individuals. The **tannins** in black tea can inhibit the absorption
 of [non-heme iron](../Pulses/NonHemeIron.md) (found in plant-based foods), which
 is a critical consideration for those with anemia or following a vegan diet; it
-is advisable to drink tea between meals rather than with them. Additionally, 
+is advisable to drink tea between meals rather than with them. Additionally,
 while the caffeine content is lower than coffee, excessive consumption (more
 than 4 to 5 cups daily) may lead to anxiety, insomnia, or headaches in sensitive
 individuals. To maximize benefits and minimize risks, experts recommend choosing

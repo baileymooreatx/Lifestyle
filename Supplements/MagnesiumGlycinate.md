@@ -20,20 +20,20 @@ Magnesium glycinate supports sleep through several mechanisms.
 
 ## Calms the nervous system  
 
-Magnesium binds to and activates **GABA receptors**, the brain's primary 
-inhibitory (calming) neurotransmitter, while also blocking NMDA receptors to 
-dampen excitatory glutamate signaling. This helps "turn off" racing thoughts at 
+Magnesium binds to and activates **GABA receptors**, the brain's primary
+inhibitory (calming) neurotransmitter, while also blocking NMDA receptors to
+dampen excitatory glutamate signaling. This helps "turn off" racing thoughts at
 night.
 
 ## Supports Melatonin Production  
 
-Magnesium is a cofactor for the enzymes that convert serotonin into melatonin, 
-the hormone that regulates your sleep-wake cycle. It also helps lower cortisol, 
+Magnesium is a cofactor for the enzymes that convert serotonin into melatonin,
+the hormone that regulates your sleep-wake cycle. It also helps lower cortisol,
 the stress hormone that fragments sleep when elevated at night.
 
 ## Relaxes Muscles  
 
-Magnesium opposes calcium's contraction signal in muscles, easing tension, 
+Magnesium opposes calcium's contraction signal in muscles, easing tension,
 cramps, and restless leg symptoms that can disrupt sleep.
 
 ## Glycine  
@@ -47,9 +47,9 @@ compared to other forms (oxide, citrate), and it's gentle on the stomach.
 
 **What the evidence says:** A 2025 randomized trial of 155 adults found **modest
 but statistically significant** improvements in insomnia severity after 28 days.
-A 2021 meta-analysis of three randomized controlled trials (RCTs) found 
-magnesium users fell asleep ~17 minutes faster and slept ~16 minutes longer, 
-though researchers rated overall evidence quality as **low**. Cleveland Clinic 
+A 2021 meta-analysis of three randomized controlled trials (RCTs) found
+magnesium users fell asleep ~17 minutes faster and slept ~16 minutes longer,
+though researchers rated overall evidence quality as **low**. Cleveland Clinic
 notes the evidence is "thin" but acknowledges some people do find it helpful.
 
 ## Dosage  
@@ -99,7 +99,7 @@ kidney disease):
 
 **What to do:**
 
-- Mild symptoms (loose stools, nausea): stop the supplement, hydrate, and wait. 
+- Mild symptoms (loose stools, nausea): stop the supplement, hydrate, and wait.
   Symptoms typically resolve within a few hours.  
 - Severe symptoms (breathing difficulty, slow/irregular heartbeat, extreme
   confusion, fainting): **seek emergency medical care immediately.**

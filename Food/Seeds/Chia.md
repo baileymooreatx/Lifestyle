@@ -24,7 +24,7 @@
 # Chia Seeds
 
 Chia seeds (Salvia hispanica) are a nutrient-dense [superfood](../Superfood.md)
-offering significant benefits for heart health, digestion, and blood sugar 
+offering significant benefits for heart health, digestion, and blood sugar
 regulation.  
 
 Just **2 tablespoons (28g)** provide approximately **138 calories**, **10g of
@@ -99,11 +99,11 @@ food before swallowing.
 
 Soaking whole seeds creates a **mucilaginous gel**. This pre-formed gel:
 
-* Lubricates the intestinal tract, making it highly effective for **constipation
+- Lubricates the intestinal tract, making it highly effective for **constipation
   relief**.
-* Slows gastric emptying, which helps stabilize **blood sugar levels** and
+- Slows gastric emptying, which helps stabilize **blood sugar levels** and
   increases satiety.
-* Reduces "enzyme inhibitors" naturally present in the seed, making them gentler
+- Reduces "enzyme inhibitors" naturally present in the seed, making them gentler
   on the stomach.
   
 ### Grinding Benefits  
@@ -120,31 +120,31 @@ The choice often depends on the desired texture in your recipe.
 **Ground Chia Seeds** act as a seamless binder and thickener. They are ideal
 for:
 
-* **Baking**: Used as an [egg](../Protein/Egg.md) substitute  
+- **Baking**: Used as an [egg](../Protein/Egg.md) substitute  
   1 tbsp ground chia + 3 tbsp water = 1 egg
-* **Smoothies**: Adds thickness without the "speckled" texture or crunch.
-* **Sauces and Dressings**: Thickens without altering flavor or visual appeal.
+- **Smoothies**: Adds thickness without the "speckled" texture or crunch.
+- **Sauces and Dressings**: Thickens without altering flavor or visual appeal.
 
 **Soaked Whole Chia Seeds** provide a unique texture characterized by a
 gelatinous coating around a slight crunch. They are best for:
 
-* **Chia Pudding**: The classic preparation where the gel structure is the main
+- **Chia Pudding**: The classic preparation where the gel structure is the main
   feature.
-* **Toppings**: Sprinkled on yogurt or oatmeal for textural contrast.
-* **Chia Fresca**: Stirred into water or juice for a hydrating drink.
+- **Toppings**: Sprinkled on yogurt or oatmeal for textural contrast.
+- **Chia Fresca**: Stirred into water or juice for a hydrating drink.
 
 ### Storage & Stability
 
 Stability is a critical differentiator due to the high fat content in chia
 seeds.
 
-* **Whole Seeds**: Highly stable. The intact shell protects the internal omega-3
+- **Whole Seeds**: Highly stable. The intact shell protects the internal omega-3
   fats from oxidation. They can be stored in a pantry for months or even years
   without going rancid.
-* **Ground Seeds**: Highly unstable. Once the shell is broken, the delicate oils
+- **Ground Seeds**: Highly unstable. Once the shell is broken, the delicate oils
   are exposed to air and light, leading to rapid **oxidation** and rancidity.
-  * **Rule**: Grind only what you intend to use immediately (within 24 hours).
-  * **Storage**: If you must store ground chia, keep it in an airtight
+  - **Rule**: Grind only what you intend to use immediately (within 24 hours).
+  - **Storage**: If you must store ground chia, keep it in an airtight
       container in the **refrigerator or freezer** and use it within a few days.
 
 ### Best Practices
@@ -165,19 +165,19 @@ To maximize the benefits of both methods, consider the following protocols:
 
 ## Key Nutritional Components
 
-* **Omega-3 Fatty Acids**: Chia seeds are one of the richest plant sources of
+- **Omega-3 Fatty Acids**: Chia seeds are one of the richest plant sources of
   alpha-linolenic acid (ALA). This essential fat supports **heart health** by
   reducing inflammation and lowering triglyceride levels.
-* **Dietary Fiber**: With nearly **10g of fiber per ounce**, they promote
+- **Dietary Fiber**: With nearly **10g of fiber per ounce**, they promote
   digestive regularity, feed beneficial gut bacteria (prebiotic effect), and
   significantly enhance satiety for weight management.
-* **Plant-Based Protein**: Providing all nine essential amino acids, they are a
+- **Plant-Based Protein**: Providing all nine essential amino acids, they are a
   complete protein source ideal for vegetarian and vegan diets, supporting
   muscle maintenance and repair.
-* **Antioxidants**: High levels of polyphenols (such as chlorogenic acid and
+- **Antioxidants**: High levels of polyphenols (such as chlorogenic acid and
   quercetin) protect cells from oxidative stress, potentially reducing the risk
   of chronic diseases like cancer and supporting healthy aging.
-* **Essential Minerals**: They are exceptionally rich in **magnesium** (23% DV),
+- **Essential Minerals**: They are exceptionally rich in **magnesium** (23% DV),
   **phosphorus** (20% DV), and **calcium** (14% DV), which are critical for bone
   density, energy production, and nerve function.
 
@@ -197,8 +197,8 @@ disease risk.
 ### Blood Sugar Control
 
 The high soluble fiber content forms a gel in the stomach that slows
-carbohydrate absorption. This mechanism prevents post-meal **blood sugar 
-spikes** and improves insulin sensitivity, making chia seeds particularly 
+carbohydrate absorption. This mechanism prevents post-meal **blood sugar
+spikes** and improves insulin sensitivity, making chia seeds particularly
 beneficial for individuals with type 2 diabetes or prediabetes.
 
 ### Digestive Health
@@ -210,13 +210,13 @@ systemic inflammation.
 
 ## Safety Considerations  
 
-* **Hydration is Critical**: Because chia seeds absorb up to 27 times their
+- **Hydration is Critical**: Because chia seeds absorb up to 27 times their
   weight in water, adequate fluid intake is necessary to prevent digestive
   blockage or constipation.
-* **Medication Interactions**: Due to their blood-pressure-lowering and
+- **Medication Interactions**: Due to their blood-pressure-lowering and
   blood-thinning properties, individuals on anticoagulants or hypertension
   medication should consult a healthcare provider before significantly
   increasing intake.
-* **Nutrient Absorption**: While nutrient-dense, chia seeds contain phytic acid,
+- **Nutrient Absorption**: While nutrient-dense, chia seeds contain phytic acid,
   which can slightly inhibit the absorption of minerals like iron and zinc.
   Soaking or grinding the seeds can help mitigate this effect.

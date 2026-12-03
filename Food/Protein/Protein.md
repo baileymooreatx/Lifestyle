@@ -17,8 +17,8 @@ Provided by Ben Azadi's YouTube video
 This video explores how **dietary protein** can naturally support weight loss,
 improve metabolic health, and reduce cravings by leveraging the body's own
 satiety hormones. Ben Azadi explains that **protein** functions
-similarly to *[GLP-1](../../Body/SatietyHormones.md)* medications by stimulating 
-natural hormonal signals that decrease hunger, yet it also provides the critical 
+similarly to *[GLP-1](../../Body/SatietyHormones.md)* medications by stimulating
+natural hormonal signals that decrease hunger, yet it also provides the critical
 benefit of **preserving muscle mass**.
 
 ## Key Takeaways
@@ -27,8 +27,8 @@ benefit of **preserving muscle mass**.
   protein intake is low, the body may continue to crave food to hit that target,
   leading to overeating.
 - **[Visceral Fat](../../Body/VisceralFat.md):** Unlike subcutaneous fat,
-  visceral fat surrounds vital organs and is highly active metabolically. 
-  Increasing protein intake has been shown in studies to help specifically 
+  visceral fat surrounds vital organs and is highly active metabolically.
+  Increasing protein intake has been shown in studies to help specifically
   target and reduce this dangerous fat.
 - **Muscle Preservation:** Maintaining muscle is crucial for insulin sensitivity
   and a healthy metabolic rate. A high-protein approach helps protect lean mass
@@ -49,14 +49,14 @@ benefit of **preserving muscle mass**.
 The video ranks five of the best protein-rich foods to help suppress hunger and
 reduce visceral fat:
 
-1. **[Whole Eggs](Egg.md):** Ranked number one, these are highly effective for 
+1. **[Whole Eggs](Egg.md):** Ranked number one, these are highly effective for
    satiety and weight management.
 2. **Shellfish:** Including shrimp, scallops, and oysters, these offer a very
   high protein-to-calorie ratio.
-3. **Wild Caught [Salmon](Salmon.md) and Sardines:** These provide protein along 
+3. **Wild Caught [Salmon](Salmon.md) and Sardines:** These provide protein along
    with beneficial anti-inflammatory omega-3 fats.
 4. **Grass-fed Beef:** This source is noted for having a high density of leucine,
   an amino acid essential for muscle protein synthesis.
 5. **Plain Greek Yogurt or Cottage Cheese:** Dairy proteins digest slowly, which
-  helps maintain fullness for several hours. Yogurt **must be plain**, not 
+  helps maintain fullness for several hours. Yogurt **must be plain**, not
   flavored. Flavored varieties contain large amounts of sugar.

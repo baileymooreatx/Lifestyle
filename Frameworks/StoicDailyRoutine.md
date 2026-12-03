@@ -31,8 +31,8 @@ Inspired by Marcus Aurelius
 
 Ask yourself:
 
-* *What might go wrong today?*
-* *How will I respond calmly and rationally?*
+- *What might go wrong today?*
+- *How will I respond calmly and rationally?*
 
 👉 You’re not being negative; you’re preparing.
 
@@ -40,9 +40,9 @@ Ask yourself:
 
 Pick 1 to 3 things you **can control** today:
 
-* Your effort at work
-* Your attitude
-* Your behavior toward others
+- Your effort at work
+- Your attitude
+- Your behavior toward others
 
 👉 This aligns with the teachings of Epictetus
 
@@ -52,23 +52,23 @@ Pick 1 to 3 things you **can control** today:
 
 When something annoying happens:
 
-* Take a breath
-* Ask: *“Is this in my control?”*
-    * If no → let it go
-    * If yes → act calmly and deliberately
+- Take a breath
+- Ask: *“Is this in my control?”*
+  - If no → let it go
+  - If yes → act calmly and deliberately
 
 ### Practice restraint
 
 From Seneca’s teachings:
 
-* Don’t argue just to win
-* Don’t complain unnecessarily
-* Speak less, but more thoughtfully
+- Don’t argue just to win
+- Don’t complain unnecessarily
+- Speak less, but more thoughtfully
 
 ### Optional: short reset
 
-* Take a walk without your phone
-* Clear your head
+- Take a walk without your phone
+- Clear your head
 
 👉 Helps you reset your perspective
 
@@ -78,16 +78,16 @@ From Seneca’s teachings:
 
 Ask:
 
-* What did I do well?
-* Where did I overreact?
-* What can I improve tomorrow?
+- What did I do well?
+- Where did I overreact?
+- What can I improve tomorrow?
 
 👉 No guilt — just learning
 
 ### Perspective check (light version of *memento mori*)
 
-* Remember life is finite
-* Ask: *“Did I focus on what actually matters today?”*
+- Remember life is finite
+- Ask: *“Did I focus on what actually matters today?”*
 
 ## Summary
 
@@ -103,6 +103,6 @@ If you only do 3 things:
 
 If you stick with this, you’ll notice:
 
-* Less emotional overreaction
-* Better decision-making
-* More consistent energy and focus
+- Less emotional overreaction
+- Better decision-making
+- More consistent energy and focus

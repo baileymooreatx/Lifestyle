@@ -21,24 +21,24 @@
 
 # Pattern Recognition Receptors (PRRs)
 
-Pattern Recognition Receptors (PRRs) are the molecular "sensors" of the innate 
-immune system, the body's first-line, pre-existing, non-specific defense — 
-present from birth, requiring no prior exposure to a pathogen, and responding 
-within minutes to hours. It is "innate" (hardwired) as opposed to "adaptive" 
+Pattern Recognition Receptors (PRRs) are the molecular "sensors" of the innate
+immune system, the body's first-line, pre-existing, non-specific defense —
+present from birth, requiring no prior exposure to a pathogen, and responding
+within minutes to hours. It is "innate" (hardwired) as opposed to "adaptive"
 (learned, clonal, slow).  
 
-PRRs are a collection of protein families expressed by virtually every nucleated 
-cell (not just professional immune cells) that detect pathogen-associated 
-molecular patterns (PAMPs) and damage-associated molecular patterns (DAMPs). The 
-concept was formalized by **Charles Janeway in 1989**, who proposed that the 
-innate immune system recognizes conserved microbial motifs rather than 
+PRRs are a collection of protein families expressed by virtually every nucleated
+cell (not just professional immune cells) that detect pathogen-associated
+molecular patterns (PAMPs) and damage-associated molecular patterns (DAMPs). The
+concept was formalized by **Charles Janeway in 1989**, who proposed that the
+innate immune system recognizes conserved microbial motifs rather than
 individual pathogens, a "pattern" rather than a "molecule."
 
-They comprise a multifamily, multi-compartment surveillance network that detects 
-conserved microbial and damage signals at every stage of pathogen invasion 
-(outside → membrane → endosome → [cytosol](Cytosol.md)), translates them into 
+They comprise a multifamily, multi-compartment surveillance network that detects
+conserved microbial and damage signals at every stage of pathogen invasion
+(outside → membrane → endosome → [cytosol](Cytosol.md)), translates them into
 two major transcriptional programs (inflammation and antiviral), and provides
-the essential "first wave" of defense that bridges to adaptive immunity. Their 
+the essential "first wave" of defense that bridges to adaptive immunity. Their
 misregulation underlies immune-mediated disease.
 
 ## The Five (or Six) Major Families
@@ -61,7 +61,7 @@ misregulation underlies immune-mediated disease.
 The PRR system is organized by **compartment** — each family watches a
 different "zone" of the cell:
 
-```
+```text
 ┌─────────────────────────────────────────────────────────────────┐
 │  EXTRACELLULAR / LUMEN                                          │
 │  ┌─────────────────────────────────────────────────────────┐    │
@@ -113,7 +113,7 @@ Covered in depth in [NOD-like Receptors](NOD-LikeReceptor.md)
 - Cytosolic; NACHT + LRR architecture
 - NOD1/2 → RIP2 → NF-κB (bacterial peptidoglycan sensing)
 - NLRP3, NLRC4, NLRP1 → **Inflammasome** → caspase-1 → IL-1β/IL-18 + pyroptosis
-- The "confirmation" layer: if a pathogen has entered the 
+- The "confirmation" layer: if a pathogen has entered the
   [cytosol](Cytosol.md), NLRs escalate the response
 
 ### 3. RIG-I-like Receptors (RLRs)
@@ -129,7 +129,7 @@ watch RNA in endosomes).
 
 **Signaling pathway:**
 
-```
+```text
 Viral RNA → RIG-I or MDA5 (via CARD domains)
   → MAVS (mitochondrial antiviral-signaling protein; on outer mitochondrial membrane)
   → TRIF-like adaptor domains on MAVS
@@ -148,16 +148,16 @@ Viral RNA → RIG-I or MDA5 (via CARD domains)
 - **Genetic relevance:** RIG-I and MDA5 polymorphisms affect susceptibility to
   HCV, influenza, and SARS-CoV-2
 - **Therapeutic relevance:** RIG-I/MDA5 agonists (short 5′-triphosphorylated
-  (RNA) are explored as **vaccine adjuvants** and **cancer immunotherapies** 
+  (RNA) are explored as **vaccine adjuvants** and **cancer immunotherapies**
   they induce a strong type I IFN response that upregulates MHC I on tumor
   cells)
 
 ### 4. C-type Lectin Receptors (CLRs)
 
-The **carbohydrate sensors** — the PRR family that watches for microbial 
+The **carbohydrate sensors** — the PRR family that watches for microbial
 **glycans** (sugars) at the cell surface.
 
-**Structure:** Each CLR contains one or more **C-type lectin domains (CTLDs)**, 
+**Structure:** Each CLR contains one or more **C-type lectin domains (CTLDs)**,
 calcium-dependent carbohydrate-recognition domains. Unlike TLRs, CLRs typically
 signal through **ITAM-bearing adaptor proteins** (SYK kinase pathway) rather
 than TIR-domain adaptors.
@@ -175,7 +175,7 @@ than TIR-domain adaptors.
 
 **Signaling (Dectin-1 example):**
 
-```
+```text
 β-glucan → Dectin-1 (FasII domain binds ligand; CTLD mediates dimerization)
   → FcRγ (ITAM-bearing co-receptor)
   → SYK → CARD9 → BCL10 → MALT1 → NF-κB
@@ -211,7 +211,7 @@ directly, no adaptor needed)
 
 **Signaling:**
 
-```
+```text
 Cytosolic dsDNA → AIM2 (HIN domain binds DNA directly)
   → PYD-mediated oligomerization
   → ASC recruitment (PYD-PYD interaction)
@@ -237,7 +237,7 @@ Strictly speaking, **cGAS** (cyclic GMP-AMP synthase) is the sensor and **STING
 ** (Stimulator of Interferon Genes) is the adaptor — but they function as a
 single pathway and are often grouped with PRRs.
 
-```
+```text
 Cytosolic dsDNA → cGAS (binds DNA via Walker A/B motifs)
   → Synthesizes cGAMP (2′3′-cGAMP) from ATP + GTP
   → cGAMP (second messenger) → STING (on ER membrane)
@@ -287,7 +287,7 @@ NLRP3, NLRC4, AIM2) cannot act alone.** They require a prior **"priming" signal
 ** from a transcriptional PRR (TLR, NOD, CLR, cGAS) to load the cell with
 inactive pro-IL-1β and pro-IL-18:
 
-```
+```text
 Signal 1 (Priming):  TLR4/LPS → NF-κB → transcription of pro-IL-1β, pro-IL-18, NLRP3
 Signal 2 (Activation): NLRP3 sensor (K⁺ efflux, ROS, ATP) → inflammasome → caspase-1
   → Cleaves pro-IL-1β → active IL-1β → secretion

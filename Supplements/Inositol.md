@@ -51,7 +51,7 @@ synthesis and insulin receptor upregulation. Inositol deficiency is implicated
 in the development of insulin resistance, type 2 diabetes, metabolic syndrome,
 and polycystic ovary syndrome (PCOS).
 
-The two isomers are functionally linked through a single enzymatic step and 
+The two isomers are functionally linked through a single enzymatic step and
 then diverge into complementary (and sometimes opposing) roles.
 
 ## The Conversion Link
@@ -111,12 +111,12 @@ day.
 
 Myo-inositol is a supplement with essentially zero side effects at 4 g/day, no
 meaningful drug interactions, and it works on the *actual insulin signaling
-pathway* rather than a downstream proxy. Paired with [berberine](./Berberine.md) 
-(AMPK) and magnesium (receptor kinase cofactor), insulin sensitivity is covered 
+pathway* rather than a downstream proxy. Paired with [berberine](./Berberine.md)
+(AMPK) and magnesium (receptor kinase cofactor), insulin sensitivity is covered
 from three complementary angles. 2022 head-to-head data showing ~2 times the
-Homeostatic Model Assessment of [Insulin Resistance](../Body/InsulinResistance.md) 
-([HOMA-IR](../Body/InsulinResistance.md#homeostatic-model-assessment-of-insulin-resistance-homa-ir)) 
-improvement over metformin makes it arguably the highest evidence-per-dollar 
+Homeostatic Model Assessment of [Insulin Resistance](../Body/InsulinResistance.md)
+([HOMA-IR](../Body/InsulinResistance.md#homeostatic-model-assessment-of-insulin-resistance-homa-ir))
+improvement over metformin makes it arguably the highest evidence-per-dollar
 supplement for insulin resistance specifically.
 
 ### What Myo-Inositol Is
@@ -200,9 +200,9 @@ placebo**. A 2011 safety review of >20 clinical trials found:
 
 ### Practical Notes
 
-- **Bioavailability is high** — No food-dependent absorption issue, but taking 
+- **Bioavailability is high** — No food-dependent absorption issue, but taking
   with meals improves GI tolerance.
-- **Onset:** Metabolic markers (fasting insulin, HOMA-IR) can shift within 
+- **Onset:** Metabolic markers (fasting insulin, HOMA-IR) can shift within
   **4 to 8 weeks**; full effects typically by **12 weeks**
 - **It's an adjunct**, not a replacement for caloric deficit, protein intake,
   and resistance training.

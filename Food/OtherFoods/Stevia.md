@@ -28,7 +28,7 @@ stevia itself but from the other ingredients mixed into commercial products.
   especially if the product contains sugar alcohols like erythritol or xylitol.
 - **Additives matter:** Many commercial stevia products are blended with
   fillers, dextrose, or erythritol. Erythritol specifically has been linked to a
-  higher risk of heart attack and stroke in recent studies. Read the label. 
+  higher risk of heart attack and stroke in recent studies. Read the label.
   Pure steviol glycosides (Reb-A) are the safest form.
 - **Whole-leaf stevia** is *not* FDA-approved due to insufficient safety data;
   only the highly purified extract is approved.
@@ -71,16 +71,16 @@ The most relevant evidence comes from two human clinical trials.
   biosynthesis — without changing which bacteria were present.
 - A **4-week crossover study** (published in *The American Journal of Clinical
   Nutrition*, 2024) compared a steviol glycoside beverage at 25% of the ADI to
-  sucrose and found **no significant differences** in gut 
-  [microflora](../../Body/Microbiome.md), 
-  [short-chain fatty acid (SCFA)](../../Body/ShortChainFattyAcid.md) 
+  sucrose and found **no significant differences** in gut
+  [microflora](../../Body/Microbiome.md),
+  [short-chain fatty acid (SCFA)](../../Body/ShortChainFattyAcid.md)
   production, or any cardiometabolic markers.
 
 **Where the concerns come from:**
 
 - **In vitro (lab) studies** from Ben-Gurion University showed steviol
-  glycosides can **disrupt quorum sensing**, the chemical communication 
-  between gut bacteria, without killing them. This is a subtle effect and 
+  glycosides can **disrupt quorum sensing**, the chemical communication
+  between gut bacteria, without killing them. This is a subtle effect and
   hasn't been confirmed in humans.
 - **Animal studies** are mixed. A mouse model on a high-fat diet showed stevia
   altered microbiota in ways similar to saccharin, but this was in the context
@@ -93,9 +93,9 @@ The most relevant evidence comes from two human clinical trials.
 **prebiotic properties**, supporting growth of *Lactobacillus* and
 *Bifidobacterium*, though this hasn't been strongly confirmed in humans.
 
-The human evidence is reassuring. Stevia doesn't appear to meaningfully shift 
-the gut microbiome at typical doses, and it may be more "gut-neutral" than older 
-artificial sweeteners like saccharin or sucralose, which have shown more 
+The human evidence is reassuring. Stevia doesn't appear to meaningfully shift
+the gut microbiome at typical doses, and it may be more "gut-neutral" than older
+artificial sweeteners like saccharin or sucralose, which have shown more
 pronounced effects on both microbiota and glucose tolerance.
 
 ## Preferred Brand

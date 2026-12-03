@@ -43,24 +43,24 @@ their exceptionally high **vitamin C** content and significant dietary fiber.
 A typical medium-sized orange (approximately 140–154 grams) provides the
 following macronutrient profile:
 
-* **Calories**: Ranges from **62 to 73 calories**, depending on the specific
+- **Calories**: Ranges from **62 to 73 calories**, depending on the specific
   size and variety (e.g., navel).
-* **Carbohydrates**: The primary energy source, comprising roughly **15–16.5
+- **Carbohydrates**: The primary energy source, comprising roughly **15–16.5
   grams** per fruit. This includes **12 grams of natural sugars** and **2.8–4.5
   grams of dietary fiber**.
-* **Protein**: Minimal content, typically around **1.3 grams**.
-* **Fat**: Negligible, containing less than **0.2 grams** of total fat with no
+- **Protein**: Minimal content, typically around **1.3 grams**.
+- **Fat**: Negligible, containing less than **0.2 grams** of total fat with no
   cholesterol.
-* **Vitamin C**: One large orange can provide **92–109%** of the daily
+- **Vitamin C**: One large orange can provide **92–109%** of the daily
   requirement. This antioxidant is crucial for immune function, collagen
   production, and iron absorption.
-* **Folate (Vitamin B9)**: Essential for DNA synthesis and cell division, one
+- **Folate (Vitamin B9)**: Essential for DNA synthesis and cell division, one
   orange offers approximately **10%** of the DV.
-* **Potassium**: Vital for heart health and blood pressure regulation, providing
+- **Potassium**: Vital for heart health and blood pressure regulation, providing
   about **5–7%** of the DV.
-* **Thiamin (Vitamin B1)**: Supports energy metabolism and nervous system
+- **Thiamin (Vitamin B1)**: Supports energy metabolism and nervous system
   health, contributing roughly **10%** of the DV.
-* **Calcium**: While not as high as in dairy, oranges provide about **4–6%** of
+- **Calcium**: While not as high as in dairy, oranges provide about **4–6%** of
   the daily calcium needs, supporting bone health.
 
 ## Phytonutrients and Antioxidants
@@ -68,11 +68,11 @@ following macronutrient profile:
 Beyond basic vitamins, oranges contain bioactive plant compounds that contribute
 to their health benefits:
 
-* **Flavonoids**: Oranges are rich in hesperidin and naringenin, antioxidants
+- **Flavonoids**: Oranges are rich in hesperidin and naringenin, antioxidants
   linked to reduced inflammation and lower blood pressure.
-* **Carotenoids**: Compounds like beta-cryptoxanthin and beta-carotene give the
+- **Carotenoids**: Compounds like beta-cryptoxanthin and beta-carotene give the
   fruit its color and act as antioxidants to protect cells from damage.
-* **Phenolic Acids**: These compounds further support the fruit's
+- **Phenolic Acids**: These compounds further support the fruit's
   anti-inflammatory and anti-cancer properties.
 
 ### Whole Fruit vs. Juice
@@ -85,7 +85,7 @@ which helps regulate blood sugar absorption and promotes satiety.
 ## Immune System and Disease Prevention
 
 The high concentration of **vitamin C** and **folate** strengthens the immune
-system, helping the body resist viruses and bacteria. Oranges contain 
+system, helping the body resist viruses and bacteria. Oranges contain
 **flavonoids** like hesperidin and narirutin, which possess anti-inflammatory,
 antiviral, and antimicrobial properties. These compounds, along with other
 antioxidants, help neutralize free radicals, potentially reducing the risk of

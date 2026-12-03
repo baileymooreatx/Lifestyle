@@ -13,8 +13,8 @@
 # Lemon Water
 
 Dr. Sten Ekberg's [YouTube Video](https://www.youtube.com/watch?v=enir5fGYcSs&t=11s)
-explores the potential health benefits of drinking lemon water for 30 days. He 
-begins by addressing common, often exaggerated claims, before explaining the 
+explores the potential health benefits of drinking lemon water for 30 days. He
+begins by addressing common, often exaggerated claims, before explaining the
 science behind how components like **citric acid** actually affect the body.
 
 Ben Azadi's [YouTube video](https://www.youtube.com/watch?v=kLR20fv9F_M)
@@ -24,29 +24,29 @@ mistakes and offers a corrected protocol for liver health.
 
 ## Health Benefits
 
-* **Kidney Stones:** Citrate in lemon juice can bind with oxalates to help
+- **Kidney Stones:** Citrate in lemon juice can bind with oxalates to help
   prevent stone formation, though it typically requires a significant amount of
   concentrated juice.
-* **Digestion & Nutrient Absorption:** Citric acid lowers stomach pH, which can
+- **Digestion & Nutrient Absorption:** Citric acid lowers stomach pH, which can
   stimulate hydrochloric acid and improve **iron absorption**, particularly for
   vegetarians eating [non-heme iron](../Pulses/NonHemeIron.md).
-* **Liver & Gallbladder Health:** The acidity triggers the release of
+- **Liver & Gallbladder Health:** The acidity triggers the release of
   *cholecystokinin* (CCK), promoting gallbladder contraction and bile flow,
   which aids in fat digestion and helps the liver excrete toxins.
-* **Blood Sugar Regulation:** By delaying stomach emptying, citric acid can
+- **Blood Sugar Regulation:** By delaying stomach emptying, citric acid can
   inhibit salivary amylase and potentially **reduce blood sugar spikes** when
   consumed with carbohydrates, though it is not a replacement for metabolic
   health strategies like a low-carb diet.
 
 ## Perspective on Weight Loss and Lifestyle
 
-* Dr. Ekberg clarifies that while some testimonials suggest weight loss, 
+- Dr. Ekberg clarifies that while some testimonials suggest weight loss,
   success is usually driven by **broader lifestyle changes** such as cutting out
   processed sugar, intermittent fasting, and increased physical activity, rather
   than lemon water alone (15:27 - 17:58).
-* The **number one reason** to drink it is simply because you enjoy the flavor,
+- The **number one reason** to drink it is simply because you enjoy the flavor,
   which may encourage you to replace unhealthier drinks like soda.
-* Ultimately, the "30-day challenge" mindset often leads people to adopt other
+- Ultimately, the "30-day challenge" mindset often leads people to adopt other
   positive habits, which provide the bulk of the transformative health
   benefits.
 
@@ -62,17 +62,17 @@ mistakes and offers a corrected protocol for liver health.
    damage to tooth enamel and prevents the stomach from recovering.
 4. **Sweetening the Water (12:31 - 14:07):** Artificial sweeteners can
    disrupt the gut microbiome and trigger inflammatory pathways linked to
-   **non-alcoholic fatty liver disease (NAFLD)** Pure powdered 
+   **non-alcoholic fatty liver disease (NAFLD)** Pure powdered
   [stevia](../OtherFoods/Stevia.md) extract is fine.
-5. **Drinking with Coffee:** Combining acidic lemon water with coffee, a 
-   diuretic that spikes cortisol, subjects the liver and adrenals to 
+5. **Drinking with Coffee:** Combining acidic lemon water with coffee, a
+   diuretic that spikes cortisol, subjects the liver and adrenals to
    unnecessary metabolic stress.
 
 ### Recommended Protocol  
 
-* **Morning Routine:** Drink 12 oz of filtered, room-temperature water with the
+- **Morning Routine:** Drink 12 oz of filtered, room-temperature water with the
   juice and a slice of a **whole organic lemon** (peel included).
-* **Support:** Mix in high-quality electrolyte sticks for essential minerals.
-* **Timing:** Consume the entire glass within 5 to 10 minutes, rinse your mouth
-  with water, and wait at least 30, optimally 90, minutes before drinking 
+- **Support:** Mix in high-quality electrolyte sticks for essential minerals.
+- **Timing:** Consume the entire glass within 5 to 10 minutes, rinse your mouth
+  with water, and wait at least 30, optimally 90, minutes before drinking
   coffee.

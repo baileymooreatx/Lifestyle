@@ -103,23 +103,23 @@ nutritional value.
 The ideal environment for storing fennel seeds is a **cool, dark, and dry place
 **.
 
-* **Temperature:** The optimal temperature is **below 42°F (5.6°C)**. While a
+- **Temperature:** The optimal temperature is **below 42°F (5.6°C)**. While a
   pantry is acceptable for short-term use, it often fluctuates in temperature.
-* **Light:** Direct sunlight degrades the seeds rapidly. Store them in an opaque
+- **Light:** Direct sunlight degrades the seeds rapidly. Store them in an opaque
   container or inside a closed cupboard away from windows.
-* **Humidity:** High humidity promotes mold and spoilage. Ensure the storage
+- **Humidity:** High humidity promotes mold and spoilage. Ensure the storage
   area is dry, and never introduce moisture to the container.
 
 ### Container Selection
 
 The type of container is critical for longevity.
 
-* **Airtight is Essential:** Use **glass jars** with tight-sealing lids or
+- **Airtight is Essential:** Use **glass jars** with tight-sealing lids or
   high-quality metal containers. Glass is non-porous and does not absorb odors
   or flavors.
-* **Avoid Plastic and Paper:** Standard plastic bags or paper packets often
+- **Avoid Plastic and Paper:** Standard plastic bags or paper packets often
   allow air and moisture to penetrate, accelerating staleness.
-* **Odor Protection:** Fennel seeds can absorb strong odors from other spices,
+- **Odor Protection:** Fennel seeds can absorb strong odors from other spices,
   so keep them in their own sealed vessel.
 
 ### Shelf Life by Storage Method
@@ -136,16 +136,16 @@ longer than ground seeds due to reduced surface area exposure.
 
 ### Long-Term Preservation Tips
 
-* **Freezing:** For storage beyond two years, place seeds in a freezer-safe,
+- **Freezing:** For storage beyond two years, place seeds in a freezer-safe,
   airtight container and freeze. **Crucial:** Allow the container to reach *
   *room temperature** before opening it to prevent condensation from forming on
   the cold seeds, which introduces moisture.
-* **Grinding:** Grind seeds only **immediately before use**. Ground fennel loses
+- **Grinding:** Grind seeds only **immediately before use**. Ground fennel loses
   up to 70% of its aroma and potency within weeks, even in good conditions,
   whereas whole seeds remain potent for years.
-* **Labeling:** Always label containers with the purchase or packaging date to
+- **Labeling:** Always label containers with the purchase or packaging date to
   track freshness.
 
 ## My Preferred Brand
 
-[EarthWise Aromatics Organic Fennel Seeds](https://www.amazon.com/dp/B0FSHJJVS5)   
+[EarthWise Aromatics Organic Fennel Seeds](https://www.amazon.com/dp/B0FSHJJVS5)  

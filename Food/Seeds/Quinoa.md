@@ -54,10 +54,10 @@ Per 1 cup cooked (185 g) of tricolor quinoa
 
 ## Complete Protein Source
 
-One of quinoa's most distinct advantages is its status as a **complete 
-protein**. It contains all nine essential amino acids that the human body 
-cannot produce on its own. This makes it an exceptional protein source for 
-vegetarians and vegans who may struggle to get adequate amino acids from other 
+One of quinoa's most distinct advantages is its status as a **complete
+protein**. It contains all nine essential amino acids that the human body
+cannot produce on its own. This makes it an exceptional protein source for
+vegetarians and vegans who may struggle to get adequate amino acids from other
 plant-based foods.
 
 A single cup of cooked quinoa provides approximately **8 grams of protein**.
@@ -83,14 +83,14 @@ mechanisms. It is rich in magnesium, potassium, and fiber, which collectively
 help regulate blood pressure and lower LDL (bad) cholesterol levels.
 
 The seed has a **low glycemic index**, meaning it causes a slower, more
-controlled rise in blood sugar compared to 
+controlled rise in blood sugar compared to
 [refined grains](../../Avoid/RefinedCarbohydrate.md). This property makes
 it particularly beneficial for individuals with **diabetes** or insulin
 resistance, as it improves insulin sensitivity and reduces blood sugar spikes.
 
 ## Antioxidants and Anti-Inflammatory Properties
 
-Quinoa is packed with powerful antioxidants, specifically flavonoids like 
+Quinoa is packed with powerful antioxidants, specifically flavonoids like
 **quercetin** and **kaempferol**. These compounds neutralize free radicals,
 reducing oxidative stress and inflammation linked to chronic diseases such as
 cancer and heart disease.
@@ -104,12 +104,12 @@ of these beneficial phytonutrients.
 Beyond macronutrients, quinoa is a rich reservoir of essential micronutrients. A
 single serving provides significant amounts of:
 
-* **Magnesium**: Crucial for muscle and nerve function, and bone health.
-* **Iron**: Supports red blood cell formation and oxygen transport.
-* **Folate (Vitamin B9)**: Vital for fetal development during pregnancy and DNA
+- **Magnesium**: Crucial for muscle and nerve function, and bone health.
+- **Iron**: Supports red blood cell formation and oxygen transport.
+- **Folate (Vitamin B9)**: Vital for fetal development during pregnancy and DNA
   synthesis.
-* **Zinc**: Supports immune function and wound healing.
-* **Manganese and Phosphorus**: Essential for bone structure and metabolism.
+- **Zinc**: Supports immune function and wound healing.
+- **Manganese and Phosphorus**: Essential for bone structure and metabolism.
 
 It also contains B vitamins like **thiamine**, **riboflavin**, and **vitamin
 B6**, which play key roles in energy metabolism and nervous system health.
@@ -121,6 +121,6 @@ strong feeling of fullness (satiety). This helps control appetite and reduces
 overall calorie intake, making it an effective food for **weight management**
 and loss.
 
-Unlike [refined carbohydrates](../../Avoid/RefinedCarbohydrate.md) that cause 
-energy crashes, quinoa's complex carbohydrates provide sustained energy, 
+Unlike [refined carbohydrates](../../Avoid/RefinedCarbohydrate.md) that cause
+energy crashes, quinoa's complex carbohydrates provide sustained energy,
 preventing the urge to snack on unhealthy foods between meals.

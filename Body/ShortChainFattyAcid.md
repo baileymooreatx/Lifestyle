@@ -20,8 +20,8 @@
 
 Short-Chain Fatty Acids (SCFAs) are **2 to 4 carbon fatty acids** produced by
 bacterial fermentation of dietary fiber and host mucins in the colon. They are
-the **most abundant microbial metabolites** in the [gut lumen](GutLumen.md) 
-(10–100 mM) and the single most important class of molecules through which the 
+the **most abundant microbial metabolites** in the [gut lumen](GutLumen.md)
+(10–100 mM) and the single most important class of molecules through which the
 [microbiome](Microbiome.md) communicates with the host.
 
 ## Production & Relative Abundance
@@ -32,7 +32,7 @@ the **most abundant microbial metabolites** in the [gut lumen](GutLumen.md)
 | **Propionate** | C3      | ~15–25%               | *Bacteroides*, *Bifidobacterium*, *Roseburia*                                                |
 | **Butyrate**   | C4      | ~10–20%               | *Faecalibacterium prausnitzii*, *Roseburia*, *Eubacterium*, *Clostridium* clusters IV & XIVa |
 
-The ratio shifts with diet: high-fiber diets increase 
+The ratio shifts with diet: high-fiber diets increase
 [butyrate](Butyrate.md); high-sugar/low-fiber diets reduce it.
 
 ## Three Major Signaling Mechanisms
@@ -49,7 +49,7 @@ SCFAs act on host cells through **three distinct, non-exclusive pathways**.
 
 ### Butyrate (C4) — The "Chief Regulator"
 
-[Butyrate](Butyrate.md) is the most immunologically potent SCFA and the one 
+[Butyrate](Butyrate.md) is the most immunologically potent SCFA and the one
 most studied.
 
 **On epithelial cells:**
@@ -105,7 +105,7 @@ most studied.
 **On the liver:**
 
 - **Feedback inhibitor of gluconeogenesis** — [propionate](./Propionate.md)  
-  enters hepatocytes and is converted to pyruvate, which feeds the TCA cycle but 
+  enters hepatocytes and is converted to pyruvate, which feeds the TCA cycle but
   also signals the liver to *reduce* glucose output (the "propionate brake")
 - This is a key mechanism by which the microbiome influences **systemic glucose
   homeostasis**
@@ -146,10 +146,10 @@ gut into systemic circulation (it is not consumed by colonocytes the way
 **On T cells:**
 
 - **Enhances CD8⁺ T cell** effector function and memory formation
-    - Mechanism: acetate → acetyl-CoA (via **ACSS2**) → fuels OXPHOS → supports
-      sustained IFN-γ production
-    - Also: enhances **GAPDH** acetylation → boosts aerobic glycolysis → Th1
-      polarization
+  - Mechanism: acetate → acetyl-CoA (via **ACSS2**) → fuels OXPHOS → supports
+    sustained IFN-γ production
+  - Also: enhances **GAPDH** acetylation → boosts aerobic glycolysis → Th1
+    polarization
 - **Promotes Th1** (IFN-γ) via histone acetylation at the *Ifng* locus (
   ACSS2-dependent)
 - Inhibits **NFAT** activation (by disrupting NFAT–importin β1 interaction) →
@@ -233,13 +233,13 @@ depending on the tissue, the cell type, and the concentration.
 ## Summary
 
 SCFAs are the **molecular language** of the microbiome–host conversation:  
-- [butyrate](./Butyrate.md) is the **immune regulator** (Tregs, barrier, 
+- [butyrate](./Butyrate.md) is the **immune regulator** (Tregs, barrier,
   NLRP3 brake)  
 - [propionate](./Propionate.md) is the **metabolic brake** (gluconeogenesis,
   Th17 suppression)  
 - acetate is the **systemic fuel** (brain, CD8⁺ T cells, lipid metabolism)  
 
-Together, they translate the composition of the gut ecosystem into immune, 
-metabolic, and neurological outcomes — making them the single most important 
-link between what you eat, who lives in your gut, and how your immune system 
+Together, they translate the composition of the gut ecosystem into immune,
+metabolic, and neurological outcomes — making them the single most important
+link between what you eat, who lives in your gut, and how your immune system
 behaves.

@@ -1,9 +1,9 @@
 # Cashews
 
-Random fact: The cashew grows outside a "cashew apple" and contains toxic oils 
+Random fact: The cashew grows outside a "cashew apple" and contains toxic oils
 similar to poison ivy in its shell, requiring careful processing.
 
-A small handful (≈1 oz or 18 nuts) of raw or dry-roasted, unsalted cashews daily 
+A small handful (≈1 oz or 18 nuts) of raw or dry-roasted, unsalted cashews daily
 is a nutrient-dense snack. Portion control is the main consideration.  
 
 ## Pros

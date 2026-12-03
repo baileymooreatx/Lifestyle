@@ -28,7 +28,7 @@ obtained from the diet**. Its key benefits include:
 - **Liver health:** Choline is required to export fat and cholesterol from the
   liver. Deficiency leads to fat accumulation and **nonalcoholic fatty liver
   disease (NAFLD)**.
-- **Cell structure:** It is a component of **phosphatidylcholine** and 
+- **Cell structure:** It is a component of **phosphatidylcholine** and
   **sphingomyelin**, two major phospholipids that maintain the structural
   integrity of all cell membranes.
 - **Heart health:** Choline helps convert the amino acid **homocysteine** to
@@ -58,7 +58,7 @@ animals. Choline deficiency also disrupted hippocampal protein networks tied to
 learning and memory. Conversely, in Alzheimer's mouse models, lifelong choline
 supplementation reduced plaque burden and improved spatial memory.
 
-A 2019 study of ~500 men found that every 50 mg/day increase in 
+A 2019 study of ~500 men found that every 50 mg/day increase in
 **phosphatidylcholine** (the most common dietary choline form) was associated
 with a **10% reduction in dementia risk**.
 
@@ -93,7 +93,7 @@ dividing.
 
 ## Heart & Vascular Health
 
-Choline's metabolite **betaine** donates a methyl group to convert 
+Choline's metabolite **betaine** donates a methyl group to convert
 **homocysteine → methionine** via the enzyme BHMT (betaine-homocysteine
 methyltransferase). Elevated homocysteine is an independent risk factor for
 cardiovascular disease and stroke.
@@ -109,9 +109,9 @@ acyltransferase (LCAT).
 
 Choline serves as a **methyl donor** in one-carbon metabolism, working alongside
 folate, vitamin B₁₂, B₆, and riboflavin to generate **S-adenosylmethionine
-(SAM)**, the universal methyl donor for DNA synthesis, repair, and gene 
-regulation. About 50% of people carry genetic variants (e.g., MTHFR 
-polymorphisms) that increase their methylation demand, making them more 
+(SAM)**, the universal methyl donor for DNA synthesis, repair, and gene
+regulation. About 50% of people carry genetic variants (e.g., MTHFR
+polymorphisms) that increase their methylation demand, making them more
 vulnerable to choline inadequacy.
 
 ## Recommended Intakes

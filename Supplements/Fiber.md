@@ -40,10 +40,10 @@ close that gap, though a food-first approach is always preferred.
   guar gum); psyllium carries an FDA heart-health claim
 - **Blood sugar control** — viscous fibers slow glucose absorption
 - **Satiety & weight** — gel-forming fibers increase fullness
-- **Colon health** — fermentable fibers ([inulin](./Inulin.md), 
+- **Colon health** — fermentable fibers ([inulin](./Inulin.md),
   [resistant starch](./ResistantStarch.md)) produce
   [short-chain fatty acids](../Body/ShortChainFattyAcid.md)  
-- **[Blood pressure](../Body/BloodPressure.md)** — ~20 g soluble fiber/day 
+- **[Blood pressure](../Body/BloodPressure.md)** — ~20 g soluble fiber/day
   modestly lowers systolic BP
 
 ## Practical Tips
@@ -70,14 +70,14 @@ LDL, type 2 diabetes, or those in post-surgical recovery.
 
 Strongest evidence for improving insulin sensitivity:
 
-- **[Resistant starch](./ResistantStarch.md)** — the standout. A 12-week 
+- **[Resistant starch](./ResistantStarch.md)** — the standout. A 12-week
   randomized controlled trial (RCT) in insulin-resistant individuals found a
   **19% increase in insulin sensitivity** (vs. a 14% *decrease* in placebo).
   Other studies report 33–50% improvements after just 4 weeks at 15–30 g/day.
-  The mechanism is direct: [gut bacteria](../Body/Microbiome.md) ferment it into 
-  [butyrate](../Body/Butyrate.md), which enhances insulin signaling in muscle 
-  and reduces free fatty acids (a key driver of insulin resistance). A 2019 
-  meta-analysis confirmed improvements in fasting glucose, fasting insulin, and 
+  The mechanism is direct: [gut bacteria](../Body/Microbiome.md) ferment it into
+  [butyrate](../Body/Butyrate.md), which enhances insulin signaling in muscle
+  and reduces free fatty acids (a key driver of insulin resistance). A 2019
+  meta-analysis confirmed improvements in fasting glucose, fasting insulin, and
   [HOMA-IR](../Body/InsulinResistance.md#homeostatic-model-assessment-of-insulin-resistance-homa-ir).
 - **Psyllium husk** — a 2024 meta-analysis of 19 RCTs found significant
   reductions in **HOMA-IR** (insulin resistance marker), fasting blood sugar (~7
@@ -85,11 +85,11 @@ Strongest evidence for improving insulin sensitivity:
   routes: its viscous gel **slows glucose absorption** (reducing post-meal
   spikes and insulin demand), and partial fermentation produces SCFAs that
   improve insulin signaling.
-- **[Inulin](./Inulin.md)** — a study in *Gut* (2019) showed that 
-  inulin-propionate ester and high-fermentable fiber improved insulin 
-  sensitivity in overweight/obese adults. The mechanism is the same 
+- **[Inulin](./Inulin.md)** — a study in *Gut* (2019) showed that
+  inulin-propionate ester and high-fermentable fiber improved insulin
+  sensitivity in overweight/obese adults. The mechanism is the same
   [SCFA](../Body/ShortChainFattyAcid.md)/[GLP-1](../Body/SatietyHormones.md)  
-  pathway as resistant starch, but inulin's rapid fermentation makes it somewhat 
+  pathway as resistant starch, but inulin's rapid fermentation makes it somewhat
   less well-tolerated.
 - **Oat beta-glucan** — lowers post-meal glucose and raises GLP-1, the incretin
   hormone that stimulates glucose-dependent insulin release.
@@ -106,10 +106,10 @@ Strongest evidence for improving insulin sensitivity:
 | Viscous gel (slows absorption)              | Psyllium, beta-glucan, glucomannan | Flattens post-meal glucose curve → less insulin needed                                      |
 | Fermentation → SCFAs (butyrate, propionate) | Resistant starch, inulin, PHGG     | Butyrate directly enhances insulin signaling; SCFAs stimulate GLP-1 and reduce inflammation |
 
-If insulin sensitivity is your primary goal, **resistant starch** has the most 
-direct and impressive evidence, and **psyllium** is the best "dual-mechanism" 
-option (both viscous and partially fermentable). The two complement each other 
-well. A common approach is psyllium with meals plus a smaller dose of resistant 
+If insulin sensitivity is your primary goal, **resistant starch** has the most
+direct and impressive evidence, and **psyllium** is the best "dual-mechanism"
+option (both viscous and partially fermentable). The two complement each other
+well. A common approach is psyllium with meals plus a smaller dose of resistant
 starch (e.g., cooled potato starch) between meals.
 
 ## Summary of My Fiber Supplements
@@ -142,12 +142,12 @@ work through **different mechanisms**.
   targeted to the distal colon, so it's generally better tolerated than inulin
   while still supporting microbial diversity.
 
-**Practical takeaway:** 
+**Practical takeaway:**
 - Psyllium for regularity and heart health  
-- Inulin for microbiome diversity (if you tolerate 
+- Inulin for microbiome diversity (if you tolerate
   [FODMAPs](https://en.wikipedia.org/wiki/FODMAP))  
 - Resistant starch for colon health and metabolic support  
 
-They're complementary, not redundant. Many people combine psyllium with a 
-smaller dose of one of the fermentable fibers. Start low and ramp up over 1 or 
+They're complementary, not redundant. Many people combine psyllium with a
+smaller dose of one of the fermentable fibers. Start low and ramp up over 1 or
 2 weeks to minimize gas.

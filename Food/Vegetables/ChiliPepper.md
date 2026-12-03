@@ -20,9 +20,9 @@
 # Chili Peppers
 
 Chili peppers are nutrient-dense [superfoods](../Superfood.md) offering
-exceptional levels of vitamins, minerals, and bioactive compounds. Just 100 
-grams of fresh red chili peppers provides **240% of the daily recommended value 
-of vitamin C**, making them one of the richest natural sources of this 
+exceptional levels of vitamins, minerals, and bioactive compounds. Just 100
+grams of fresh red chili peppers provides **240% of the daily recommended value
+of vitamin C**, making them one of the richest natural sources of this
 immune-boosting antioxidant.
 
 ## Key Nutritional Highlights
@@ -97,12 +97,12 @@ oxidation, supporting weight management efforts. The fiber content (1.5g per
 
 ## Cognitive Function  
   
-Iron content supports hemoglobin production and oxygen delivery to the brain, 
+Iron content supports hemoglobin production and oxygen delivery to the brain,
 potentially improving cognitive performance and reducing dementia risk.  
 
 ## Pain Relief  
 
-Topical capsaicin applications are used for arthritis, neuropathy, and muscle 
+Topical capsaicin applications are used for arthritis, neuropathy, and muscle
 pain for their analgesic properties.  
 
 ## Important Considerations
@@ -115,7 +115,7 @@ for individuals with iron deficiency.
 
 For maximum nutritional benefit, fresh chili peppers are preferable to powdered
 forms, which may contain additives. Store fresh chilies refrigerated for up to a
-week, or dry them for longer-term storage.   
+week, or dry them for longer-term storage.  
 
 ## Organic vs. Conventional
 

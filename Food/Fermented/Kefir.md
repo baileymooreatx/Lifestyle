@@ -33,8 +33,8 @@
 # Kefir
 
 Kefir is a fermented milk drink that is rich in probiotics, protein, calcium,
-and B vitamins. Water kefir feeds on sugar solution instead of milk. This 
-discussion only covers milk kefir.   
+and B vitamins. Water kefir feeds on sugar solution instead of milk. This
+discussion only covers milk kefir.  
 
 ## Nutritional Profile  
 
@@ -67,7 +67,7 @@ Key health benefits supported by research:
   sensitivity, particularly in type 2 diabetes.
 - **Cardiovascular support:** Associated with reduced LDL cholesterol, lower
   blood pressure, and improved lipid profiles.
-- **Immune function:** Probiotics stimulate immune tissues in the gut; 
+- **Immune function:** Probiotics stimulate immune tissues in the gut;
   B vitamins and zinc support immune resilience.
 - **Lactose tolerance:** Fermentation breaks down most lactose, making it
   easier to digest for those with mild dairy sensitivities.
@@ -91,28 +91,28 @@ consistently:
   metabolism and anti-inflammatory effects
 
 Kefir also promotes
-[short-chain fatty acid (SCFA)](../../Body/ShortChainFattyAcid.md) 
-production of acetate and [butyrate](../../Body/Butyrate.md) which lower 
-[luminal](../../Body/GutLumen.md) pH, create a protective niche for beneficial 
+[short-chain fatty acid (SCFA)](../../Body/ShortChainFattyAcid.md)
+production of acetate and [butyrate](../../Body/Butyrate.md) which lower
+[luminal](../../Body/GutLumen.md) pH, create a protective niche for beneficial
 bacteria, and feed colonocytes.
 
 ## Probiotic Diversity & Key Strains
 
-Kefir contains **30 to 61 strains** of bacteria and yeasts (vs. 2 to 5 in 
-yogurt), making it one of the most microbially diverse fermented foods. The 
+Kefir contains **30 to 61 strains** of bacteria and yeasts (vs. 2 to 5 in
+yogurt), making it one of the most microbially diverse fermented foods. The
 standout is **_Lactobacillus kefiri_**, found **only** in kefir.  
 
 Other notable strains include:
-* _L. plantarum_ (reduces oxidative stress markers like MDA)
-* _L. kefiranofaciens_ (reduces intestinal bleeding from EHEC infection)
-* _Kluyveromyces marxianus_ (a yeast with strong adhesion to intestinal cells 
+- _L. plantarum_ (reduces oxidative stress markers like MDA)
+- _L. kefiranofaciens_ (reduces intestinal bleeding from EHEC infection)
+- _Kluyveromyces marxianus_ (a yeast with strong adhesion to intestinal cells
   and resistance to gastric/bile conditions).
 
 ## Kefiran: The Unique Polysaccharide
 
 Kefiran is a water-soluble glucogalactan (galactose + glucose + acetic acid)
 that makes up **over half the dry mass** of kefir grains. It is the compound
-that distinguishes kefir from every other fermented dairy. 
+that distinguishes kefir from every other fermented dairy.
 
 - Inhibits growth of _Salmonella_, _H. pylori_, and _E. coli_
 - Significantly lowered triglycerides, total cholesterol, and LDL while raising
@@ -144,7 +144,7 @@ Its documented activities:
   mechanism for blood pressure reduction independent of probiotic action.
 - **Blood sugar:** Kefir significantly reduced HbA1C in clinical trials. _L.
   rhamnosus_ Lb102 and _Bifidobacterium_ Bf141 improved glucose tolerance and
-  [insulin sensitivity](../../Body/InsulinResistance.md), reduced [visceral fat](../../Body/VisceralFat.md) 
+  [insulin sensitivity](../../Body/InsulinResistance.md), reduced [visceral fat](../../Body/VisceralFat.md)
   and inflammation in metabolic syndrome models.
 - **Obesity:** The _L. kefiri_ DH5 strain decreased body weight and adipose
   tissue in high-fat-diet mice through reduced intestinal cholesterol and PPARα
@@ -276,23 +276,23 @@ options, ranging from local to online.
 - **Temperature matters:** Warmer rooms speed up fermentation; cooler rooms slow
   it down.
 - **Second fermentation (optional):** After straining, bottle the kefir with a
-  tight cap and leave at room temperature another 12 to 24 hours for extra 
+  tight cap and leave at room temperature another 12 to 24 hours for extra
   fizz and tang. Add fruit, ginger, or lemon peel for flavor.
 - **Storage:** Finished kefir keeps in the fridge for up to 2 weeks.
 - **Grain growth:** Grains roughly double every 2 weeks. Share extras, freeze a
   backup batch, or add more milk to keep the ratio balanced.
 - **Light:** Indirect or ambient light is perfectly fine. The main concern is
   **direct sunlight**, which can heat the jar unevenly, stress the culture, and
-  encourage unwanted microbial growth. The standard recommendation is to keep 
-  the jar out of direct sun in a cupboard, pantry, or shaded counter. Total 
-  darkness is not required. 
+  encourage unwanted microbial growth. The standard recommendation is to keep
+  the jar out of direct sun in a cupboard, pantry, or shaded counter. Total
+  darkness is not required.
   A few specific effects of light:
-  - **Riboflavin (vitamin B₂)** is degraded by UV and visible light, so 
+  - **Riboflavin (vitamin B₂)** is degraded by UV and visible light, so
     prolonged exposure can reduce this nutrient.
   - **Heat is the real risk** — sunlight through a window can raise the
-    temperature enough to speed fermentation, upset the bacteria/yeast 
+    temperature enough to speed fermentation, upset the bacteria/yeast
     balance, or cause over-fermentation.
-  - **Indirect light** (a kitchen counter or bright room) has no meaningful 
+  - **Indirect light** (a kitchen counter or bright room) has no meaningful
     negative effect on the fermentation process itself.
 
 ### Resting Milk Kefir Grains
@@ -315,17 +315,17 @@ options, ranging from local to online.
 
 ### Backup Starter
 
-When your grains have multiplied enough set aside a small portion. About 
-**1 tablespoon** is plenty. Most people end up with extra after a few weeks of 
+When your grains have multiplied enough set aside a small portion. About
+**1 tablespoon** is plenty. Most people end up with extra after a few weeks of
 regular fermentation. Preserve it using one of these methods:
 
 #### Freezing (easiest, up to ~1 year)
 
 1. **Rinse** the spare grains in clean, non-chlorinated water or fresh milk.
-2. **Pat dry** on a clean paper towel, then let them air-dry for **15 to 30 
+2. **Pat dry** on a clean paper towel, then let them air-dry for **15 to 30
    minutes** (up to 24 hours for best results).
 3. Place them in a **zip lock freezer bag or small jar**.
-4. Coat them with a spoonful of **powdered milk** (acts as a cryoprotectant 
+4. Coat them with a spoonful of **powdered milk** (acts as a cryoprotectant
    against freezer burn).  
 5. **Seal** the bag/jar, **label** with the date, and store it in the freezer.
 
@@ -339,7 +339,7 @@ regular fermentation. Preserve it using one of these methods:
 2. Spread them in a **thin, even layer** on parchment paper or a paper towel.
 3. Let them air-dry at room temperature (out of direct sun, away from heat) for
    **3 to 5 days**, turning occasionally, until they're **hard and brittle**.
-4. Store in a **sealed jar or zip lock bag** with a pinch of powdered milk in 
+4. Store in a **sealed jar or zip lock bag** with a pinch of powdered milk in
    the **fridge or freezer**.
 
 #### Reviving your backup

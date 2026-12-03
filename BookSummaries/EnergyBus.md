@@ -24,7 +24,7 @@
 
 # The Energy Bus
 
-The _[Energy Bus](https://theenergybus.com/index.html)_ by Jon Gordon is a 
+The _[Energy Bus](https://theenergybus.com/index.html)_ by Jon Gordon is a
 business fable that illustrates how to overcome adversity and negativity through
 the power of positive energy. The story follows George, a middle manager at the
 NRG Company whose life is spiraling out of control due to a negative mindset,
@@ -125,14 +125,14 @@ George's journey begins with him feeling like a passenger in his own life,
 burdened by stress and fear of failure. As he applies the 10 rules, he undergoes
 a significant transformation:
 
-* **Professional Revival:** George stops micromanaging and starts inspiring his
+- **Professional Revival:** George stops micromanaging and starts inspiring his
   team. He confronts "energy vampires" within his department, ultimately firing
   those who refuse to align with the new positive vision. This leads to a
   cohesive team that successfully launches a critical new product.
-* **Personal Renewal:** The principles extend to his home life, where he
+- **Personal Renewal:** The principles extend to his home life, where he
   reconnects with his wife and children through love and presence, saving his
   marriage from collapse.
-* **Final Realization:** By the end of the story, George realizes that the "
+- **Final Realization:** By the end of the story, George realizes that the "
   Energy Bus" was not just a physical vehicle but a mindset. He becomes a "Chief
   Energy Officer," committed to spreading positivity and ensuring he arrives at
   his final destination "as late as possible" while living fully in the moment.

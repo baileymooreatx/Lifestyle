@@ -23,9 +23,9 @@
 
 Plant-based, non-nutritive sweeteners (NNS) are derived from natural sources and
 provide sweetness with minimal to zero calories. The most commonly studied
-include **[stevia](Stevia.md)**, **monk fruit extract**, **allulose**, and 
-**yacón syrup**. These sweeteners are increasingly used as sugar alternatives, 
-especially among individuals managing diabetes or seeking metabolic health 
+include **[stevia](Stevia.md)**, **monk fruit extract**, **allulose**, and
+**yacón syrup**. These sweeteners are increasingly used as sugar alternatives,
+especially among individuals managing diabetes or seeking metabolic health
 benefits.
 
 ## Insulin and Glucose Response
@@ -35,7 +35,7 @@ benefits.
 - **Source**: Extracted from the leaves of *[Stevia](Stevia.md) rebaudiana*.
 - **Insulin Response**: Most clinical studies show **no significant increase**
   in insulin or blood glucose levels after stevia consumption.
-- Some research suggests stevia may **enhance insulin sensitivity** and even 
+- Some research suggests stevia may **enhance insulin sensitivity** and even
   **stimulate insulin production** in certain contexts, particularly in
   individuals with type 2 diabetes.
 - A 2017 comparative study found that **Canderel Green Stevia®** did not
@@ -58,9 +58,9 @@ benefits.
 
 - **Source**: A rare sugar found naturally in small quantities in fruits like
   figs and raisins.
-- **Insulin Response**: Allulose is **not metabolized** significantly and does 
+- **Insulin Response**: Allulose is **not metabolized** significantly and does
   **not raise blood glucose or insulin** in healthy individuals.
-- In people with diabetes or prediabetes, substituting allulose for sugar may 
+- In people with diabetes or prediabetes, substituting allulose for sugar may
   **reduce glucose impact by nearly 10%**.
 - It may also **stimulate [GLP-1](../../Body/SatietyHormones.md)**, a hormone
   that enhances insulin secretion and promotes satiety.
@@ -69,7 +69,7 @@ benefits.
 
 - **Source**: Extracted from the root of the yacón plant *Smallanthus
   sonchifolius*, native to South America.
-- **Insulin Response**: Contains fructooligosaccharides (FOS), which are 
+- **Insulin Response**: Contains fructooligosaccharides (FOS), which are
   **indigestible prebiotics**.
 - One study showed that yacón syrup consumed with breakfast led to **lower
   glucose and insulin levels** compared to placebo.
@@ -103,7 +103,7 @@ processing and insulin response.
   type 2 diabetes.
 - **Potential Benefits**: Some trials suggest it may **improve insulin
   sensitivity** and reduce HbA1c levels over time. It also stimulates gut
-  hormones like **[GLP-1](../../Body/SatietyHormones.md)**, which can blunt 
+  hormones like **[GLP-1](../../Body/SatietyHormones.md)**, which can blunt
   post-meal glucose spikes when consumed with carbohydrates.
 - **Safety Note**: While metabolically neutral, recent observational studies
   (2023–2025) have noted associations between very high circulating levels of

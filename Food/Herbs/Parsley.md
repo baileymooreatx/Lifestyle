@@ -65,13 +65,13 @@ genuinely healthy habit to sprinkle generously over your food.
 
 ## Washing
 
-Wash right before use, not in advance. Do not scrub, blast with strong water, 
+Wash right before use, not in advance. Do not scrub, blast with strong water,
 or use soap or produce wash on these tender herbs.
 
 1. **Fill a large bowl** with cold water (enough to fully submerge the herbs).
    Add a splash of white vinegar (about ¼ cup per ~10 cups of water) if you want
    to help lift grit or residue, though plain cold water is usually enough.
-2. **Remove any ties and wilted leaves**, drop the parsley in, and **gently 
+2. **Remove any ties and wilted leaves**, drop the parsley in, and **gently
    swish** with your hand for 10 to 20 seconds to loosen dirt.
 3. **Let the grit settle** to the bottom, then **lift the herbs out** rather
    than draining the water back over them (this keeps sand from re-clinging).
@@ -86,7 +86,7 @@ The best method depends on how long you need it to last:
 **Jar method (best for 1 to 4 weeks):**
 
 1. Trim ~½ inch off the stem ends.
-2. Place the bunch upright in a jar or glass with about **1 inch of water** so 
+2. Place the bunch upright in a jar or glass with about **1 inch of water** so
    the stems are submerged and the leaves are dry.
 3. Loosely cover the leaves with a **plastic bag** (the grocery produce bag
    works fine).

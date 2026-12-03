@@ -12,12 +12,12 @@
 
 # Enteric Nervous System (ENS) vs. Central Nervous System (CNS)
 
-The Enteric Nervous System (ENS) is a self-contained neural network embedded 
-in the wall of the GI tract (esophagus → anus), with ~100–600 million neurons 
-(estimates vary by source and whether glia are counted). It is sometimes called 
-the "second brain;" though some researchers argue it should be the "first 
-brain," since ENS-like plexuses exist even in organisms with no Central Nervous 
-System (CNS), (e.g., hydra, echinoderms), suggesting it evolved independently 
+The Enteric Nervous System (ENS) is a self-contained neural network embedded
+in the wall of the GI tract (esophagus → anus), with ~100–600 million neurons
+(estimates vary by source and whether glia are counted). It is sometimes called
+the "second brain;" though some researchers argue it should be the "first
+brain," since ENS-like plexuses exist even in organisms with no Central Nervous
+System (CNS), (e.g., hydra, echinoderms), suggesting it evolved independently
 and earlier.  
 
 The ENS is a **self-sufficient, brain-like neural network** that runs the gut's

@@ -99,13 +99,13 @@ almost all of it from carbohydrates.
 | Folate          |    ~14 mcg |                4% |
 | Sodium          |       2 mg |                0% |
 
-Mandarins are about 85% water and have a low glycemic index (~40), making them 
+Mandarins are about 85% water and have a low glycemic index (~40), making them
 a light, nutrient-dense snack.
 
 ## Immune & Skin Health
 
 A medium mandarin delivers ~30% of your daily vitamin C, which supports immune
-function, wound healing, and **collagen production** for skin. The carotenoids 
+function, wound healing, and **collagen production** for skin. The carotenoids
 **beta-carotene, lutein, and zeaxanthin** add extra antioxidant protection for
 skin and eyes.
 
@@ -178,7 +178,7 @@ other common fruits provide in the same package.
 Mandarin peels are **edible and safe**, and they actually pack more of several
 nutrients than the flesh itself. The main additions you'd get:
 
-- **More vitamin C:** roughly 3× the amount in the flesh (~136 mg vs ~71 
+- **More vitamin C:** roughly 3× the amount in the flesh (~136 mg vs ~71
   mg per
   100 g)
 - **Much more fiber:**  mandarin peel is ~65% fiber by dry weight, rich in *
@@ -238,7 +238,7 @@ airflow. They're done when they **snap** rather than bend.
 
 - Use **organic** mandarins (or blanch briefly) to avoid pesticide residue on
   the peel.  
-- If the peel doesn't snap after you think it's dry, give it 10–to 15 more 
+- If the peel doesn't snap after you think it's dry, give it 10–to 15 more
   minutes. Under-dried peel turns to paste and can mold.  
 - A pinch of the powder works as a direct substitute for orange zest in baked
   goods, teas, and savory dishes.  

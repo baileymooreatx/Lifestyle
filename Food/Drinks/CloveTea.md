@@ -20,8 +20,8 @@ incredibly high antioxidant capacity, specifically its content of **eugenol**,
 which helps neutralize free radicals more effectively than many well-known
 superfoods.
 
-YouTube [video](https://www.youtube.com/watch?v=XEcssz8NOhg) by *Dr. Eric Berg* 
-explains the **health benefits of cloves** and demonstrates how to prepare 
+YouTube [video](https://www.youtube.com/watch?v=XEcssz8NOhg) by *Dr. Eric Berg*
+explains the **health benefits of cloves** and demonstrates how to prepare
 **clove water** to consume at night. Historically prized for their value, cloves
 offer numerous medicinal properties, including **antibacterial, antifungal, and
 antiviral effects**.
@@ -57,19 +57,19 @@ See [Cloves](../Spices/Clove.md) for more details.
 
 ![Brew Clove Tea](../../binary/CloveTea.png "Brew Clove Tea")
 
-- Use **4 to 5 whole cloves** (always whole to prevent oxidation). Crushing 
+- Use **4 to 5 whole cloves** (always whole to prevent oxidation). Crushing
   the cloves just before using them releases eugenol oils.
 - Bring **one cup of water** to a boil, then simmer with a lid on for 5
   minutes.
 - Let it steep for 10 minutes (keep the lid on at all times to prevent the
   volatile eugenol from evaporating).
-- Consume roughly **30 minutes before bed**. 
+- Consume roughly **30 minutes before bed**.
 - Add a little raw honey if the taste is too bitter.
 
 ## Crushing Whole Cloves
 
 Use a **granite or basalt** mortar and pestle, which has a rough, abrasive
-interior that grips and shatters the woody cloves under downward pressure. A 
+interior that grips and shatters the woody cloves under downward pressure. A
 heavy stone pestle (not ceramic) makes a big difference in force too.
 
 Here are other options that work well for just 2 or 3 cloves.

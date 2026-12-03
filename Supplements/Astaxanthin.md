@@ -12,14 +12,14 @@
 
 # Astaxanthin
 
-Astaxanthin is a powerful marine-derived carotenoid and antioxidant. It is 
-low-risk for most healthy adults at 4–12 mg/day. If you take **blood thinners, 
-blood pressure medication, immunosuppressants, or diabetes drugs**, talk to 
-a doctor or pharmacist before starting it. 
+Astaxanthin is a powerful marine-derived carotenoid and antioxidant. It is
+low-risk for most healthy adults at 4–12 mg/day. If you take **blood thinners,
+blood pressure medication, immunosuppressants, or diabetes drugs**, talk to
+a doctor or pharmacist before starting it.
 
-Astaxanthin is **fat-soluble**, so always take it with a meal containing 
-dietary fat for best absorption. Most research uses doses between **4 and 12 
-mg/day**; higher doses (up to 40 mg) have been used short-term in trials without 
+Astaxanthin is **fat-soluble**, so always take it with a meal containing
+dietary fat for best absorption. Most research uses doses between **4 and 12
+mg/day**; higher doses (up to 40 mg) have been used short-term in trials without
 serious adverse effects.
 
 Here are its most well-studied benefits.
@@ -88,7 +88,7 @@ These are **mostly theoretical or based on limited evidence**, but worth noting:
 
 ## Side Effects
 
-Generally well-tolerated. Reported side effects at typical doses are mild: 
+Generally well-tolerated. Reported side effects at typical doses are mild:
 **nausea, stomach discomfort, or darkening of skin** (a harmless carotenoid
 pigment effect, especially at higher doses). No serious adverse events have been
 consistently reported at doses up to 12 mg/day in clinical settings.  

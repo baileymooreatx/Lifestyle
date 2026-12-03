@@ -30,10 +30,10 @@
 
 # Pumpkin Seeds  
   
-Pumpkin seeds (also known as **pepitas**) are a nutrient-dense 
-[superfood](../Superfood.md) packed with essential minerals, healthy fats, and 
-antioxidants. A single ounce (28 grams) provides significant daily values of 
-magnesium, zinc, and protein, supporting heart health, immunity, and sleep 
+Pumpkin seeds (also known as **pepitas**) are a nutrient-dense
+[superfood](../Superfood.md) packed with essential minerals, healthy fats, and
+antioxidants. A single ounce (28 grams) provides significant daily values of
+magnesium, zinc, and protein, supporting heart health, immunity, and sleep
 regulation.  
 
 ## Nutritional Profile
@@ -61,13 +61,13 @@ source.
 
 > **Note:** Pumpkin seeds are extremely low in omega-3 (ALA) — their omega-6 to
 > omega-3 ratio is roughly 178:1, making them a poor source of omega-3s compared
-> to chia or flax. They do, however, stand out for their **zinc** and 
+> to chia or flax. They do, however, stand out for their **zinc** and
 > **magnesium ** content.
 
-* **Hulled seeds (Pepitas):** A 28g serving contains approximately **142**
+- **Hulled seeds (Pepitas):** A 28g serving contains approximately **142**
   hulled seeds. These are the green, shell-less kernels commonly found in bulk
   bins.
-* **Whole seeds (with shells):** A 28g serving of whole, roasted pumpkin seeds
+- **Whole seeds (with shells):** A 28g serving of whole, roasted pumpkin seeds
   with shells contains approximately **85** seeds.
 
 The significant difference in count is due to the weight of the hard outer
@@ -86,10 +86,10 @@ in the remaining kernel.
 The most distinct difference is dietary fiber. The hard outer shell is composed
 largely of insoluble fiber.
 
-* **Unshelled seeds:** A 1-ounce (28g) serving provides approximately **5.2
+- **Unshelled seeds:** A 1-ounce (28g) serving provides approximately **5.2
   grams** of fiber (about 19% of the Daily Value). This makes them a superior
   choice for digestive health and satiety.
-* **Shelled seeds:** Removing the shell drops the fiber content significantly to
+- **Shelled seeds:** Removing the shell drops the fiber content significantly to
   about **1.8 grams** per ounce (roughly 7% of the Daily Value).
 
 ### Caloric and Macronutrient Density
@@ -97,12 +97,12 @@ largely of insoluble fiber.
 Since the shell accounts for a portion of the total weight but contains
 negligible fat or protein, shelled seeds are more energy-dense per ounce.
 
-* **Calories:** Shelled seeds contain more calories per ounce (**~163 kcal**)
+- **Calories:** Shelled seeds contain more calories per ounce (**~163 kcal**)
   compared to unshelled seeds (**~126–130 kcal**).
-* **Protein:** Shelled seeds offer a higher protein concentration, providing
+- **Protein:** Shelled seeds offer a higher protein concentration, providing
   about **8.5 grams** per ounce, whereas unshelled seeds provide roughly **5–7
   grams** per ounce.
-* **Fat:** The healthy fat content is also higher in shelled seeds (**~14g**)
+- **Fat:** The healthy fat content is also higher in shelled seeds (**~14g**)
   compared to unshelled (**~5.5g**) because the edible kernel is where the oils
   are stored.
 
@@ -112,10 +112,10 @@ While both forms are rich in minerals, the concentration per ounce is generally
 higher in shelled seeds because you are consuming more actual seed material and
 less inert shell weight.
 
-* **Magnesium & Iron:** Shelled seeds provide significantly more magnesium
+- **Magnesium & Iron:** Shelled seeds provide significantly more magnesium
   (**~156 mg** vs. **~74 mg**) and iron (**~2.3 mg** vs. **~0.9 mg**) per ounce
   compared to their unshelled counterparts.
-* **Zinc:** Unshelled seeds may appear to have slightly higher zinc counts in
+- **Zinc:** Unshelled seeds may appear to have slightly higher zinc counts in
   some datasets due to the total weight, but shelled seeds generally offer a
   more bioavailable concentration of minerals per edible gram.
 
@@ -123,7 +123,7 @@ less inert shell weight.
 
 The choice often depends on digestive tolerance. The high fiber in **unshelled
 seeds** can cause bloating, gas, or stomach pain in individuals not accustomed
-to high-fiber diets or those with conditions like IBS or Crohn's disease. 
+to high-fiber diets or those with conditions like IBS or Crohn's disease.
 **Shelled seeds** are gentler on the digestive system while still providing
 robust nutritional benefits.
 
@@ -143,9 +143,9 @@ Pumpkin seeds naturally contain **phytic acid**, an "anti-nutrient" that binds
 to essential minerals like **zinc**, **magnesium**, and **iron**, preventing
 your body from absorbing them.
 
-* **The Benefit:** Soaking breaks down phytic acid, unlocking these minerals and
+- **The Benefit:** Soaking breaks down phytic acid, unlocking these minerals and
   making them **bioavailable** for your body to use.
-* **The Role of Acid:** The acidity of the lemon juice (or vinegar) creates an
+- **The Role of Acid:** The acidity of the lemon juice (or vinegar) creates an
   optimal environment that accelerates the breakdown of phytic acid more
   effectively than water alone.
 
@@ -155,16 +155,16 @@ Seeds contain enzyme inhibitors that keep them dormant until conditions are
 right for sprouting. When eaten dry, these inhibitors can block your own
 digestive enzymes.
 
-* **The Benefit:** Soaking tricks the seed into thinking it is ready to sprout,
+- **The Benefit:** Soaking tricks the seed into thinking it is ready to sprout,
   deactivating these inhibitors. This reduces the workload on your digestive
   system, preventing common issues like **bloating**, **gas**, and stomach
   heaviness.
 
 ### Improved Texture and Nutrient Absorption
 
-* **Digestibility:** The process softens the tough outer membrane of the seed,
+- **Digestibility:** The process softens the tough outer membrane of the seed,
   making it easier to chew and break down.
-* **Nutrient Boost:** By removing the chemical barriers (phytates and
+- **Nutrient Boost:** By removing the chemical barriers (phytates and
   inhibitors), your body can absorb a higher percentage of the seed's protein,
   healthy fats, and vitamins.
 
@@ -281,7 +281,7 @@ To maximize nutritional benefits, it is best to consume pumpkin seeds **raw and
 unsalted**, as roasting can degrade some nutrients and added salt increases
 sodium intake.
 
-* **Versatility:** Sprinkle them on salads, soups, oatmeal, or yogurt.
-* **Blending:** Mix them into smoothies or grind them into butter.
-* **Baking:** Incorporate them into bread, muffins, or granola bars.
-* **Snacking:** Eat them plain as a midday snack for sustained energy.
+- **Versatility:** Sprinkle them on salads, soups, oatmeal, or yogurt.
+- **Blending:** Mix them into smoothies or grind them into butter.
+- **Baking:** Incorporate them into bread, muffins, or granola bars.
+- **Snacking:** Eat them plain as a midday snack for sustained energy.

@@ -82,14 +82,14 @@ effective as a **complementary therapy** rather than a standalone cure.
 The potential blood pressure-lowering effects of cloves are attributed to
 several physiological mechanisms driven by eugenol.
 
-* **Vasodilation:** Eugenol acts as a natural calcium channel blocker,
+- **Vasodilation:** Eugenol acts as a natural calcium channel blocker,
   inhibiting calcium influx in arterial smooth muscle cells. This relaxes and
   widens blood vessels, reducing peripheral resistance and allowing blood to
   flow more easily.
-* **Nitric Oxide Production:** Research indicates that eugenol enhances the
+- **Nitric Oxide Production:** Research indicates that eugenol enhances the
   production of nitric oxide, a signaling molecule that further promotes vessel
   relaxation.
-* **Antioxidant Protection:** By reducing oxidative stress and inflammation in
+- **Antioxidant Protection:** By reducing oxidative stress and inflammation in
   the blood vessels, cloves help prevent endothelial damage, which is often a
   precursor to hypertension.
 
@@ -98,15 +98,15 @@ several physiological mechanisms driven by eugenol.
 While traditional medicine has long used cloves for cardiovascular support,
 modern scientific findings present a nuanced picture.
 
-* **Animal Studies:** Extensive research on hypertensive rats has consistently
+- **Animal Studies:** Extensive research on hypertensive rats has consistently
   shown significant reductions in both systolic and diastolic blood pressure
   following the administration of clove extract or eugenol.
-* **Human Studies:** Evidence in humans is promising but limited. A small-scale
+- **Human Studies:** Evidence in humans is promising but limited. A small-scale
   study involving participants with mild hypertension observed a **modest but
   statistically significant decrease** in blood pressure after consuming 1 to 2
   grams of clove powder daily for four weeks. Another study noted reductions in
   systolic pressure within two hours of consuming clove extract.
-* **Limitations:** Large-scale, long-term human clinical trials are currently
+- **Limitations:** Large-scale, long-term human clinical trials are currently
   lacking. Consequently, health experts emphasize that cloves should support,
   not replace, prescribed hypertension medications.
 
@@ -114,10 +114,10 @@ modern scientific findings present a nuanced picture.
 
 To potentially leverage cloves for blood pressure management:
 
-* **Dosage:** Consuming **1 or 2 whole cloves** daily or up to **1/2 teaspoon of
+- **Dosage:** Consuming **1 or 2 whole cloves** daily or up to **1/2 teaspoon of
   ground cloves** is generally considered safe and aligns with amounts used in
   preliminary studies.
-* **Precautions:** Because eugenol has blood-thinning properties, individuals
+- **Precautions:** Because eugenol has blood-thinning properties, individuals
   taking **anticoagulants** or blood pressure medication should consult a
   healthcare provider before increasing clove intake to avoid hypotension
   (dangerously low blood pressure) or bleeding risks.
@@ -136,10 +136,10 @@ concentrations.
 Chewing **1 or 2 whole cloves** on an empty stomach in the morning is widely
 considered the most effective traditional method.
 
-* **Mechanism:** This allows for a slow, gradual release of eugenol into the
+- **Mechanism:** This allows for a slow, gradual release of eugenol into the
   bloodstream through the mucous membranes and digestion, avoiding a sudden
   spike in concentration.
-* **Benefit:** Provides a consistent, low dose that supports vascular
+- **Benefit:** Provides a consistent, low dose that supports vascular
   relaxation without overwhelming the liver.
 
 ### Clove Tea (Gentlest Option)
@@ -148,20 +148,20 @@ Steeping **2 or 3 whole cloves** in hot water for 10 to 15 minutes creates a
 mild infusion. See [Clove Water](../Drinks/CloveTea.md) for the full
 strength version.
 
-* **Mechanism:** Hot water extracts water-soluble antioxidants and a moderate
+- **Mechanism:** Hot water extracts water-soluble antioxidants and a moderate
   amount of eugenol.
-* **Benefit:** Ideal for individuals with sensitive stomachs who may find
+- **Benefit:** Ideal for individuals with sensitive stomachs who may find
   chewing whole cloves too intense. It also promotes hydration, which is
   beneficial for blood pressure management.
-* **Usage:** Limit to **1 to 2 cups daily**.
+- **Usage:** Limit to **1 to 2 cups daily**.
 
 ### Culinary Incorporation (Safest Long-Term)
 
 Adding **ground cloves** or whole buds to cooking (e.g., curries, oatmeal,
 or smoothies).
 
-* **Mechanism:** Integrates cloves into the diet as a functional food.
-* **Benefit:** This is the safest method for long-term use, as the eugenol is
+- **Mechanism:** Integrates cloves into the diet as a functional food.
+- **Benefit:** This is the safest method for long-term use, as the eugenol is
   diluted by other food components, virtually eliminating the risk of
   toxicity while still providing antioxidant support.
 
@@ -199,31 +199,31 @@ maintaining oral hygiene and relieving toothaches or gum pain.
 
 ## Other Health Benefits
 
-* **Anti-Cancer Potential:** Eugenol may help neutralize free radicals and
+- **Anti-Cancer Potential:** Eugenol may help neutralize free radicals and
   promote the self-destruction of abnormal cells.
-* **Liver Protection:** Cloves support liver detoxification and help reduce
+- **Liver Protection:** Cloves support liver detoxification and help reduce
   inflammation and oxidative stress.
-* **Skin Health:** Antioxidants in cloves aid in collagen production,
+- **Skin Health:** Antioxidants in cloves aid in collagen production,
   contributing to firmer, more youthful skin.
-* **Metabolic Control:** Cloves help balance blood sugar levels and improve
+- **Metabolic Control:** Cloves help balance blood sugar levels and improve
   insulin sensitivity.
-* **Digestive Health:** They protect the stomach lining and reduce the risk of
+- **Digestive Health:** They protect the stomach lining and reduce the risk of
   gastric ulcers.
-* **Heart Health:** Cloves improve circulation and help maintain healthy
+- **Heart Health:** Cloves improve circulation and help maintain healthy
   cholesterol levels.
-* **Sleep:** Cloves modulate *GABA* receptors, which can assist in calming the
+- **Sleep:** Cloves modulate *GABA* receptors, which can assist in calming the
   mind for better sleep.
 
 ## Safety Considerations
 
 While nutritious, cloves are potent and should be consumed in moderation.
 
-* **Recommended Dosage:** Generally, **1 to 3 cloves per day** is considered
+- **Recommended Dosage:** Generally, **1 to 3 cloves per day** is considered
   safe for most adults.
-* **Potential Risks:** Excessive consumption, particularly of **clove oil**, can
+- **Potential Risks:** Excessive consumption, particularly of **clove oil**, can
   lead to liver damage, hypoglycemia (low blood sugar), and bleeding issues due
   to eugenol's blood-thinning properties.
-* **Interactions:** Individuals on blood-thinning medications or those with
+- **Interactions:** Individuals on blood-thinning medications or those with
   liver conditions should consult a healthcare provider before adding
   significant amounts of cloves to their diet.
 
@@ -231,12 +231,12 @@ While nutritious, cloves are potent and should be consumed in moderation.
 
 Not all forms of cloves are safe for internal use.
 
-* **Clove Essential Oil (Internal Use):** **Never ingest undiluted clove
+- **Clove Essential Oil (Internal Use):** **Never ingest undiluted clove
   oil.** It contains 70 to 90% eugenol. Ingesting even small amounts (10–30 mL)
   can cause acute liver failure, seizures, and fluid in the lungs. While it has
   potent vasodilatory effects, the margin between a therapeutic dose and a
   toxic dose is too narrow for safe self-administration.
-* **High-Dose Supplements:** Capsules containing concentrated clove extract
+- **High-Dose Supplements:** Capsules containing concentrated clove extract
   should only be taken under medical supervision. They can lead to
   unpredictable blood thinning and hypoglycemia, especially if combined with
   prescription medications.
@@ -249,25 +249,25 @@ and anti-inflammatory compound) in whole cloves, they should be stored in an
 
 ### Optimal Storage Protocol
 
-* **Container**: Use a small **glass jar with a rubber gasket** or a
+- **Container**: Use a small **glass jar with a rubber gasket** or a
   high-quality metal tin. Avoid clear glass unless it is kept inside a dark
   cupboard, as light degrades eugenol rapidly.
-* **Environment**: Maintain a stable temperature between **50 and 65°F 
+- **Environment**: Maintain a stable temperature between **50 and 65°F
   (10 and 18°C)**.
   Ensure the location is away from heat sources (stoves, ovens) and humidity (
   sinks, dishwashers).
-* **Shelf Life**: When stored this way, whole cloves retain **89% of their
-  eugenol** and potency for **3 to 4 years**. In contrast, ground cloves lose 
+- **Shelf Life**: When stored this way, whole cloves retain **89% of their
+  eugenol** and potency for **3 to 4 years**. In contrast, ground cloves lose
   over 50% of their potency within 12 months due to oxidation.
 
-### Freezing Discouraged 
+### Freezing Discouraged
 
-Freezing whole cloves is generally discouraged for nutrient preservation. 
+Freezing whole cloves is generally discouraged for nutrient preservation.
 
-* **Condensation Risk**: Removing cloves from the freezer introduces **moisture
+- **Condensation Risk**: Removing cloves from the freezer introduces **moisture
   via condensation**, which is the primary enemy of dried spices. Moisture
   promotes mold and accelerates the degradation of volatile oils.
-* **No Significant Benefit**: Since whole cloves naturally last 3 to 4 years 
+- **No Significant Benefit**: Since whole cloves naturally last 3 to 4 years
   in a pantry with near-total nutrient retention, freezing offers negligible
   extension of shelf life while introducing the risk of moisture damage.
 

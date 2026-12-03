@@ -58,8 +58,8 @@ least five weeks lowered **total cholesterol by 3.9%** and **LDL by 4.6%**
 compared to a wheat-supplemented diet. A separate 12-week study of 45 adults
 found that incorporating chickpeas into the diet reduced total cholesterol,
 fasting insulin, and
-[HOMA-IR](../../Body/InsulinResistance.md#homeostatic-model-assessment-of-insulin-resistance-homa-ir) 
-(a marker of [insulin resistance](../../Body/InsulinResistance.md)). Their potassium 
+[HOMA-IR](../../Body/InsulinResistance.md#homeostatic-model-assessment-of-insulin-resistance-homa-ir)
+(a marker of [insulin resistance](../../Body/InsulinResistance.md)). Their potassium
 (~477 mg/cup) and very low sodium also support healthy blood pressure.
 
 ## Blood Sugar & Diabetes
@@ -75,10 +75,10 @@ content.
 ## Gut Health & Microbiome
 
 The 12.5 g of fiber per cup (including resistant starch) feeds beneficial gut
-bacteria and stimulates production of **short-chain fatty acids** like 
-[butyrate](../../Body/Butyrate.md), which supports intestinal barrier integrity, reduces 
-inflammation, and may lower colorectal cancer risk. Chickpeas also contain 
-alpha-galactosidase, which has been shown to increase *Bifidobacteria* and 
+bacteria and stimulates production of **short-chain fatty acids** like
+[butyrate](../../Body/Butyrate.md), which supports intestinal barrier integrity, reduces
+inflammation, and may lower colorectal cancer risk. Chickpeas also contain
+alpha-galactosidase, which has been shown to increase *Bifidobacteria* and
 *Lactobacilli* levels in the gut.
 
 ## Weight Management

@@ -112,13 +112,13 @@ oxidation.
 Meta-analyses of randomized controlled trials provide quantitative evidence of
 its efficacy:
 
-* **Body Composition:** A systematic review of 12 trials found that cinnamon
+- **Body Composition:** A systematic review of 12 trials found that cinnamon
   supplementation significantly decreased **body weight** (average reduction
   of ~1 kg), **BMI** (~0.5 kg/m²), and **waist circumference** (~2.4 cm).
-* **Fat Mass:** Significant reductions in **body fat percentage** were observed,
+- **Fat Mass:** Significant reductions in **body fat percentage** were observed,
   particularly in participants who consumed **≥2 grams per day** for at least *
   *12 weeks**.
-* **Target Demographics:** The effects on weight loss were most pronounced in
+- **Target Demographics:** The effects on weight loss were most pronounced in
   individuals under 50 years old and those with a baseline BMI indicating
   obesity (≥30 kg/m²).
 
@@ -181,7 +181,7 @@ gram.
 **Result:** You can consume therapeutic doses (e.g., 2–5 grams daily) without any
 risk of exceeding the Tolerable Daily Intake (TDI).  
 
-**Cassia Cinnamon:** Contains between 1.9 mg and 10 mg of coumarin per gram 
+**Cassia Cinnamon:** Contains between 1.9 mg and 10 mg of coumarin per gram
 (average ~3–4 mg).
 **Result:** A single teaspoon (~2.5 grams) of Cassia can contain 5–12 mg of
 coumarin, which exceeds the daily safety limit for an average adult in one
@@ -213,9 +213,9 @@ Regulatory bodies like the European Food Safety Authority (EFSA) and the German
 Federal Institute for Risk Assessment (BfR) have established a Tolerable Daily
 Intake (TDI) of 0.1 mg per kg of body weight.
 
-* For a 70 kg (154 lb) adult: The safe limit is roughly 7 mg of coumarin per
+- For a 70 kg (154 lb) adult: The safe limit is roughly 7 mg of coumarin per
   day.
-* For a 60 kg (132 lb) adult: The safe limit is roughly 6 mg of coumarin per
+- For a 60 kg (132 lb) adult: The safe limit is roughly 6 mg of coumarin per
   day.
 
 #### Practical Implications
@@ -230,7 +230,7 @@ potentially causing liver stress or enzyme elevation.
 
 ## Heavy Metals
 
-Heavy metal in cinnamon is a well-documented issue, not a myth. Ceylon 
+Heavy metal in cinnamon is a well-documented issue, not a myth. Ceylon
 cinnamon, like any agricultural crop, **can absorb lead and cadmium**
 from soil, water, and industrial runoff. No food is 100% free of heavy metals,
 but cinnamon is a particularly notable case because:
@@ -281,9 +281,9 @@ For context:
 To preserve the **nutrients** (specifically **cinnamaldehyde** and antioxidants) in ground Ceylon cinnamon, store it in an **airtight, opaque container** in a **cool, dark, and dry pantry**.
 
 ### Optimal Storage Protocol
-*   **Container**: Use a **small glass jar with a tight seal** or a high-quality metal tin. Because ground cinnamon has a large surface area, it is highly susceptible to oxidation; minimizing air exposure is critical to retaining its volatile oils.
-*   **Environment**: Keep the jar in a cupboard away from the stove, oven, or direct sunlight. Temperatures should remain stable between **50–70°F (10–21°C)**.
-*   **Shelf Life**: When stored this way, ground Ceylon cinnamon retains peak potency for **6–12 months after opening** (up to 3 years if unopened). After this period, the antioxidant capacity and flavor diminish significantly, though it remains safe to consume.
+- **Container**: Use a **small glass jar with a tight seal** or a high-quality metal tin. Because ground cinnamon has a large surface area, it is highly susceptible to oxidation; minimizing air exposure is critical to retaining its volatile oils.
+- **Environment**: Keep the jar in a cupboard away from the stove, oven, or direct sunlight. Temperatures should remain stable between **50–70°F (10–21°C)**.
+- **Shelf Life**: When stored this way, ground Ceylon cinnamon retains peak potency for **6–12 months after opening** (up to 3 years if unopened). After this period, the antioxidant capacity and flavor diminish significantly, though it remains safe to consume.
 
 ### Refrigeration Discouraged  
 
@@ -291,26 +291,24 @@ To preserve the **nutrients** (specifically **cinnamaldehyde** and antioxidants)
 
 While refrigeration can theoretically extend shelf life to **4–5 years** by slowing oxidation, the **high humidity** inside a refrigerator introduces significant risks that outweigh the benefits for most home users:
 
-*   **Moisture & Clumping**: Cinnamon is hygroscopic and actively absorbs moisture from the fridge air. This causes the powder to **clump**, making it difficult to use and signaling the breakdown of its structure.
-*   **Mold Growth**: The introduced moisture creates an environment where **mold** can develop, rendering the spice unsafe to consume.
-*   **Nutrient Degradation**: Moisture accelerates the loss of **cinnamaldehyde** (the primary active compound) and essential oils, causing the cinnamon to lose its potency and health benefits faster than if stored in a dry pantry.
-*   **Odor Absorption**: Cinnamon can absorb strong odors from other foods in the refrigerator, altering its flavor profile.
+- **Moisture & Clumping**: Cinnamon is hygroscopic and actively absorbs moisture from the fridge air. This causes the powder to **clump**, making it difficult to use and signaling the breakdown of its structure.
+- **Mold Growth**: The introduced moisture creates an environment where **mold** can develop, rendering the spice unsafe to consume.
+- **Nutrient Degradation**: Moisture accelerates the loss of **cinnamaldehyde** (the primary active compound) and essential oils, causing the cinnamon to lose its potency and health benefits faster than if stored in a dry pantry.
+- **Odor Absorption**: Cinnamon can absorb strong odors from other foods in the refrigerator, altering its flavor profile.
 
 ### The Exception
 Refrigeration is only advisable if you live in an **extremely hot and humid climate** where pantry temperatures consistently exceed **75°F (24°C)**. If you must refrigerate:
-1.  Use a strictly **airtight, moisture-proof container** (glass with a rubber seal is best).
-2.  Allow the container to reach **room temperature** completely before opening it to prevent condensation from forming on the cold powder.
+1. Use a strictly **airtight, moisture-proof container** (glass with a rubber seal is best).
+2. Allow the container to reach **room temperature** completely before opening it to prevent condensation from forming on the cold powder.
 
 For most households, an **airtight container in a cool, dark pantry** remains the superior method, preserving nutrients effectively for **2–3 years** without the risk of moisture damage.
 
 ### Freezing Discouraged  
 
 Freezing ground cinnamon is not recommended for standard home storage.
-*   **Condensation Risk**: Every time you remove the container from the freezer, **condensation forms** on the cold powder. This moisture causes clumping, promotes mold growth, and rapidly degrades the essential oils responsible for its health benefits.
-*   **Exception**: Freezing is only viable if you divide the cinnamon into **single-use, vacuum-sealed portions** that are never refrozen or opened until use. For daily access, pantry storage preserves nutrients more reliably.
-
-
+- **Condensation Risk**: Every time you remove the container from the freezer, **condensation forms** on the cold powder. This moisture causes clumping, promotes mold growth, and rapidly degrades the essential oils responsible for its health benefits.
+- **Exception**: Freezing is only viable if you divide the cinnamon into **single-use, vacuum-sealed portions** that are never refrozen or opened until use. For daily access, pantry storage preserves nutrients more reliably.
 
 ## My Preferred Brand
 
-[True Organic Ceylon Cinnamon Powder Premium Grade](https://www.amazon.com/dp/B0DRPDPJML/)   
+[True Organic Ceylon Cinnamon Powder Premium Grade](https://www.amazon.com/dp/B0DRPDPJML/)  

@@ -21,20 +21,20 @@
 
 # Walnuts
 
-Walnuts are a nutrient-dense [superfood](../Superfood.md), distinguished as the 
-**only tree nut** containing significant amounts of **alpha-linolenic acid 
-(ALA)**, a plant-based omega-3 fatty acid. A standard serving (1 ounce or ~7 
-whole nuts) provides a unique profile of healthy fats, protein, and antioxidants 
+Walnuts are a nutrient-dense [superfood](../Superfood.md), distinguished as the
+**only tree nut** containing significant amounts of **alpha-linolenic acid
+(ALA)**, a plant-based omega-3 fatty acid. A standard serving (1 ounce or ~7
+whole nuts) provides a unique profile of healthy fats, protein, and antioxidants
 that support heart, brain, and gut health.
 
-Known as ancient "brain food," they have been cultivated for over 8,000 years 
+Known as ancient "brain food," they have been cultivated for over 8,000 years
 and are associated with intelligence.
 
 ## Nutritional Profile
 
-A single 1-ounce serving of walnuts delivers approximately **185 to 200 
-calories** and is composed primarily of healthy fats. Unlike many other snacks, 
-walnuts offer a favorable ratio of polyunsaturated fatty acids (PUFAs) to 
+A single 1-ounce serving of walnuts delivers approximately **185 to 200
+calories** and is composed primarily of healthy fats. Unlike many other snacks,
+walnuts offer a favorable ratio of polyunsaturated fatty acids (PUFAs) to
 saturated fats (approximately 8:1).
 
 | Nutrient          | Amount per 1 oz (approx. 7 nuts) | Key Function                                |
@@ -47,7 +47,6 @@ saturated fats (approximately 8:1).
 | **Phosphorus**    | ~98 mg                           | Bone strength and energy production         |
 | **Copper**        | High                             | Immune function and iron metabolism         |
 | **Manganese**     | High                             | Metabolism and antioxidant defense          |
-
 
 ## Heart Health and Cholesterol Management
 
@@ -87,15 +86,15 @@ diabetes, arthritis, and certain cancers.
 
 ## Specific Benefits by Demographic
 
-* **For Women:** Walnuts support **hormone balance** due to their essential
+- **For Women:** Walnuts support **hormone balance** due to their essential
   fatty acids, which can help regulate menstrual cycles and reduce discomfort.
   They are also vital for **bone health**, providing calcium and magnesium to
   prevent osteoporosis, a condition women are more prone to as they age.
-* **For Men:** Research suggests walnuts may improve **sperm quality**,
+- **For Men:** Research suggests walnuts may improve **sperm quality**,
   including motility and vitality, due to their high antioxidant and omega-3
   content. They also offer potential protective effects against **prostate
   issues**.
-* **For Skin and Hair:** The biotin, vitamin E, and healthy fats in walnuts
+- **For Skin and Hair:** The biotin, vitamin E, and healthy fats in walnuts
   nourish the skin, improving hydration and elasticity while protecting against
   UV damage. These nutrients also strengthen hair follicles and promote shine.
 
@@ -104,14 +103,14 @@ diabetes, arthritis, and certain cancers.
 To maximize benefits without excessive calorie intake, experts recommend
 consuming **one serving (1 ounce or about 7 whole walnuts)** per day.
 
-* **Best Forms:** Raw, unsalted walnuts retain the most nutrients. Roasting at
+- **Best Forms:** Raw, unsalted walnuts retain the most nutrients. Roasting at
   low temperatures is acceptable, but high heat can damage healthy fats.
-* **Dietary Integration:** They can be added to oatmeal, salads, smoothies, or
+- **Dietary Integration:** They can be added to oatmeal, salads, smoothies, or
   eaten as a standalone snack.
 
 ## Storage
 
-Due to their high fat content, walnuts can go rancid quickly. To retain 
+Due to their high fat content, walnuts can go rancid quickly. To retain
 nutrients and prevent rancidity, shelled walnuts must be protected
 from **heat**, **light**, and **oxygen**, which rapidly degrade their healthy
 oils and antioxidants.
@@ -121,11 +120,11 @@ oils and antioxidants.
 For walnuts, you plan to use within **6 months**, refrigeration is the most
 practical method.
 
-* **Temperature:** Store at roughly **4°C (39°F)**.
-* **Container:** Use **airtight, opaque containers** (glass jars with rubber
+- **Temperature:** Store at roughly **4°C (39°F)**.
+- **Container:** Use **airtight, opaque containers** (glass jars with rubber
   seals or heavy-duty freezer bags with air pressed out). Light accelerates
   oxidation, so clear containers should be kept in dark parts of the fridge.
-* **Benefit:** Studies show refrigeration effectively preserves **omega-3 fatty
+- **Benefit:** Studies show refrigeration effectively preserves **omega-3 fatty
   acids**, **vitamin E**, and **phenolic compounds** compared to room
   temperature storage.
 
@@ -134,21 +133,21 @@ practical method.
 For storage beyond 6 months, freezing is superior and can maintain quality for
 **12 to 24 months**.
 
-* **Preparation:** Portion walnuts into usable amounts to avoid repeated
+- **Preparation:** Portion walnuts into usable amounts to avoid repeated
   thawing. Flash-freeze on a tray before bagging to prevent clumping.
-* **Packaging:** **Vacuum-sealed bags** are ideal as they remove oxygen
+- **Packaging:** **Vacuum-sealed bags** are ideal as they remove oxygen
   entirely. If using standard bags, squeeze out all excess air.
-* **Thawing:** Thaw slowly in the refrigerator or use directly from frozen in
+- **Thawing:** Thaw slowly in the refrigerator or use directly from frozen in
   baking/cooking to prevent condensation, which can introduce moisture and mold.
 
 ## Critical Factors to Avoid
 
-* **Light Exposure:** Direct sunlight or fluorescent light breaks down nutrients
+- **Light Exposure:** Direct sunlight or fluorescent light breaks down nutrients
   and accelerates fat oxidation. Always store in **dark or opaque containers**.
-* **Odor Absorption:** Walnuts easily absorb strong odors (e.g., onions, fish)
+- **Odor Absorption:** Walnuts easily absorb strong odors (e.g., onions, fish)
   from the fridge. Airtight sealing is mandatory not just for freshness, but for
   flavor protection.
-* **Room Temperature:** Avoid storing shelled walnuts at room temperature for
+- **Room Temperature:** Avoid storing shelled walnuts at room temperature for
   more than **2 to 4 weeks**. Warmth significantly speeds up the formation of
   rancid compounds, leading to a bitter taste and loss of nutritional value.
 
@@ -156,10 +155,10 @@ For storage beyond 6 months, freezing is superior and can maintain quality for
 
 Discard walnuts if they exhibit:
 
-* **Smell:** A paint-like, metallic, or sour odor.
-* **Taste:** A distinctly bitter or sharp flavor (fresh walnuts are mild and
+- **Smell:** A paint-like, metallic, or sour odor.
+- **Taste:** A distinctly bitter or sharp flavor (fresh walnuts are mild and
   slightly sweet).
-* **Appearance:** Shriveled kernels or dark, oily spots.
+- **Appearance:** Shriveled kernels or dark, oily spots.
 
 ## My Preferred Brand  
 

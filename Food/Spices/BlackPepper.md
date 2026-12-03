@@ -65,8 +65,8 @@ enhances the absorption of vitamins and minerals such as **vitamin C**,
 **selenium**, **beta-carotene**, and **B-complex vitamins**.
 
 This effect is most famously observed when black pepper is consumed with
-**[turmeric(./Turmeric.md)]**; piperine can boost the absorption of curcumin 
-(the active 
+**[turmeric(./Turmeric.md)]**; piperine can boost the absorption of curcumin
+(the active
 compound
 in turmeric) by up to **2,000%**. By improving nutrient uptake, black pepper
 helps the body utilize food and supplements more effectively, maximizing the
@@ -86,7 +86,7 @@ digestive regularity and prolonged satiety.
 ## Storage  
 
 The **best way** to store black pepper depends on its form, but the universal
-rule is to keep it in an **airtight container** in a **cool, dark, and dry 
+rule is to keep it in an **airtight container** in a **cool, dark, and dry
 place**, such as a pantry or cupboard away from the stove.
 
 ### Whole Peppercorns vs. Ground Pepper
@@ -106,13 +106,13 @@ a pepper mill.
 
 To maximize shelf life, you must protect black pepper from three main enemies:
 
-* **Light:** Ultraviolet light degrades piperine quickly. Avoid clear glass jars
+- **Light:** Ultraviolet light degrades piperine quickly. Avoid clear glass jars
   on open countertops; use opaque containers or store glass jars inside a closed
   cabinet.
-* **Heat:** High temperatures accelerate the loss of volatile oils. Never store
+- **Heat:** High temperatures accelerate the loss of volatile oils. Never store
   pepper directly above the stove, oven, or on top of the refrigerator where
   heat radiates.
-* **Moisture:** This is the most dangerous factor as it can lead to clumping and
+- **Moisture:** This is the most dangerous factor as it can lead to clumping and
   mold growth. Always use a dry spoon or grinder, and never shake pepper over a
   steaming pot.
 

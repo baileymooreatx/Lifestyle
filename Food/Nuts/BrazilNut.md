@@ -35,33 +35,33 @@ delivering nearly **1,000% of the Daily Value**. Beyond selenium, they are rich
 in healthy fats, fiber, protein, and essential minerals like magnesium,
 phosphorus, copper, and zinc, as well as vitamins E and B-complex.
 
-They are harvested from wild trees in the *Amazon rainforest* because they rely 
+They are harvested from wild trees in the *Amazon rainforest* because they rely
 on specific bees for pollination, making commercial farming nearly impossible.
 
 ## Nutritional Profile
 
 Per 1 Ounce / ~28g / 6 nuts serving size
 
-* **Calories:** ~185–190 kcal
-* **Total Fat:** ~19g (85% of calories), predominantly **monounsaturated** (36%)
+- **Calories:** ~185–190 kcal
+- **Total Fat:** ~19g (85% of calories), predominantly **monounsaturated** (36%)
   and **polyunsaturated** (37%) fats, with only 4.5g of saturated fat.
-* **Protein:** ~4g of high-quality plant protein containing all essential amino
+- **Protein:** ~4g of high-quality plant protein containing all essential amino
   acids.
-* **Carbohydrates:** ~3.5g total, of which **2.1g is dietary fiber** and only ~
+- **Carbohydrates:** ~3.5g total, of which **2.1g is dietary fiber** and only ~
   1g is sugar. This results in very low net carbs (~1.4g), making them suitable
   for ketogenic diets.
-* **Selenium:** The most defining nutrient. One ounce provides approximately *
+- **Selenium:** The most defining nutrient. One ounce provides approximately *
   *543 mcg**, which is nearly **1,000% of the Daily Value**. Just one single nut
   often meets the entire daily requirement (55 mcg).
-* **Copper:** ~0.5 mg (55% DV), vital for iron metabolism and nervous system
+- **Copper:** ~0.5 mg (55% DV), vital for iron metabolism and nervous system
   health.
-* **Magnesium:** ~107 mg (25% DV), essential for muscle function and blood sugar
+- **Magnesium:** ~107 mg (25% DV), essential for muscle function and blood sugar
   control.
-* **Phosphorus:** ~206 mg (16% DV), crucial for bone health.
-* **Zinc:** ~1.15 mg (10% DV), supporting immune function.
-* **Manganese:** ~0.35 mg (15% DV).
-* **Thiamin (Vitamin B1):** ~0.17 mg (15% DV).
-* **Vitamin E:** ~1.6 mg (11% DV), acting as a potent antioxidant.
+- **Phosphorus:** ~206 mg (16% DV), crucial for bone health.
+- **Zinc:** ~1.15 mg (10% DV), supporting immune function.
+- **Manganese:** ~0.35 mg (15% DV).
+- **Thiamin (Vitamin B1):** ~0.17 mg (15% DV).
+- **Vitamin E:** ~1.6 mg (11% DV), acting as a potent antioxidant.
 
 They contain negligible amounts of vitamins A, C, D, and B12.
 
@@ -69,11 +69,11 @@ They contain negligible amounts of vitamins A, C, D, and B12.
 
 The fat profile contributes significantly to their heart-health benefits:
 
-* **Omega-6 (Linoleic Acid):** High content (~5.8g per ounce), an essential
+- **Omega-6 (Linoleic Acid):** High content (~5.8g per ounce), an essential
   fatty acid.
-* **Omega-3 (Alpha-Linolenic Acid):** Present in smaller amounts (~5 mg per
+- **Omega-3 (Alpha-Linolenic Acid):** Present in smaller amounts (~5 mg per
   ounce).
-* **Monounsaturated Fats:** Similar to olive oil, helping to lower LDL
+- **Monounsaturated Fats:** Similar to olive oil, helping to lower LDL
   cholesterol.
 
 ## Thyroid and Immune Support
@@ -128,10 +128,10 @@ Brazil nuts have a creamy, buttery texture and can be eaten raw or roasted. To
 preserve their healthy fats and prevent rancidity, store them in the
 refrigerator or freezer. They can be:
 
-* Eaten as a quick snack (1 or 2 nuts).
-* Blended into smoothies or homemade plant-based milk.
-* Chopped and added to oatmeal, yogurt, or salads.
-* Used as a base for pesto instead of pine nuts.
+- Eaten as a quick snack (1 or 2 nuts).
+- Blended into smoothies or homemade plant-based milk.
+- Chopped and added to oatmeal, yogurt, or salads.
+- Used as a base for pesto instead of pine nuts.
 
 ## Recommended Intake and Safety
 
@@ -144,19 +144,19 @@ nuts per day**.
 Consuming excessive amounts (e.g., more than 4 to 5 nuts daily over a long
 period) can lead to selenosis, with symptoms including:
 
-* Hair loss
-* Brittle or discolored nails
-* Nausea and digestive issues
-* Fatigue and irritability
-* A "garlicky" breath odor
+- Hair loss
+- Brittle or discolored nails
+- Nausea and digestive issues
+- Fatigue and irritability
+- A "garlicky" breath odor
 
 ## Safety Recommendations
 
-* **Limit Intake:** Stick to **1 or 2 Brazil nuts per day** to stay within safe
+- **Limit Intake:** Stick to **1 or 2 Brazil nuts per day** to stay within safe
   selenium limits (under 400 mcg/day) while avoiding toxicity.
-* **Timing:** Separate Brazil nut consumption from thyroid medication by at
+- **Timing:** Separate Brazil nut consumption from thyroid medication by at
   least an hour.
-* **Consultation:** Always inform your healthcare provider if you plan to
+- **Consultation:** Always inform your healthcare provider if you plan to
   consume Brazil nuts regularly, especially if you are on blood thinners,
   chemotherapy, or immunosuppressants.
 
@@ -173,10 +173,10 @@ Brazil nuts may increase the risk of **bleeding and bruising** when taken with
 medications that slow blood clotting. Selenium has mild antiplatelet effects,
 which can amplify the action of drugs like:
 
-* **Warfarin (Coumadin)**
-* **Heparin**
-* **Aspirin**
-* **Clopidogrel (Plavix)**
+- **Warfarin (Coumadin)**
+- **Heparin**
+- **Aspirin**
+- **Clopidogrel (Plavix)**
 
 While Brazil nuts are not high in vitamin K (which directly counteracts
 warfarin), the selenium-induced increase in bleeding time requires caution.
@@ -188,13 +188,13 @@ their doctor before making Brazil nuts a daily habit.
 Since selenium is critical for thyroid hormone conversion, high doses from
 Brazil nuts can theoretically interfere with thyroid regulation.
 
-* **Levothyroxine (Synthroid):** Excessive selenium intake might alter thyroid
+- **Levothyroxine (Synthroid):** Excessive selenium intake might alter thyroid
   hormone levels, potentially requiring dosage adjustments. Additionally, like
   many high-fiber foods, nuts can interfere with the **absorption** of
   levothyroxine if eaten simultaneously. It is recommended to take thyroid
   medication on an empty stomach and wait at least 30–60 minutes before eating
   Brazil nuts.
-* **Risk of Toxicity:** Combining thyroid medication with high-dose selenium
+- **Risk of Toxicity:** Combining thyroid medication with high-dose selenium
   supplements or excessive Brazil nut consumption (more than 2–3 nuts daily) can
   lead to selenium toxicity, which may paradoxically worsen thyroid function.
 
@@ -232,34 +232,34 @@ weight), which makes them highly susceptible to **rancidity** (oxidation).
 The primary enemies of Brazil nuts are **heat, light, oxygen, and humidity**. To
 preserve their healthy fats, selenium, and vitamin E:
 
-* **Airtight Containers:** Always transfer nuts from their original packaging
+- **Airtight Containers:** Always transfer nuts from their original packaging
   into **glass jars, heavy-duty freezer bags, or vacuum-sealed bags**. This
   prevents exposure to oxygen and stops the nuts from absorbing odors from other
   foods.
-* **Cool and Dark:** If consuming within **2–3 weeks**, store them in a cool,
+- **Cool and Dark:** If consuming within **2–3 weeks**, store them in a cool,
   dark pantry away from the stove or sunlight. However, due to their high
   polyunsaturated fat content, they spoil faster than almonds or cashews at room
   temperature.
-* **Refrigeration (Recommended):** For storage up to **6–9 months**, keep them
+- **Refrigeration (Recommended):** For storage up to **6–9 months**, keep them
   in the refrigerator. This significantly slows the oxidation process. Let them
   come to room temperature before eating to restore their creamy texture and
   flavor.
-* **Freezing (Best for Long-Term):** For storage up to **1 year or more**,
+- **Freezing (Best for Long-Term):** For storage up to **1 year or more**,
   freeze them. Freezing halts oxidation almost entirely without damaging the
   nutrients or texture. You can remove portions as needed without thawing the
   entire batch, or thaw overnight in the fridge.
 
 ### Raw vs. Dry Roasted  
 
-* **Selenium Stability:** Roasting does not destroy selenium. Selenium is a
+- **Selenium Stability:** Roasting does not destroy selenium. Selenium is a
   mineral bound as selenomethionine, which is heat-stable. Studies show that
   even at commercial roasting temperatures, selenium levels remain effectively
   unchanged.
-* **Fat Quality:** While the mineral content remains, **high-heat roasting** can
+- **Fat Quality:** While the mineral content remains, **high-heat roasting** can
   damage the delicate healthy fats, increasing the risk of oxidation and
   rancidity over time. Raw or lightly roasted nuts preserve the integrity of
   their omega fatty acids better.
-* **Additives:** Be cautious with commercially roasted nuts, which often contain
+- **Additives:** Be cautious with commercially roasted nuts, which often contain
   added salts, sugars, or unstable vegetable oils that detract from their
   natural health benefits.
 

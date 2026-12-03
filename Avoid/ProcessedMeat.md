@@ -24,7 +24,7 @@ not the *magnitude of risk* (which is lower than tobacco, though both are Group
 ## Definition
 
 Processed meats are defined by the World Health Organization (WHO) and the
-International Agency for Research on Cancer (IARC) as meat that has been 
+International Agency for Research on Cancer (IARC) as meat that has been
 **transformed through salting, curing, fermentation, smoking, or other
 processes** to enhance flavor or improve preservation.
 
@@ -32,17 +32,17 @@ Crucially, this definition includes meat subjected to chemical preservation
 (such as adding nitrates or nitrites) but **excludes** fresh meat that has only
 undergone simple mechanical processes like cutting, grinding, or mixing. While
 most processed meats are made from pork or beef, the category also includes
-products made from poultry, offal (e.g., liver), or meat by-products like 
+products made from poultry, offal (e.g., liver), or meat by-products like
 blood.  
 
 Common examples include:
 
-* **Cured/Smoked meats:** Bacon, ham (including prosciutto and serrano),
+- **Cured/Smoked meats:** Bacon, ham (including prosciutto and serrano),
   sausages, hot dogs, salami, pepperoni, chorizo, and pastrami.
-* **Preserved/Dried meats:** Beef jerky, biltong, and corned beef.
-* **Deli/Luncheon meats:** Sliced cold cuts like bologna, roast beef (deli
+- **Preserved/Dried meats:** Beef jerky, biltong, and corned beef.
+- **Deli/Luncheon meats:** Sliced cold cuts like bologna, roast beef (deli
   style), and turkey ham.
-* **Canned meats:** Spam, canned corned beef, and meat-based preparations or
+- **Canned meats:** Spam, canned corned beef, and meat-based preparations or
   sauces containing preserved meat.
 
 ## Key Carcinogenic Mechanisms

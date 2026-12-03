@@ -34,7 +34,7 @@ intestine and travels intact to the large intestine. There, it functions
 similarly to soluble, fermentable fiber, serving as a **prebiotic** that feeds
 beneficial gut bacteria. This fermentation process produces
 [short-chain fatty acids (SCFAs)](../Body/ShortChainFattyAcid.md),
-primarily [butyrate](../Body/Butyrate.md), acetate, and 
+primarily [butyrate](../Body/Butyrate.md), acetate, and
 [propionate](../Body/Propionate.md).
 
 These metabolites are the key to its health effects:
@@ -56,9 +56,9 @@ These metabolites are the key to its health effects:
 
 Resistant starch acts as a premium fuel for beneficial bacteria in the gut,
 promoting a balanced [microbiome](../Body/Microbiome.md). The production
-of butyrate helps maintain the gut's protective lining, reduces inflammation, 
-and may aid in treating conditions like **inflammatory bowel disease (IBD)**, 
-**Crohn’s disease**, and **ulcerative colitis**. A healthy gut microbiome is 
+of butyrate helps maintain the gut's protective lining, reduces inflammation,
+and may aid in treating conditions like **inflammatory bowel disease (IBD)**,
+**Crohn’s disease**, and **ulcerative colitis**. A healthy gut microbiome is
 also linked to improved immunity and mood regulation.  
 
 ## Blood Sugar Control and Insulin Sensitivity
@@ -82,9 +82,9 @@ can support weight loss by decreasing appetite and aiding in fat metabolism.
 ## Heart Health and Cholesterol Reduction
 
 Regular consumption has been linked to lower **total cholesterol** and **LDL
-("bad") cholesterol** levels. The SCFAs produced during fermentation may 
-interfere with cholesterol production in the liver. By improving lipid profiles 
-and reducing inflammation, resistant starch helps lower the risk of 
+("bad") cholesterol** levels. The SCFAs produced during fermentation may
+interfere with cholesterol production in the liver. By improving lipid profiles
+and reducing inflammation, resistant starch helps lower the risk of
 **cardiovascular disease**, **hypertension**, and **stroke**.  
 
 ## Colon Cancer Protection
@@ -230,7 +230,7 @@ yogurt, smoothies, or oatmeal to preserve their structure.
 - **[Raw Potato Starch](PotatoStarch.md):** The gold standard for RS2,
   providing approximately **7 to 8 grams per tablespoon**. It must remain
   uncooked, as heat destroys its resistance.  
-- **Green Banana Flour:** Made from unripe bananas, offering about **5 to 9 
+- **Green Banana Flour:** Made from unripe bananas, offering about **5 to 9
   grams per tablespoon** (depending on the brand and serving size). Like potato
   starch, it loses benefits if baked or cooked at high temperatures.  
 - **High-Amylose Corn Starch:** A specialized supplement often used in research,
@@ -256,9 +256,9 @@ protein, fiber, and resistant starch (RS1 and RS3).
 
 - **White Beans (Navy/Cannellini):** Consistently rank highest among beans, with
   **~7.4 grams per cooked cup**.  
-- **[Lentils](../Food/Pulses/Lentil.md):** Provide approximately **5–6.8 grams per 
+- **[Lentils](../Food/Pulses/Lentil.md):** Provide approximately **5–6.8 grams per
   cooked cup**.  
-- **[Black Beans](../Food/Pulses/BlackBean.md) & [Chickpeas](../Food/Pulses/Chickpea.md):** 
+- **[Black Beans](../Food/Pulses/BlackBean.md) & [Chickpeas](../Food/Pulses/Chickpea.md):**
   Offer roughly **3.5 to 5 grams per cooked cup**.  
 - **Fava Beans:** Notable for having one of the highest concentrations per 100g,
   ranging from **7 to 12 grams** depending on preparation.
@@ -266,7 +266,7 @@ protein, fiber, and resistant starch (RS1 and RS3).
 ### The "Cooked and Cooled" Method (RS3)
 
 Starchy staples develop significant resistant starch (RS3) through
-**retrogradation**, a process where starch molecules recrystallize after 
+**retrogradation**, a process where starch molecules recrystallize after
 cooling.  
 
 - **Potatoes:** A medium potato contains minimal RS when hot but jumps to
@@ -276,14 +276,14 @@ cooling.
   grams per cup**. Sushi rice and basmati are particularly effective.
 - **Pasta:** Cooked and cooled pasta (like in pasta salad) contains roughly
   **1 to 2.5 grams per cup**, nearly double that of freshly boiled pasta.  
-- **Oats:** **Uncooked rolled oats** (as in overnight oats) retain about **3 
-  to 4.5 grams per 1/2 cup**, whereas cooking them into hot porridge 
+- **Oats:** **Uncooked rolled oats** (as in overnight oats) retain about **3
+  to 4.5 grams per 1/2 cup**, whereas cooking them into hot porridge
   significantly reduces the content.  
 
 ### Fruits and Grains  
 
-- **Green (Unripe) Bananas:** A medium green banana contains **4.5 to 6 
-  grams** of RS2. As the banana ripens and turns yellow, this starch converts 
+- **Green (Unripe) Bananas:** A medium green banana contains **4.5 to 6
+  grams** of RS2. As the banana ripens and turns yellow, this starch converts
   to sugar, dropping to less than **1 gram**.
 - **Plantains:** Green plantains are a potent source, similar to green bananas,
   often used in savory dishes.  

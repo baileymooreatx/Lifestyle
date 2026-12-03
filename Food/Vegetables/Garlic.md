@@ -52,7 +52,7 @@ content, but its high concentration of **bioactive sulfur compounds**. When
 garlic cloves are chopped, crushed, or chewed, an enzyme called alliinase
 converts alliin into **allicin**, an unstable sulfur compound responsible for
 garlic's distinct aroma and many of its health benefits. Other beneficial
-compounds formed include diallyl disulfide and s-allyl cysteine. 
+compounds formed include diallyl disulfide and s-allyl cysteine.
 
 ## Major Health Benefits
 
@@ -60,11 +60,11 @@ compounds formed include diallyl disulfide and s-allyl cysteine.
 
 Regular consumption of garlic has been linked to significant improvements in
 heart health. Research indicates that garlic can help **lower blood pressure**
-in individuals with hypertension and reduce levels of **LDL ("bad") 
-cholesterol** while potentially increasing HDL ("good") cholesterol. These 
-effects are attributed to garlic's ability to enhance nitric oxide production, 
-which relaxes blood vessels and improves blood flow. Some studies suggest that 
-consuming aged garlic extract or roughly four cloves daily can significantly 
+in individuals with hypertension and reduce levels of **LDL ("bad")
+cholesterol** while potentially increasing HDL ("good") cholesterol. These
+effects are attributed to garlic's ability to enhance nitric oxide production,
+which relaxes blood vessels and improves blood flow. Some studies suggest that
+consuming aged garlic extract or roughly four cloves daily can significantly
 reduce arterial stiffness and pulse pressure.
 
 ### Immune System Enhancement
@@ -255,13 +255,13 @@ synthetic residues that are generally considered safe after peeling.
 
 ### Production and Chemical Exposure
 
-Organic garlic is grown in chemical-free soil using compost, crop rotation, and 
-natural pest control, adhering to strict standards like USDA Organic. This 
+Organic garlic is grown in chemical-free soil using compost, crop rotation, and
+natural pest control, adhering to strict standards like USDA Organic. This
 eliminates synthetic inputs, reducing the risk of harmful residues.  
 
-Conversely, conventional garlic utilizes synthetic fertilizers and pesticides 
-to maximize yield and control pests. While regulatory bodies deem residue levels 
-on conventional garlic safe for consumption, peeling and washing are recommended 
+Conversely, conventional garlic utilizes synthetic fertilizers and pesticides
+to maximize yield and control pests. While regulatory bodies deem residue levels
+on conventional garlic safe for consumption, peeling and washing are recommended
 to minimize exposure. Studies indicate organic garlic has up to **80% lower
 pesticide residues** than conventional counterparts.
 
@@ -310,7 +310,7 @@ footprint.
 
 ### Whole Bulbs
 
-To preserve the highest levels of **allicin** and nutrients in fresh garlic, 
+To preserve the highest levels of **allicin** and nutrients in fresh garlic,
 **whole, unpeeled bulbs** should be stored at **room temperature** rather than
 in the refrigerator. The ideal environment is **cool (60–65°F / 15–18°C), dark,
 dry, and well-ventilated**.
@@ -379,12 +379,12 @@ nutrients for long-term storage (up to **12 months**).
 The ideal time to plant garlic depends on your climate, but **fall planting** is
 generally superior for most regions.
 
-- **Fall Planting (Recommended):** Plant cloves **4 to 6 weeks before the ground 
+- **Fall Planting (Recommended):** Plant cloves **4 to 6 weeks before the ground
   freezes** (typically September to November). This allows roots to establish
   before winter dormancy, resulting in significantly **larger bulbs** and
   stronger flavors by the following summer (July–August).
 - **Spring Planting:** If you miss the fall window, plant as soon as the soil is
-  workable (February to April). Note that spring-planted garlic often yields 
+  workable (February to April). Note that spring-planted garlic often yields
   **smaller bulbs** because it misses the natural cold period (vernalization)
   required for optimal growth. To compensate, you can artificially "chill"
   cloves in the refrigerator for 8 to 10 weeks before planting.
@@ -394,14 +394,14 @@ generally superior for most regions.
 1. **Select Cloves:** Break a healthy bulb into individual cloves just before
    planting. Choose the **largest, healthiest cloves**, as size correlates with
    the final bulb size. Do not peel the papery skin off individual cloves.
-2. **Prepare Soil:** Choose a spot with **full sun** (6–8 hours daily) and 
-   **well-draining soil**. Garlic rots in soggy ground; raised beds are 
+2. **Prepare Soil:** Choose a spot with **full sun** (6–8 hours daily) and
+   **well-draining soil**. Garlic rots in soggy ground; raised beds are
    excellent for heavy clay soils. Mix in 2–3 inches of compost or aged manure,
    as garlic is a heavy feeder. Aim for a soil pH between **6.0 and 7.0**.
 3. **Planting:** Push cloves into the soil **pointy end up** and root end down.
-    * **Depth:** 2 inches deep.
-    * **Spacing:** 4 to 6 inches apart within rows, with rows spaced 12 inches
-      apart.
+   - **Depth:** 2 inches deep.
+   - **Spacing:** 4 to 6 inches apart within rows, with rows spaced 12 inches
+     apart.
 4. **Mulch:** Cover the bed with **4–6 inches of straw** or shredded leaves.
    This insulates the cloves against freezing temperatures, prevents frost
    heave, and suppresses weeds.
@@ -462,5 +462,5 @@ months** and requires:
    Plant cloves **pointy-end up**, about **2 inches deep** and **3–4 inches
    apart** (closer if growing only for greens).
 4. **Light & Care**: Place the pot in a **south-facing window** or under grow
-   lights for **12 to 14 hours daily**. Keep soil moist but never soggy to 
+   lights for **12 to 14 hours daily**. Keep soil moist but never soggy to
    prevent rot.

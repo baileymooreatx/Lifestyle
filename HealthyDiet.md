@@ -28,59 +28,59 @@
    2. Minimize [sugar](./Avoid/Sugar.md)  
    3. Avoid boxes and barcodes by eating lots of plants.  
       See [Eat 30 plants per week](Food/Eat30Plants.md).  
-      *  **Vegetables**  
-         * Leafy greens: arugula, [spinach](Food/Vegetables/Spinach.md), kale, 
-           chard, collards, lettuce    
-         * [Cruciferous vegetables](https://en.wikipedia.org/wiki/Cruciferous_vegetables)  
-         * [Beets](./Supplements/BeetrootPowder.md), carrots, sweet potatoes, yams  
-         * [Peppers](Food/Vegetables/ChiliPepper.md), cucumber, eggplant, 
-           [onions](Food/Vegetables/Onion.md), leeks, and scallions  
-      *  **Fruits**  
-         * Berries: [blueberries](Food/Fruits/Blueberry.md), [strawberries](Food/Fruits/Strawberry.md),
-           blackberries, raspberries  
-         * Pomegranate (seeds or fresh, unsweetened)  
-         * [Tart cherries](Food/Fruits/TartCherry.md)  
-         * Citrus: [oranges](Food/Fruits/Orange.md), [lemons](Food/Fruits/Lemon.md),
-           limes, and grapefruit  
-           **Whole fruit, not juice**  
-         * [Apples](Food/Fruits/Apple.md) in moderation, with the skin  
-         * Grapes in moderation, dark or red preferred for resveratrol  
+      - **Vegetables**  
+        - Leafy greens: arugula, [spinach](Food/Vegetables/Spinach.md), kale,
+          chard, collards, lettuce  
+        - [Cruciferous vegetables](https://en.wikipedia.org/wiki/Cruciferous_vegetables)  
+        - [Beets](./Supplements/BeetrootPowder.md), carrots, sweet potatoes, yams  
+        - [Peppers](Food/Vegetables/ChiliPepper.md), cucumber, eggplant,
+          [onions](Food/Vegetables/Onion.md), leeks, and scallions  
+      - **Fruits**  
+        - Berries: [blueberries](Food/Fruits/Blueberry.md), [strawberries](Food/Fruits/Strawberry.md),
+          blackberries, raspberries  
+        - Pomegranate (seeds or fresh, unsweetened)  
+        - [Tart cherries](Food/Fruits/TartCherry.md)  
+        - Citrus: [oranges](Food/Fruits/Orange.md), [lemons](Food/Fruits/Lemon.md),
+          limes, and grapefruit  
+          **Whole fruit, not juice**  
+        - [Apples](Food/Fruits/Apple.md) in moderation, with the skin  
+        - Grapes in moderation, dark or red preferred for resveratrol  
 2. **Prioritize [protein](Food/Protein/Protein.md)**  
    Eat one gram of protein per pound for your ideal weight.
-   * Wild-caught, low-mercury fish: [salmon](Food/Protein/Salmon.md), sardines, 
+   - Wild-caught, low-mercury fish: [salmon](Food/Protein/Salmon.md), sardines,
      mackerel, anchovies
-   * [Eggs](Food/Protein/Egg.md): Pasture raised or organic when possible  
-   * Grass fed beef, bison, venison, lamb
-   * Chicken and turkey (check labels for additives and chlorine)  
+   - [Eggs](Food/Protein/Egg.md): Pasture raised or organic when possible  
+   - Grass fed beef, bison, venison, lamb
+   - Chicken and turkey (check labels for additives and chlorine)  
      Pasture raised when possible
-3. Fat is good, but avoid [seed oils](./Food/Fats/SeedOil.md) because they are 
+3. Fat is good, but avoid [seed oils](./Food/Fats/SeedOil.md) because they are
    too high in Omega-6 fatty acids. _This advice may be flawed._  
    **Prefer healthy oils**
    1. [Extra virgin olive oil](Food/Fats/ExtraVirginOliveOil.md) (EVOO) first cold pressed  
       Ideally organic, not blended, and stored in dark glass to prevent oxidation  
       Olive oil is frequently adulterated. Look for authenticity. Peppery finish.  
-   2. [Avocados](Food/Vegetables/Avocado.md) and Avocado oil (cold pressed and tested)   
+   2. [Avocados](Food/Vegetables/Avocado.md) and Avocado oil (cold pressed and tested)  
    3. [Coconut oil](Food/Fats/CoconutOil.md) is good for cooking at high temperature.  
    4. Grass fed butter or ghee, beef tallow  
-   5. [Nuts](Food/Nuts/Nuts.md): 
-      * [Walnuts](Food/Nuts/Walnut.md)
-      * [Almonds](Food/Nuts/Almond.md) 
-      * [Brazil nuts](Food/Nuts/BrazilNut.md)    
+   5. [Nuts](Food/Nuts/Nuts.md):
+      - [Walnuts](Food/Nuts/Walnut.md)
+      - [Almonds](Food/Nuts/Almond.md)
+      - [Brazil nuts](Food/Nuts/BrazilNut.md)  
         Limit Brazil nuts because they are very high in Selenium
    6. Seeds
-      * [Flaxseed](Food/Seeds/Flaxseed.md)  
-      * [Chia](Food/Seeds/Chia.md)  
-      * [Hemp](Food/Seeds/HempHearts.md) 
-      * [Pumpkin](Food/Seeds/Pumpkin.md) 
-      * [Sunflower](Food/Seeds/Sunflower.md) (raw preferred)
+      - [Flaxseed](Food/Seeds/Flaxseed.md)  
+      - [Chia](Food/Seeds/Chia.md)  
+      - [Hemp](Food/Seeds/HempHearts.md)
+      - [Pumpkin](Food/Seeds/Pumpkin.md)
+      - [Sunflower](Food/Seeds/Sunflower.md) (raw preferred)
 4. Prefer **fewer ingredients**  
    When you cook it yourself, you control the ingredients.  
 5. **Stop Snacking**  
    Avoid grazing throughout the day to keep insulin levels low, aiming for three
    distinct meals daily.
 6. Eat in the right order to prevent insulin spikes.
-   Drink [apple cider vinegar](Food/Fermented/AppleCiderVinegar.md) and water before 20 minutes before each meal. 
-   Consider adding [inulin](./Supplements/Inulin.md) to increase fiber.   
+   Drink [apple cider vinegar](Food/Fermented/AppleCiderVinegar.md) and water before 20 minutes before each meal.
+   Consider adding [inulin](./Supplements/Inulin.md) to increase fiber.  
    1. [Fiber Firewall](https://www.youtube.com/watch?v=JdZBQWRBSpg&list=WL&index=11&t=799s)  
       Eat salad or vegetables first.
    2. [Protein and Fat Anchor](https://www.youtube.com/watch?v=JdZBQWRBSpg&list=WL&index=11&t=1032s)  
@@ -88,7 +88,7 @@
       decrease insulin release.  
       Fat increases satiety.
    3. [Carbohydrates last](https://www.youtube.com/watch?v=JdZBQWRBSpg&list=WL&index=11&t=1278s)  
-      Blood sugar increases slowly when carbs come last, avoiding a flood of 
+      Blood sugar increases slowly when carbs come last, avoiding a flood of
       insulin to lower glucose.
 7. **[Walk](./Walk.md) After Meals**  
    Use skeletal muscle as a "metabolic engine" by lifting weights 2 or 3 times a
@@ -102,14 +102,14 @@
    Once a week, perform a 24-hour water-only fast to trigger autophagy (cell
    cleanup) and increase human growth hormone levels.
 10. **Achieve Metabolic Flexibility**  
-    By mastering the previous habits, the body becomes capable of efficiently 
+    By mastering the previous habits, the body becomes capable of efficiently
     switching between burning sugar and fat.
 
 ### Additional Recommendations
 
-[Ben Azadi](https://www.youtube.com/watch?v=_DXmxRAlDuY) advocates for specific 
-supplementation, specifically [creatine](./Supplements/Creatine.md) and 
-[magnesium glycinate](./Supplements/MagnesiumGlycinate.md), to support muscle 
+[Ben Azadi](https://www.youtube.com/watch?v=_DXmxRAlDuY) advocates for specific
+supplementation, specifically [creatine](./Supplements/Creatine.md) and
+[magnesium glycinate](./Supplements/MagnesiumGlycinate.md), to support muscle
 recovery and sleep, which are vital for metabolic repair.
 
 ## Diet Comparison
@@ -157,15 +157,15 @@ one of its recommended models, giving it the strongest alignment of the four.
 
 > **Note**: The DGA is a general population guideline, not a prescription.
 > Individual needs (e.g., diabetes management, epilepsy) may justify
-> deviations. Consult a physician or registered dietitian before starting a 
+> deviations. Consult a physician or registered dietitian before starting a
 > restrictive diet.  
 
 ### Mankai Duckweed
 
 Despite the name "mankai algae" sometimes used colloquially, it's **not an
-algae**. It's the world's smallest flowering plant, 
-*[Wolffia globosa](https://en.wikipedia.org/wiki/Wolffia_globosa)*, a type of 
-duckweed that floats on still freshwater. In the Green Mediterranean diet, it's 
+algae**. It's the world's smallest flowering plant,
+*[Wolffia globosa](https://en.wikipedia.org/wiki/Wolffia_globosa)*, a type of
+duckweed that floats on still freshwater. In the Green Mediterranean diet, it's
 consumed as a 100 g daily frozen cube blended into a green shake.  
 
 #### Why It's Notable
@@ -204,7 +204,7 @@ showed:
 - **39% reduction in liver fat** (vs. 20% for standard Med)
 - Improved insulin sensitivity and lipid profiles
 
-The researchers emphasize it's the **combination** of Mankai, green tea, and 
+The researchers emphasize it's the **combination** of Mankai, green tea, and
 walnuts that drives the amplified benefits, not any single ingredient in
 isolation.
 
@@ -243,25 +243,25 @@ Drink 1 hour before bed, blended for best results.
 
 ## Dr. Gundry's [Superfoods](https://www.youtube.com/watch?v=9VsHYodU1lw)  
 
-* Leafy greens
-  * Romaine
-  * Arugula
-  * Radicchio and other members of the chicory family (genus Cichorium) such 
+- Leafy greens
+  - Romaine
+  - Arugula
+  - Radicchio and other members of the chicory family (genus Cichorium) such
     as Endive
-* [Extra virgin olive oil](Food/Fats/ExtraVirginOliveOil.md)
-* [Mushrooms](Food/Vegetables/Mushroom.md) (cooked)
-* Fermented foods
-  * Sauerkraut
-  * [Kimchi](Food/Fermented/Kimchi.md)
-  * [Yogurt](Food/Fermented/Yogurt.md)  
-  * Kiefer
-  * [Black tea](Food/Drinks/BlackTea.md)  
-  * [Coffee](Food/Drinks/Coffee.md)  
-  * [Apple cider vinegar](Food/Fermented/AppleCiderVinegar.md)  
-* Polyphenol rich foods
-  * Berries
-  * Pomegranate
-  * Dark chocolate (85% [cacao](Food/OtherFoods/Cacao.md) or more)
-* [Avocados](Food/Vegetables/Avocado.md)  
+- [Extra virgin olive oil](Food/Fats/ExtraVirginOliveOil.md)
+- [Mushrooms](Food/Vegetables/Mushroom.md) (cooked)
+- Fermented foods
+  - Sauerkraut
+  - [Kimchi](Food/Fermented/Kimchi.md)
+  - [Yogurt](Food/Fermented/Yogurt.md)  
+  - Kiefer
+  - [Black tea](Food/Drinks/BlackTea.md)  
+  - [Coffee](Food/Drinks/Coffee.md)  
+  - [Apple cider vinegar](Food/Fermented/AppleCiderVinegar.md)  
+- Polyphenol rich foods
+  - Berries
+  - Pomegranate
+  - Dark chocolate (85% [cacao](Food/OtherFoods/Cacao.md) or more)
+- [Avocados](Food/Vegetables/Avocado.md)  
 
 See [Superfood](Food/Superfood.md).

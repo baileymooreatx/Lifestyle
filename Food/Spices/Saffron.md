@@ -33,13 +33,13 @@ vitamins, minerals, and powerful bioactive compounds.
 Despite the small serving sizes (usually less than 1 gram), saffron is rich in
 essential micronutrients. Per 1 gram of dried saffron, the spice provides:
 
-* **Vitamins:** Small but significant amounts of **vitamin C**, **vitamin A**,
+- **Vitamins:** Small but significant amounts of **vitamin C**, **vitamin A**,
   **Folate**, and **Riboflavin (Vitamin B2)**. Saffron is notably one of the
   richest dietary sources of riboflavin, which supports a healthy immune
   system.
-* **Minerals:** It contains **Manganese**, **Potassium**, **Magnesium**,
+- **Minerals:** It contains **Manganese**, **Potassium**, **Magnesium**,
   **Iron**, **Copper**, **Calcium**, **Phosphorus**, and **Zinc**.
-* **Macronutrients:** It is low in calories (approx. 3 kcal per gram) with
+- **Macronutrients:** It is low in calories (approx. 3 kcal per gram) with
   minimal carbohydrates, protein, and fat.
 
 ## Key Bioactive Compounds
@@ -47,14 +47,14 @@ essential micronutrients. Per 1 gram of dried saffron, the spice provides:
 The primary health value of saffron lies in its unique phytochemicals, which
 work synergistically to provide antioxidant and anti-inflammatory effects.
 
-* **Crocin and Crocetin:** These carotenoid pigments give saffron its red color
+- **Crocin and Crocetin:** These carotenoid pigments give saffron its red color
   and possess strong antioxidant, anti-inflammatory, and potential anticancer
   properties. They are also linked to improved memory and cognitive function.
-* **Safranal:** Responsible for the spice's distinct aroma, this compound
+- **Safranal:** Responsible for the spice's distinct aroma, this compound
   exhibits antioxidant, antidepressant, and neuroprotective effects.
-* **Picrocrocin:** This glycoside provides saffron's bitter taste and
+- **Picrocrocin:** This glycoside provides saffron's bitter taste and
   contributes to its antidepressant and memory-enhancing capabilities.
-* **Kaempferol:** A flavonoid found in saffron flowers with anti-inflammatory
+- **Kaempferol:** A flavonoid found in saffron flowers with anti-inflammatory
   and anticancer properties.
 
 ## Mental Health and Cognitive Function
@@ -71,14 +71,14 @@ Multiple randomized controlled trials confirm that **30 mg/day** of saffron
 extract is **non-inferior to SSRIs** like fluoxetine (Prozac) and imipramine for
 treating mild-to-moderate depression and anxiety over 6 to 8 weeks.
 
-* **Mechanism:** The compound **safranal** acts as a positive allosteric
+- **Mechanism:** The compound **safranal** acts as a positive allosteric
   modulator at GABA_A receptors, promoting relaxation, while **crocin** inhibits
   the reuptake of serotonin, dopamine, and norepinephrine.
-* **Cognitive Decline:** In Alzheimer’s disease (AD), saffron (30 mg/day) has
+- **Cognitive Decline:** In Alzheimer’s disease (AD), saffron (30 mg/day) has
   shown efficacy comparable to donepezil in improving cognitive function over 22
   weeks. It works by tightening the blood-brain barrier, enhancing the clearance
   of toxic **beta-amyloid plaques**, and reducing neuroinflammation.
-* **Neurogenesis:** Crocin boosts levels of **Brain-Derived Neurotrophic
+- **Neurogenesis:** Crocin boosts levels of **Brain-Derived Neurotrophic
   Factor (BDNF)**, a protein essential for synaptic plasticity and the growth of
   new neurons, offering protection against stress-induced cognitive dysfunction.
 
@@ -87,11 +87,11 @@ treating mild-to-moderate depression and anxiety over 6 to 8 weeks.
 The synergy between saffron's water-soluble **crocins** and fat-soluble *
 *safranal** provides comprehensive cellular protection.
 
-* **Systemic Inflammation:** Recent meta-analyses (2025 to 2026) indicate that
+- **Systemic Inflammation:** Recent meta-analyses (2025 to 2026) indicate that
   saffron supplementation significantly reduces pro-inflammatory cytokines like
   **TNF-α** and **IL-6** in patients with type 2 diabetes and metabolic
   syndrome.
-* **Oxidative Stress:** It boosts the body's endogenous antioxidant enzymes,
+- **Oxidative Stress:** It boosts the body's endogenous antioxidant enzymes,
   including **superoxide dismutase (SOD)** and **glutathione peroxidase (GPx)**,
   while lowering markers of lipid peroxidation like malondialdehyde (MDA). This
   dual action helps mitigate chronic conditions driven by oxidative damage, such
@@ -113,11 +113,11 @@ potent nutraceutical for retinal health, particularly for **Age-Related Macular
 Degeneration (AMD)** and may reduce the risk of other eye diseases like glaucoma
 and cataracts.
 
-* **Clinical Evidence:** Studies show that daily supplementation with
+- **Clinical Evidence:** Studies show that daily supplementation with
   **20 to 30 mg** of saffron for 3 to 12 months significantly improves retinal
   flicker sensitivity and best-corrected visual acuity in patients with
   early-to-moderate AMD.
-* **Functionality:** These benefits are observed in both dry and wet forms of
+- **Functionality:** These benefits are observed in both dry and wet forms of
   AMD and are independent of genetic risk factors. The carotenoids **crocin**
   and **crocetin** protect photoreceptors from light-induced damage and improve
   blood flow to the retina.
@@ -140,30 +140,30 @@ ulcers.
 
 To maximize nutritional absorption and flavor:
 
-* **Preparation:** Crush the threads into a powder and soak them in warm water,
+- **Preparation:** Crush the threads into a powder and soak them in warm water,
   milk, or broth for a few minutes before adding to dishes. This releases the
   water-soluble compounds like crocin.
-* **Cooking:** Add saffron towards the end of the cooking process to preserve
+- **Cooking:** Add saffron towards the end of the cooking process to preserve
   its delicate aromas and volatile compounds.
-* **Dosage:** Most studies utilize doses between **30 mg to 100 mg** per day for
+- **Dosage:** Most studies utilize doses between **30 mg to 100 mg** per day for
   therapeutic benefits. Culinary use typically involves just a pinch.
 
 ## Safety, Dosage, and Toxicity
 
 While highly beneficial, the therapeutic window for saffron is specific.
 
-* **Therapeutic Dose:** The standard effective dose for mental health,
+- **Therapeutic Dose:** The standard effective dose for mental health,
   metabolic, and eye benefits is **30 mg per day** (often split into 15 mg twice
   daily). Doses up to 100 mg/day have been used in studies without severe
   adverse events.
-* **Toxicity Thresholds:**
-* **< 1.5 grams/day:** Generally considered safe.
-* **1.5 to 5 grams/day:** Can cause nausea, dizziness, vomiting, and bleeding
+- **Toxicity Thresholds:**
+- **< 1.5 grams/day:** Generally considered safe.
+- **1.5 to 5 grams/day:** Can cause nausea, dizziness, vomiting, and bleeding
   risks.
-* **> 5 grams/day:** Considered toxic; may lead to severe hemorrhaging,
+- **> 5 grams/day:** Considered toxic; may lead to severe hemorrhaging,
   kidney/liver damage, and seizures.
-* **~20 grams:** Potentially lethal.
-* **Precautions:** Due to its blood-thinning properties and potential to
+- **~20 grams:** Potentially lethal.
+- **Precautions:** Due to its blood-thinning properties and potential to
   stimulate uterine contractions, high-dose supplementation should be avoided by
   pregnant women and individuals on anticoagulant therapy unless supervised by a
   physician.
@@ -178,11 +178,11 @@ environment, such as a pantry cupboard.
 
 ### Prerequisites
 
-* **Container**: A small glass jar, metal tin, or opaque vessel with an airtight
+- **Container**: A small glass jar, metal tin, or opaque vessel with an airtight
   seal. Avoid plastic containers as they can degrade quality.
-* **Location**: A cool, dark cupboard or drawer away from heat sources (stoves,
+- **Location**: A cool, dark cupboard or drawer away from heat sources (stoves,
   ovens) and direct sunlight.
-* **Saffron Form**: Ensure you are storing **whole threads** rather than powder,
+- **Saffron Form**: Ensure you are storing **whole threads** rather than powder,
   as threads retain potency for 2 to 4 years while powder degrades in 6 to 12
   months.
 
@@ -194,36 +194,36 @@ discouraged for dried threads. While cool temperatures slow degradation, the
 absorption**, which can lead to **mold growth** and the rapid breakdown of
 saffron’s critical compounds (crocin and safranal).
 
-* **Moisture Control**: Saffron is hygroscopic, meaning it actively absorbs
+- **Moisture Control**: Saffron is hygroscopic, meaning it actively absorbs
   water from the air. Refrigerators typically have humidity levels far exceeding
   the ideal **30 to 50% relative humidity** required for saffron. Even brief
   exposure to fridge air when opening the container can introduce enough
   condensation to ruin the threads.
-* **Temperature Stability**: A cool, dark pantry (50–70°F / 10–21°C) provides a
-  stable environment that preserves potency for **2 to 4 years** without the 
+- **Temperature Stability**: A cool, dark pantry (50–70°F / 10–21°C) provides a
+  stable environment that preserves potency for **2 to 4 years** without the
   risk   of temperature fluctuations that cause condensation.
-* **Exception for Infused Saffron**: The only time refrigeration is recommended
+- **Exception for Infused Saffron**: The only time refrigeration is recommended
   is for **saffron already bloomed in liquid** (water, milk, or broth). This
   infused liquid must be stored in an airtight container in the fridge and used
   within **one week**.
-* **Avoid Freezing**: Do not freeze dried saffron threads. Freezing can
+- **Avoid Freezing**: Do not freeze dried saffron threads. Freezing can
   introduce moisture through condensation when removed, which promotes mold and
   degrades the delicate compounds (crocin and safranal) responsible for its
   health benefits.
 
 ### Preferred Procedure
 
-* **Select the Right Vessel**: Place the saffron threads immediately into a
+- **Select the Right Vessel**: Place the saffron threads immediately into a
   small, airtight container. If using a transparent glass jar, wrap it
   completely in aluminum foil to block all light.
-* **Minimize Air Exposure**: Choose a container size that closely matches the
+- **Minimize Air Exposure**: Choose a container size that closely matches the
   volume of saffron to reduce the amount of oxygen inside. If you have a large
   bulk quantity, divide it into several small containers to avoid repeatedly
   exposing the entire supply to air.
-* **Choose the Location**: Store the sealed container in a dark, dry place with
+- **Choose the Location**: Store the sealed container in a dark, dry place with
   a stable room temperature. Do not store near humidity sources like sinks or
   dishwashers.
-* **Grind Only When Needed**: Keep the threads intact until the moment of use.
+- **Grind Only When Needed**: Keep the threads intact until the moment of use.
   Grinding breaks cell walls and accelerates oxidation; crush or grind only the
   specific amount needed for your recipe to maximize antioxidant intake.
 

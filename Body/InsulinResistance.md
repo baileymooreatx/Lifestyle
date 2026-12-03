@@ -55,7 +55,7 @@ diabetes**.
 - **Genetics / family history** of diabetes.
 - **Age** (risk increases after 45).
 - Certain **medications** (steroids, some antipsychotics, HIV drugs).
-- Chronic **stress**, poor **sleep**, and a diet high in 
+- Chronic **stress**, poor **sleep**, and a diet high in
   [refined carbs](../Avoid/RefinedCarbohydrate.md) and saturated fats.
 
 ## Signs & Signs Your Doctor Looks For
@@ -83,13 +83,13 @@ whom don't know they have it.
 Lifestyle changes are the first line of defense: **regular physical activity**
 (exercise opens glucose transport into muscle cells, bypassing the insulin
 block), **weight loss**, and a **balanced diet** lower in refined sugars and
-[processed carbs](../Avoid/RefinedCarbohydrate.md). In some cases, medications 
+[processed carbs](../Avoid/RefinedCarbohydrate.md). In some cases, medications
 like metformin are prescribed.
 
 ### Lifestyle Changes  
 
-The LP-IR score, described in the Diagnostic Measurements section that 
-follows, is **highly responsive** to lifestyle intervention. Meaningful drops 
+The LP-IR score, described in the Diagnostic Measurements section that
+follows, is **highly responsive** to lifestyle intervention. Meaningful drops
 (8 to 15 points) are achievable within **8 to 12 weeks** of consistent changes.
 
 ### Most Effective (Strongest Evidence)
@@ -110,21 +110,21 @@ follows, is **highly responsive** to lifestyle intervention. Meaningful drops
   elevates cortisol and worsens insulin sensitivity.
 - **Time-restricted eating** (8–10 hr window) — Emerging evidence for reducing
   chronic insulin load.
-- **Reduce [ultra-processed foods](../Avoid/Ultra-processedFood.md) and 
-  [sugary](../Avoid/Sugar.md) beverages** — Drives postprandial (after eating) 
+- **Reduce [ultra-processed foods](../Avoid/Ultra-processedFood.md) and
+  [sugary](../Avoid/Sugar.md) beverages** — Drives postprandial (after eating)
   VLDL secretion, the single largest contributor to the LP-IR formula.
-- **Increase soluble fiber** ([legumes](../Food/Pulses/Pulses.md), 
+- **Increase soluble fiber** ([legumes](../Food/Pulses/Pulses.md),
   [nuts](../Food/Nuts/Nuts.md), [seeds](../Food/Seeds), whole grains) — Slows
   glucose absorption, blunts insulin spikes.
 
 ### Practical Priority Order
 
 1. **Cut [refined carbs](../Avoid/RefinedCarbohydrate.md) and
-   [ultra-processed foods](../Avoid/Ultra-processedFood.md)** → the fastest 
+   [ultra-processed foods](../Avoid/Ultra-processedFood.md)** → the fastest
    dietary impact
 2. **Add resistance training** 2–3×/week → most effective exercise lever
 3. **Add 150 min/wk aerobic activity** (brisk [walking](../Walk.md), cycling)
-4. **Lose 5–10% body weight** if overweight ([visceral fat](./VisceralFat.md) 
+4. **Lose 5–10% body weight** if overweight ([visceral fat](./VisceralFat.md)
    reduction has the greatest effect on the VLDL component)
 5. **Fix [sleep](../Sleep.md)** (7–9 hrs) and **manage chronic stress**
 
@@ -212,7 +212,7 @@ insulin resistant**.
   for diabetes).
 - It can detect insulin resistance even in **normal-weight** people and those
   with **normal glucose**, during the compensatory hyperinsulinemia phase.
-- It reflects both **hepatic and peripheral (adipose/muscle) insulin 
+- It reflects both **hepatic and peripheral (adipose/muscle) insulin
   resistance**, whereas HOMA-IR leans more toward hepatic.
 
 **vs. HOMA-IR / fasting insulin:** HOMA-IR is calculated from fasting

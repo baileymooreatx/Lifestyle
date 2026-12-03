@@ -73,19 +73,19 @@ _The Extraordinary New Science of the Immune System: A Tale in Four Lives_
 by Matt Richtel
 
 The book weaves the science of immunology through four lives: Jason Greenstein
-(Hodgkin's lymphoma / immunotherapy), Bob (an HIV long‑term nonprogressor), and 
-two women with [autoimmune disease](../Body/ImmuneSystem/AutoImmunity.md), Linda 
+(Hodgkin's lymphoma / immunotherapy), Bob (an HIV long‑term nonprogressor), and
+two women with [autoimmune disease](../Body/ImmuneSystem/AutoImmunity.md), Linda
 (lupus) and Meredith (rheumatoid arthritis).  
 
-The book weaves the four personal narratives (Jason, Bob, Linda, and Meredith) 
-throughout its scientific explanations, so the chapters in each "character" part 
-(III, IV, V, VI) interleave personal storytelling with deeper immunological 
-concepts. The overall arc moves from the basics of immune function to the 
-cutting edge of immunotherapy, ending with a meditation on mortality and the 
+The book weaves the four personal narratives (Jason, Bob, Linda, and Meredith)
+throughout its scientific explanations, so the chapters in each "character" part
+(III, IV, V, VI) interleave personal storytelling with deeper immunological
+concepts. The overall arc moves from the basics of immune function to the
+cutting edge of immunotherapy, ending with a meditation on mortality and the
 double-edged nature of the body's defense.  
 
-Most of the articles in [Immune System](../Body/ImmuneSystem) are inspired by this 
-book. Here's a detailed chapter-by-chapter summary, organized by part with 
+Most of the articles in [Immune System](../Body/ImmuneSystem) are inspired by this
+book. Here's a detailed chapter-by-chapter summary, organized by part with
 headings for each chapter.  
 
 ---
@@ -165,19 +165,19 @@ removal leads to profound immunodeficiency.
 
 ### Chapter 9: The B-Word
 
-Covers the discovery of [B cells](../Body/ImmuneSystem/B-Cell.md) and their role in 
-antibody production. The chapter tells the story of a young boy at Walter Reed 
-General Hospital who could not produce antibodies, suffering relentless 
-infections. His case revealed that B cells, named for the Bursa of Fabricius in 
+Covers the discovery of [B cells](../Body/ImmuneSystem/B-Cell.md) and their role in
+antibody production. The chapter tells the story of a young boy at Walter Reed
+General Hospital who could not produce antibodies, suffering relentless
+infections. His case revealed that B cells, named for the Bursa of Fabricius in
 birds, are the source of antibodies and are distinct from T cells.
 
 ### Chapter 10: T Cells and B Cells
 
-Explains the division of labor between [T cells](../Body/ImmuneSystem/T-Cell.md) and 
-B cells as the two arms of adaptive immunity. B cells produce antibodies that 
-tag pathogens; T cells (helpers and killers) orchestrate and execute attacks. 
-The chapter details how these cells recognize antigens, proliferate, and 
-coordinate a targeted response. It also introduces the concept of immune 
+Explains the division of labor between [T cells](../Body/ImmuneSystem/T-Cell.md) and
+B cells as the two arms of adaptive immunity. B cells produce antibodies that
+tag pathogens; T cells (helpers and killers) orchestrate and execute attacks.
+The chapter details how these cells recognize antigens, proliferate, and
+coordinate a targeted response. It also introduces the concept of immune
 memory.  
 
 ### Chapter 11: Vaccines
@@ -366,14 +366,14 @@ prevalence of food allergies and the "hygiene hypothesis."
 A playful chapter that discusses the role of the microbiome in immune
 development. The "hygiene hypothesis" suggests that reduced exposure to microbes
 in early childhood may contribute to the rise in allergies and autoimmune
-diseases. The chapter explores how the [bacteria](../Body/CommensalBacteria.md) 
-we host (and even the ones we ingest) train our immune system to calibrate its 
+diseases. The chapter explores how the [bacteria](../Body/CommensalBacteria.md)
+we host (and even the ones we ingest) train our immune system to calibrate its
 responses.
 
 ### Chapter 33: Microbiome
 
-Dives deeper into the gut [microbiome](../Body/Microbiome.md) and its 
-relationship with immunity. Trillions of bacteria in the 
+Dives deeper into the gut [microbiome](../Body/Microbiome.md) and its
+relationship with immunity. Trillions of bacteria in the
 [gut](../Body/GutLumen.md) communicate with immune cells, influencing
 everything from inflammation to tolerance. The chapter covers how disruptions to
 the microbiome (through antibiotics, diet, or other factors) can contribute to
@@ -432,11 +432,11 @@ grow and spread.
 
 ### Chapter 40: Programmed Death
 
-Covers the PD-1/PD-L1 checkpoint — the "programmed death" 
-[receptor](../Body/ImmuneSystem/PatternRecognitionReceptor.md) on T cells that acts 
-as a brake on immune responses. Cancer cells express PD-L1 to bind to PD-1 on 
-T cells, effectively telling them to stand down. This is how tumors evade immune 
-detection. The chapter explains the discovery of this mechanism and its 
+Covers the PD-1/PD-L1 checkpoint — the "programmed death"
+[receptor](../Body/ImmuneSystem/PatternRecognitionReceptor.md) on T cells that acts
+as a brake on immune responses. Cancer cells express PD-L1 to bind to PD-1 on
+T cells, effectively telling them to stand down. This is how tumors evade immune
+detection. The chapter explains the discovery of this mechanism and its
 implications for therapy.  
 
 ### Chapter 41: The Breakthrough

@@ -3,40 +3,40 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Ginger](#ginger)
-    - [Nutritional Profile](#nutritional-profile)
+  - [Nutritional Profile](#nutritional-profile)
   - [Relief from Nausea and Digestive Support](#relief-from-nausea-and-digestive-support)
   - [Anti-Inflammatory and Pain Relief](#anti-inflammatory-and-pain-relief)
   - [Blood Sugar and Heart Health Management](#blood-sugar-and-heart-health-management)
   - [Immune System and Antimicrobial Properties](#immune-system-and-antimicrobial-properties)
   - [Potential Cancer-Protective Effects](#potential-cancer-protective-effects)
   - [Fresh vs. Powdered](#fresh-vs-powdered)
-    - [Potency and Concentration Differences](#potency-and-concentration-differences)
-    - [Substitution Ratios](#substitution-ratios)
-    - [Flavor Profile and Best Uses](#flavor-profile-and-best-uses)
+-     [Potency and Concentration Differences](#potency-and-concentration-differences)
+  - [Substitution Ratios](#substitution-ratios)
+  - [Flavor Profile and Best Uses](#flavor-profile-and-best-uses)
   - [Safety and Considerations](#safety-and-considerations)
   - [Storage](#storage)
-    - [Fresh Ginger Root](#fresh-ginger-root)
-    - [How to Dehydrate Ginger](#how-to-dehydrate-ginger)
-    - [Ginger Powder](#ginger-powder)
+-     [Fresh Ginger Root](#fresh-ginger-root)
+  - [How to Dehydrate Ginger](#how-to-dehydrate-ginger)
+  - [Ginger Powder](#ginger-powder)
   - [My Preferred Brand](#my-preferred-brand)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Ginger
 
-Ginger (Zingiber officinale) is classified as a spice in culinary, nutritional, 
-and trade contexts. It is a low-calorie rhizome (a modified underground 
-stem) rich in bioactive compounds and essential minerals. While not a primary 
-source of macronutrients, it is a potent source of **gingerol**, the primary 
-bioactive compound responsible for its distinct aroma, flavor, and medicinal 
-properties. Ginger is particularly valued for its high concentration of 
-antioxidants, including gingerols, shogaols, zingerone, and paradols, which 
+Ginger (Zingiber officinale) is classified as a spice in culinary, nutritional,
+and trade contexts. It is a low-calorie rhizome (a modified underground
+stem) rich in bioactive compounds and essential minerals. While not a primary
+source of macronutrients, it is a potent source of **gingerol**, the primary
+bioactive compound responsible for its distinct aroma, flavor, and medicinal
+properties. Ginger is particularly valued for its high concentration of
+antioxidants, including gingerols, shogaols, zingerone, and paradols, which
 combat oxidative stress and inflammation in the body.
 
 ### Nutritional Profile  
 
-A typical 4 g of fresh ginger is about 2 teaspoons. Sources range from 5 g to 
-8 g per tablespoon depending on how finely it's chopped or grated, so 4 g falls 
+A typical 4 g of fresh ginger is about 2 teaspoons. Sources range from 5 g to
+8 g per tablespoon depending on how finely it's chopped or grated, so 4 g falls
 in the ½–⅔ of a tablespoon range.
 
 | **Nutrient**       | **Amount** |
@@ -56,10 +56,10 @@ in the ½–⅔ of a tablespoon range.
 | Manganese          |   0.008 mg |
 | Copper             |   0.008 mg |
 
-As you can see, 4 g is nutritionally negligible. It's essentially a flavoring 
-dose. The bioactive compounds (gingerols, shogaols) aren't listed in standard 
-nutrition labels, but at 4 g you'd get roughly **2 mg of total gingerols**, 
-which is in the range used in the nausea and anti-inflammatory studies 
+As you can see, 4 g is nutritionally negligible. It's essentially a flavoring
+dose. The bioactive compounds (gingerols, shogaols) aren't listed in standard
+nutrition labels, but at 4 g you'd get roughly **2 mg of total gingerols**,
+which is in the range used in the nausea and anti-inflammatory studies
 (typically 1–3 g of fresh ginger, or 250–500 mg of extract).
 
 ## Relief from Nausea and Digestive Support
@@ -126,10 +126,10 @@ rich in **gingerol** concentrated in the peel, which provides a sharp, peppery
 bite. Commercial powder is made from peeled ginger. A 2022 Food Chemistry study
 found that peeling removes 12–18% of total gingerols and up to 27% of shogaols,
 so the skin really is a meaningful loss if you're after those compounds. During
-dehydration, gingerol converts into **shogaol**, a compound that is not only 
-more pungent but also possesses a deeper, warmer heat. This chemical shift means 
-that ground ginger does not just taste "stronger;" it tastes fundamentally 
-different, with a resonant, spicy heat that lacks the citrusy brightness of the 
+dehydration, gingerol converts into **shogaol**, a compound that is not only
+more pungent but also possesses a deeper, warmer heat. This chemical shift means
+that ground ginger does not just taste "stronger;" it tastes fundamentally
+different, with a resonant, spicy heat that lacks the citrusy brightness of the
 fresh root.
 
 ### Substitution Ratios
@@ -186,20 +186,20 @@ The best method to preserve nutrients long-term is **freezing**. Unlike some
 vegetables, freezing **does not destroy** the anti-inflammatory compounds or
 antioxidants in ginger root; it effectively pauses degradation.
 
-* **Freezing (Best for Nutrient Retention):** Wash, dry, and store the root
+- **Freezing (Best for Nutrient Retention):** Wash, dry, and store the root
   **whole and unpeeled** in an airtight freezer bag. It lasts **6 to 8 months**.
   You can grate it directly from frozen, which minimizes oxidation and nutrient
   loss compared to thawing.
-* **Refrigeration (Short-Term):** For use within **3 to 4 weeks**, store 
+- **Refrigeration (Short-Term):** For use within **3 to 4 weeks**, store
   unpeeled ginger in an airtight container or resealable bag in the crisper drawer.
   Wrapping it in a **dry paper towel** first helps absorb excess moisture and
   prevents mold.
-* **Avoid Room Temperature:** Leaving ginger on the counter causes it to shrivel
+- **Avoid Room Temperature:** Leaving ginger on the counter causes it to shrivel
   and lose potency within **1 tp 2 weeks**.
 
 ### How to Dehydrate Ginger
 
-A convection oven is actually **better** than a standard oven because the fan 
+A convection oven is actually **better** than a standard oven because the fan
 gives you the even, circulating airflow a dehydrator provides.
 
 **Settings:**
@@ -233,14 +233,14 @@ jar in a cool, dark place; lasts 1–2 years.
 Ginger powder is highly sensitive to **moisture**, **light**, and **heat**,
 which rapidly degrade its essential oils and medicinal properties.
 
-* **Airtight & Dark:** Store in a **small, airtight glass jar** in a cool, dark
+- **Airtight & Dark:** Store in a **small, airtight glass jar** in a cool, dark
   pantry. Light and air are the primary enemies that cause flavor and nutrient
   loss.
-* **Moisture Control:** Never introduce wet spoons into the container. Clumping
+- **Moisture Control:** Never introduce wet spoons into the container. Clumping
   indicates moisture absorption, which leads to mold and nutrient breakdown.
-* **Shelf Life:** Properly stored, it retains potency for **2 to 3 years**. 
+- **Shelf Life:** Properly stored, it retains potency for **2 to 3 years**.
   While some sources suggest refrigeration to extend life, it is generally
-  unnecessary if the pantry is cool and increases the risk of condensation 
+  unnecessary if the pantry is cool and increases the risk of condensation
   clumping the powder.
 
 ## My Preferred Brand

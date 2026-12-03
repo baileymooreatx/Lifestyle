@@ -113,9 +113,9 @@ and *Pediococcus*. Each contributes unique functions:
 
 A notable **2024 randomized, double-blind clinical trial** in overweight
 participants found that regular kimchi consumption significantly increased
-_[Akkermansia muciniphila](../../Supplements/Akkermansia.md)_ (a bacterium 
-linked to a healthy [gut lining](../../Body/GutLumen.md) and anti-obesity 
-effects) while reducing *Proteobacteria* (associated with obesity and 
+_[Akkermansia muciniphila](../../Supplements/Akkermansia.md)_ (a bacterium
+linked to a healthy [gut lining](../../Body/GutLumen.md) and anti-obesity
+effects) while reducing *Proteobacteria* (associated with obesity and
 inflammation). Participants also showed a significant reduction in body fat
 mass.
 
@@ -188,7 +188,7 @@ kimchi) decreased **19 inflammatory proteins** over 17 weeks.
 | **Histamine intolerance** | Fermented foods contain histamines that can trigger allergic-like symptoms in sensitive individuals.                                                |
 | **Hypertension**          | People with high blood pressure should limit portions or choose low-sodium brands (300–400 mg/100 g).                                               |
 
-**Practical tips**: Aim for about **½ cup (80 g) per serving**, 1 to 3 
-servings per day. If sodium is a concern, rinsing kimchi briefly before eating 
-can reduce sodium by 20 to 30%, and making your own lets you control the salt 
+**Practical tips**: Aim for about **½ cup (80 g) per serving**, 1 to 3
+servings per day. If sodium is a concern, rinsing kimchi briefly before eating
+can reduce sodium by 20 to 30%, and making your own lets you control the salt
 level.

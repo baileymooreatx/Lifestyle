@@ -24,9 +24,9 @@
 
 # Salmon
 
-Salmon is a nutritional powerhouse, rich in omega-3 fatty acids (EPA and DHA), 
-high-quality complete protein, vitamin D, B vitamins (B12, B6, niacin), 
-selenium, potassium, and [astaxanthin](../../Supplements/Astaxanthin.md) (the 
+Salmon is a nutritional powerhouse, rich in omega-3 fatty acids (EPA and DHA),
+high-quality complete protein, vitamin D, B vitamins (B12, B6, niacin),
+selenium, potassium, and [astaxanthin](../../Supplements/Astaxanthin.md) (the
 powerful antioxidant that gives salmon its pink color).
 
 Key health benefits include:
@@ -203,7 +203,7 @@ Salmon is an **excellent source of vitamin B12**, which is essential for:
 - **DNA synthesis**
 - Preventing **megaloblastic anemia**
 
-A 2022 randomized controlled trial confirmed that salmon-based protein 
+A 2022 randomized controlled trial confirmed that salmon-based protein
 **reliably increases serum B12 and selenium concentrations**. Niacin (B3)
 supports energy metabolism and cardiovascular health, while B6 plays roles in
 neurotransmitter synthesis.
@@ -236,7 +236,7 @@ radicals.
 - A 2022 study (Lu et al., *PubMed*) found that **two servings of salmon per
   week over five weeks** significantly elevated plasma astaxanthin levels in
   humans
-- Wild-caught salmon contains **2 to 4 times more astaxanthin** than farmed 
+- Wild-caught salmon contains **2 to 4 times more astaxanthin** than farmed
   varieties (wild sockeye: ~3–4 mg per 100 g)
 - **Cooking does not destroy it**. A 2022 study confirmed baking had no
   significant effect on astaxanthin concentrations
@@ -285,7 +285,7 @@ higher ALA and arachidonic acid.
 
 - **Serving size:** The FDA and American Heart Association recommend **two 3.5
   oz (100 g) servings per week** of fatty fish
-- **Cooking methods:** Baking, grilling, steaming, and pan-searing retain 
+- **Cooking methods:** Baking, grilling, steaming, and pan-searing retain
   **70–85% of EPA and DHA** — standard cooking doesn't meaningfully degrade the
   nutrients
 - **Frozen vs. fresh:** **Flash-freezing at sea** locks in omega-3s with no

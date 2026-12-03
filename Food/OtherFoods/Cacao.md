@@ -31,9 +31,9 @@
 
 # Cacao
 
-Cacao is a nutrient-dense [superfood](../Superfood.md) derived from the seeds of 
-the Theobroma cacao tree. Unlike processed chocolate, raw cacao powder retains a 
-high concentration of vitamins, minerals, and antioxidants because it is 
+Cacao is a nutrient-dense [superfood](../Superfood.md) derived from the seeds of
+the Theobroma cacao tree. Unlike processed chocolate, raw cacao powder retains a
+high concentration of vitamins, minerals, and antioxidants because it is
 processed at low temperatures.
 
 ## Nutritional Profile
@@ -41,15 +41,15 @@ processed at low temperatures.
 A standard serving of **100 g of cacao powder** is exceptionally rich in the
 following nutrients.
 
-* **Magnesium**: ~395 mg (vital for muscle function and energy production)
-* **Iron**: ~2.7 to 13.9 mg (essential for oxygen transport and preventing
+- **Magnesium**: ~395 mg (vital for muscle function and energy production)
+- **Iron**: ~2.7 to 13.9 mg (essential for oxygen transport and preventing
   anemia)
-* **Fiber**: ~33 g (supports digestion and satiety)
-* **Protein**: ~21 g
-* **Potassium**: ~900 mg (supports heart health and blood pressure regulation)
-* **Calcium**: ~92 mg
-* **B Vitamins**: High in B1 (Thiamine) and B2 (Riboflavin)
-* **Theobromine**: ~2057 mg (a mild stimulant and vasodilator)
+- **Fiber**: ~33 g (supports digestion and satiety)
+- **Protein**: ~21 g
+- **Potassium**: ~900 mg (supports heart health and blood pressure regulation)
+- **Calcium**: ~92 mg
+- **B Vitamins**: High in B1 (Thiamine) and B2 (Riboflavin)
+- **Theobromine**: ~2057 mg (a mild stimulant and vasodilator)
 
 It also contains significant amounts of zinc, copper, phosphorus, and selenium.
 Notably, cacao contains over **300 different chemical compounds**, including
@@ -70,11 +70,11 @@ The flavanols in cacao stimulate the production of **nitric oxide**, which
 relaxes blood vessels (vasodilation) and improves blood flow. This mechanism
 helps:
 
-* **Lower blood pressure**: Studies suggest regular consumption can reduce
+- **Lower blood pressure**: Studies suggest regular consumption can reduce
   hypertension.
-* **Improve cholesterol**: It may lower LDL ("bad") cholesterol and prevent
+- **Improve cholesterol**: It may lower LDL ("bad") cholesterol and prevent
   plaque formation in arteries.
-* **Reduce clot risk**: Improved circulation lowers the likelihood of
+- **Reduce clot risk**: Improved circulation lowers the likelihood of
   thrombosis, stroke, and heart attack.
 
 ## Brain Function and Mood Enhancement
@@ -82,32 +82,32 @@ helps:
 Cacao acts as a neuroprotective agent and mood booster through several
 pathways.
 
-* **Cognitive Function**: Flavanols increase blood flow to the brain,
+- **Cognitive Function**: Flavanols increase blood flow to the brain,
   potentially improving memory, processing speed, and reducing the risk of
   neurodegenerative diseases like Alzheimer’s.
-* **Mood Regulation**: It contains **phenylethylamine (PEA)**, often called
+- **Mood Regulation**: It contains **phenylethylamine (PEA)**, often called
   the "love drug," which stimulates endorphin release. It is also rich in
   **tryptophan**, a precursor to **serotonin**, helping to alleviate symptoms of
   depression and anxiety.
-* **Stimulants**: Compounds like **theobromine** and caffeine provide a
+- **Stimulants**: Compounds like **theobromine** and caffeine provide a
   sustained energy boost without the jitteriness often associated with coffee.
 
 ## Blood Sugar and Weight Management
 
 Despite its rich taste, unsweetened cacao can support metabolic health.
 
-* **Insulin Sensitivity**: Compounds in cacao may slow carbohydrate digestion
+- **Insulin Sensitivity**: Compounds in cacao may slow carbohydrate digestion
   and improve insulin secretion, lowering the risk of type 2 diabetes.
-* **Satiety**: High fiber content and compounds that regulate insulin help
+- **Satiety**: High fiber content and compounds that regulate insulin help
   increase feelings of fullness, potentially reducing overall calorie intake and
   cravings.
 
 ## Skin Health and Gut Support
 
-* **Skin**: Flavanols improve skin hydration, density, and blood flow, offering
+- **Skin**: Flavanols improve skin hydration, density, and blood flow, offering
   protection against UV-induced damage and reducing signs of aging like
   wrinkles.
-* **Gut Health**: Cacao polyphenols act as **prebiotics**, feeding beneficial
+- **Gut Health**: Cacao polyphenols act as **prebiotics**, feeding beneficial
   gut bacteria (like *Bifidobacteria* and *Lactobacilli*) while inhibiting
   harmful bacteria, thus supporting a healthy microbiome and immune function.
 
@@ -117,30 +117,30 @@ To maximize benefits, choose **raw, organic cacao powder** or **cacao nibs**, as
 high-heat processing (used for standard cocoa) can destroy up to 90% of the
 flavonols.
 
-* **Recommended Dosage**: Approximately **2 teaspoons (10 to 20g) of cacao
+- **Recommended Dosage**: Approximately **2 teaspoons (10 to 20g) of cacao
   powder**
   or **40g of dark chocolate (70%+ cacao)** per day.
-* **Preparation Ideas**:
-    * **Smoothies**: Blend with banana, almond milk, and dates.
-    * **Hot Elixir**: Whisk into warm plant-based milk with cinnamon and a touch
-      of honey.
-    * **Toppings**: Sprinkle nibs or powder over oatmeal, yogurt, or fruit
-      salads.
-    * **Baking**: Substitute regular cocoa powder with raw cacao in brownies or
-      energy balls.
+- **Preparation Ideas**:
+  - **Smoothies**: Blend with banana, almond milk, and dates.
+  - **Hot Elixir**: Whisk into warm plant-based milk with cinnamon and a touch
+    of honey.
+  - **Toppings**: Sprinkle nibs or powder over oatmeal, yogurt, or fruit
+    salads.
+  - **Baking**: Substitute regular cocoa powder with raw cacao in brownies or
+    energy balls.
 
 ## Important Considerations
 
 While highly beneficial, moderation is key due to its potency.
 
-* **Stimulants**: Cacao contains caffeine and theobromine. Sensitive individuals
+- **Stimulants**: Cacao contains caffeine and theobromine. Sensitive individuals
   or those with tachycardia should avoid consuming it late in the day to prevent
   sleep disruption.
-* **Toxicity to Pets**: Theobromine is **highly toxic to dogs and cats**; keep
+- **Toxicity to Pets**: Theobromine is **highly toxic to dogs and cats**; keep
   cacao products strictly away from pets.
-* **Kidney Stones**: Cacao is high in oxalates, which may contribute to kidney
+- **Kidney Stones**: Cacao is high in oxalates, which may contribute to kidney
   stone formation in susceptible individuals.
-* **Allergies**: Though rare, some individuals may have allergies to cacao or
+- **Allergies**: Though rare, some individuals may have allergies to cacao or
   cross-contaminants like nuts or dairy.
 
 ## Cacao vs. Cocoa
@@ -154,12 +154,12 @@ significantly alters their chemical profile.
 
 The distinction is defined by how the beans are treated after fermentation.
 
-* **Cacao (Raw/Minimally Processed)**: The beans are cold-pressed or roasted at
+- **Cacao (Raw/Minimally Processed)**: The beans are cold-pressed or roasted at
   low temperatures (typically below 42°C / 107°F). This "raw" method preserves
   the living enzymes and prevents the degradation of heat-sensitive nutrients.
   The fat (cacao butter) is often left intact or separated mechanically without
   chemical solvents.
-* **Cocoa (Roasted/Processed)**: The beans are roasted at high temperatures
+- **Cocoa (Roasted/Processed)**: The beans are roasted at high temperatures
   (often exceeding 135°C / 275°F). This process develops the classic chocolate
   aroma but destroys many enzymes. Cocoa is frequently **alkalized**
   (Dutch-processed), where an alkaline solution is added to neutralize acidity,
@@ -187,12 +187,12 @@ approximately **26,000**.
 
 The processing method dictates the flavor profile and culinary application.
 
-* **Cacao**: Has an **intense, bitter, and earthy** taste with fruity
+- **Cacao**: Has an **intense, bitter, and earthy** taste with fruity
   undertones. Because it is acidic and potent, it is best used in **raw
   desserts**, smoothies, elixirs, and recipes where its bitterness can be
   balanced by natural sweeteners like dates or honey. It does not react well
   with baking soda in traditional baking unless acid is added.
-* **Cocoa**: Offers a **milder, smoother, and sweeter** flavor with classic
+- **Cocoa**: Offers a **milder, smoother, and sweeter** flavor with classic
   "chocolatey" notes. Dutch-processed cocoa is neutral in pH, making it ideal
   for
   **baking** (cakes, brownies) where it reacts predictably with baking powder.
@@ -200,10 +200,10 @@ The processing method dictates the flavor profile and culinary application.
 
 ### Which Should You Choose?
 
-* **Choose Cacao** if your priority is **maximum health benefits**, such as
+- **Choose Cacao** if your priority is **maximum health benefits**, such as
   boosting antioxidant intake, improving mood, or following a raw food diet. It
   is the superior choice for functional nutrition.
-* **Choose Cocoa** if your priority is **flavor and texture** for traditional
+- **Choose Cocoa** if your priority is **flavor and texture** for traditional
   baking or if you prefer a less bitter taste. Natural (non-alkalized) cocoa is
   a good middle ground, offering better nutrient retention than Dutch-processed
   varieties while maintaining a familiar flavor.
@@ -217,10 +217,10 @@ last **up to 2 years**.
 
 ### Prerequisites
 
-* **Containers**: Airtight glass jars (preferably amber/dark) or ceramic
+- **Containers**: Airtight glass jars (preferably amber/dark) or ceramic
   containers with seals
-* **Environment**: A cool, dark pantry or cupboard with stable temperatures
-* **Optional**: Silica gel packets (desiccants) for humidity control; oxygen
+- **Environment**: A cool, dark pantry or cupboard with stable temperatures
+- **Optional**: Silica gel packets (desiccants) for humidity control; oxygen
   absorbers for long-term storage
 
 ### Storage Instructions
@@ -229,8 +229,8 @@ last **up to 2 years**.
    beans into an **airtight, opaque container**. Glass or ceramic is ideal as
    plastic can absorb odors and transfer them to the cacao.
 2. **Control the Environment**: Place the container in a **cool, dry, and dark
-   location** with a temperature between **59 to 65°F (15 to 18°C)**. Avoid 
-   areas near stoves, ovens, or direct sunlight, as heat and UV rays degrade 
+   location** with a temperature between **59 to 65°F (15 to 18°C)**. Avoid
+   areas near stoves, ovens, or direct sunlight, as heat and UV rays degrade
    flavanols and antioxidants.
 3. **Manage Moisture and Air**: Ensure the lid is sealed tightly after every use
    to prevent oxidation and moisture absorption, which cause mold and nutrient
@@ -266,10 +266,10 @@ from clumping into a solid block:
 
 Cacao powder can be frozen to extend shelf life from **12 months to 2 years**.
 
-* **Container**: Use a rigid, **airtight, moisture-proof container** (glass or
+- **Container**: Use a rigid, **airtight, moisture-proof container** (glass or
   high-quality plastic) rather than flexible bags to prevent crushing and odor
   absorption.
-* **Usage**: Scoop out the needed amount while frozen or let the container thaw
+- **Usage**: Scoop out the needed amount while frozen or let the container thaw
   completely before opening to avoid condensation forming on the cold powder,
   which causes clumping.
 
@@ -280,9 +280,9 @@ Cacao powder can be frozen to extend shelf life from **12 months to 2 years**.
 The greatest risk when freezing cacao is **moisture**. When removing cacao from
 the freezer.
 
-* **Thaw Slowly**: Allow the sealed container to reach **room temperature**
+- **Thaw Slowly**: Allow the sealed container to reach **room temperature**
   before opening.
-* **Avoid Temperature Shock**: Opening a cold container in a warm room causes
+- **Avoid Temperature Shock**: Opening a cold container in a warm room causes
   immediate condensation, introducing water that leads to **mold** and nutrient
   degradation.
 

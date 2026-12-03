@@ -80,14 +80,14 @@ The cardiovascular risk isn't just "sugar → weight gain → heart disease." Th
 are direct metabolic pathways:
 
 - **Calorie-for-calorie, added sugar is worse than starch.** Research shows that
-  added sugars increase fasting insulin, fasting glucose, and 
-  [insulin resistance](../Body/InsulinResistance.md) more than an equivalent 
-  caloric load of starch or glucose. This is especially true of the fructose 
+  added sugars increase fasting insulin, fasting glucose, and
+  [insulin resistance](../Body/InsulinResistance.md) more than an equivalent
+  caloric load of starch or glucose. This is especially true of the fructose
   component.
 - **Risk scales with intake.** A major NHANES analysis found:
-    - 10–24.9% of calories from added sugar → **30% higher risk** of
-      cardiovascular death
-    - ≥25% of calories from added sugar → **2.75× higher risk**
+  - 10–24.9% of calories from added sugar → **30% higher risk** of
+    cardiovascular death
+  - ≥25% of calories from added sugar → **2.75× higher risk**
 - **Sugary drinks carry outsized risk.** A Harvard study found that adding just
   **one sugary drink per day** was associated with an ~18% increased risk of
   cardiovascular disease, independent of exercise level.

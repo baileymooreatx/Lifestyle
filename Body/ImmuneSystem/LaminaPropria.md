@@ -3,12 +3,12 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Lamina Propria (LP)](#lamina-propria-lp)
-    - [Position in the Gut Wall](#position-in-the-gut-wall)
-    - [Composition](#composition)
-    - [Immune Cell Residency (GALT Effector Site)](#immune-cell-residency-galt-effector-site)
-    - [Two Functional Modes](#two-functional-modes)
-    - [Connection to Prior Topics](#connection-to-prior-topics)
-    - [One-Line Summary](#one-line-summary)
+  - [Position in the Gut Wall](#position-in-the-gut-wall)
+  - [Composition](#composition)
+  - [Immune Cell Residency (GALT Effector Site)](#immune-cell-residency-galt-effector-site)
+  - [Two Functional Modes](#two-functional-modes)
+  - [Connection to Prior Topics](#connection-to-prior-topics)
+  - [One-Line Summary](#one-line-summary)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -21,7 +21,7 @@ epithelial cell faces.
 
 ### Position in the Gut Wall
 
-```
+```text
 Lumen
   ↓
 Mucus layer

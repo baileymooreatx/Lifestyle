@@ -37,7 +37,7 @@
 Coriander seeds (Coriandrum sativum) are nutrient-dense spices, offering
 significant amounts of dietary fiber, essential minerals, and vitamins per 100
 grams. They are particularly notable for their high mineral content, including
-**iron** (providing up to 204% of the Daily Value), **calcium** (71% DV), and 
+**iron** (providing up to 204% of the Daily Value), **calcium** (71% DV), and
 **magnesium** (83% DV).
 
 ## Nutritional Profile  
@@ -92,9 +92,9 @@ effective in preventing and managing anemia.
 ## Specific Benefits for Women and Men
 
 For women, coriander seeds may help regulate menstrual cycles, reduce heavy
-flow, and alleviate symptoms of Polycystic Ovary Syndrome (PCOS). For men, the 
-zinc content supports reproductive health and sperm generation. Both genders 
-benefit from the seeds' ability to enhance skin health, reduce acne, and 
+flow, and alleviate symptoms of Polycystic Ovary Syndrome (PCOS). For men, the
+zinc content supports reproductive health and sperm generation. Both genders
+benefit from the seeds' ability to enhance skin health, reduce acne, and
 promote hair growth due to their antimicrobial and nutrient-rich profile.
 
 ## Impact of Cooking on Nutrient Profile
@@ -108,16 +108,16 @@ specific effects depend on the method used (roasting, boiling, or grinding).
 Roasting is the most common culinary preparation and has a **minimal negative
 impact** on the seed's functional quality.
 
-* **Retention of Bioactives:** Studies indicate that roasting does not
+- **Retention of Bioactives:** Studies indicate that roasting does not
   significantly alter the profile of bioactive constituents. The primary fatty
   acid, **tripetroselinin**, and essential oils like **linalool** remain stable
   in both raw and roasted seeds.
-* **Enhanced Antioxidant Activity:** Contrary to the assumption that heat
+- **Enhanced Antioxidant Activity:** Contrary to the assumption that heat
   destroys antioxidants, controlled roasting (or microwave heating) can actually
   **increase** the total phenol content and antioxidant activity compared to raw
   seeds. This is likely due to the release of bound phenolic compounds from the
   seed matrix.
-* **Flavor and Digestibility:** Heat releases essential oils, intensifying the
+- **Flavor and Digestibility:** Heat releases essential oils, intensifying the
   aroma and nutty flavor. It also breaks down tough cellular structures, making
   the seeds easier to digest and the nutrients more accessible to the body.
 
@@ -126,15 +126,15 @@ impact** on the seed's functional quality.
 Boiling coriander seeds (often used for teas or "coriander water") involves a
 trade-off between extraction and heat sensitivity.
 
-* **Nutrient Leaching:** This method effectively extracts water-soluble
+- **Nutrient Leaching:** This method effectively extracts water-soluble
   vitamins (like **vitamin C** and B vitamins) and minerals into the liquid,
   making them highly bioavailable for absorption. However, the solid seeds
   retain less of these specific nutrients after boiling.
-* **Heat Sensitivity:** Prolonged boiling can degrade heat-sensitive compounds.
+- **Heat Sensitivity:** Prolonged boiling can degrade heat-sensitive compounds.
   While minerals remain stable, extended exposure to high heat may slightly
   reduce the potency of certain volatile essential oils and heat-labile vitamins
   compared to short steeping or cold soaking.
-* **Therapeutic Use:** Despite minor nutrient loss, boiled coriander water is
+- **Therapeutic Use:** Despite minor nutrient loss, boiled coriander water is
   highly valued in traditional medicine for its ability to deliver
   anti-inflammatory and digestive compounds in a readily absorbable liquid form.
 
@@ -197,15 +197,15 @@ minerals with minimal digestive effort.
 
 ### Recommended Daily Dosage
 
-For most adults, the safe daily intake is **1 to 2 teaspoons (approximately 
+For most adults, the safe daily intake is **1 to 2 teaspoons (approximately
 5 to 10 grams)** of whole or ground seeds.  
 
-* **Culinary Use:** Consuming up to **2 to 3 teaspoons (4 to 6 grams)** daily as part
+- **Culinary Use:** Consuming up to **2 to 3 teaspoons (4 to 6 grams)** daily as part
   of meals is generally considered safe.
-* **Medicinal Use:** For specific health goals like blood sugar management or
+- **Medicinal Use:** For specific health goals like blood sugar management or
   digestion, studies typically utilize **1 to 2 teaspoons (2 to 4 grams)** of ground
   seeds or an equivalent tea infusion.
-* **Maximum Threshold:** It is advisable not to exceed **4 teaspoons (8 grams)**
+- **Maximum Threshold:** It is advisable not to exceed **4 teaspoons (8 grams)**
   per day. Intake beyond this amount significantly increases the risk of
   digestive distress and potential organ stress.
 
@@ -213,33 +213,33 @@ For most adults, the safe daily intake is **1 to 2 teaspoons (approximately
 
 Exceeding the recommended daily limit can lead to several adverse reactions:
 
-* **Digestive Distress:** High doses act as a laxative, potentially causing
+- **Digestive Distress:** High doses act as a laxative, potentially causing
   diarrhea, stomach cramping, nausea, and vomiting.
-* **Hypotension (Low Blood Pressure):** Due to their blood-pressure-lowering
+- **Hypotension (Low Blood Pressure):** Due to their blood-pressure-lowering
   properties, excessive intake can cause dizziness, fatigue, or fainting in
   individuals who already have low blood pressure or are on antihypertensive
   medication.
-* **Hypoglycemia:** Coriander seeds enhance insulin sensitivity; overconsumption
+- **Hypoglycemia:** Coriander seeds enhance insulin sensitivity; overconsumption
   alongside diabetes medication can drop blood sugar levels dangerously low.
-* **Liver and Kidney Strain:** While beneficial in moderation, very high doses
+- **Liver and Kidney Strain:** While beneficial in moderation, very high doses
   over prolonged periods may stress liver enzymes and kidney function due to the
   concentration of bioactive compounds.
-* **Photosensitivity:** Large amounts may increase skin sensitivity to sunlight,
+- **Photosensitivity:** Large amounts may increase skin sensitivity to sunlight,
   raising the risk of sunburn or rashes.
 
 ## Safety Considerations  
 
 Certain groups must restrict or avoid high intakes:
 
-* **Pregnant Women:** High medicinal doses (such as concentrated teas or
+- **Pregnant Women:** High medicinal doses (such as concentrated teas or
   supplements) should be avoided. Compounds in the seeds may stimulate uterine
   contractions or affect hormone levels (progesterone), posing a risk of
   miscarriage. Culinary amounts in food are generally safe, but therapeutic
   doses require medical consultation.
-* **Surgery Patients:** Consumption should stop at least **two weeks before
+- **Surgery Patients:** Consumption should stop at least **two weeks before
   scheduled surgery** due to the risk of excessive bleeding and interference
   with blood sugar control during and after the procedure.
-* **Medication Interactions:** Individuals taking **anticoagulants (blood
+- **Medication Interactions:** Individuals taking **anticoagulants (blood
   thinners)**, **antiplatelet drugs**, or **diabetes medications** must consult
   a doctor, as coriander seeds can amplify the effects of these drugs, leading
   to bleeding risks or hypoglycemia.
@@ -248,7 +248,7 @@ Certain groups must restrict or avoid high intakes:
 
 To maximize the nutritional value and shelf life of coriander seeds, storage
 conditions must minimize exposure to **light**, **heat**, **air**, and
-**moisture**. The form of the spice (whole vs. ground) dictates the strictness 
+**moisture**. The form of the spice (whole vs. ground) dictates the strictness
 of these requirements.
 
 ### Whole Seeds: The Gold Standard
@@ -256,14 +256,14 @@ of these requirements.
 Whole coriander seeds are the most stable form, acting as their own natural
 protective containers.
 
-* **Shelf Life:** When stored correctly, whole seeds retain peak flavor and
+- **Shelf Life:** When stored correctly, whole seeds retain peak flavor and
   antioxidant potency for **18 to 24 months** (up to 3 to 4 years for safety, though
   quality declines).
-* **Nutrient Retention:** The hard seed coat protects volatile essential oils
+- **Nutrient Retention:** The hard seed coat protects volatile essential oils
   (like **linalool**) and polyphenols from oxidation. Studies show whole seeds
   maintain significantly higher levels of these bioactive compounds compared to
   pre-ground versions over time.
-* **Storage Method:** Keep in an **opaque, airtight glass jar** in a cool, dark
+- **Storage Method:** Keep in an **opaque, airtight glass jar** in a cool, dark
   pantry (below 70°F / 21°C). Avoid clear glass containers on countertops where
   light can degrade the oils.
 
@@ -272,12 +272,12 @@ protective containers.
 Once seeds are ground, the protective shell is broken, exposing the inner oils
 to rapid degradation.
 
-* **Shelf Life:** Ground coriander loses **40 to 50% of its aromatic intensity and
+- **Shelf Life:** Ground coriander loses **40 to 50% of its aromatic intensity and
   antioxidant capacity within 3 to 6 months**.
-* **Nutrient Loss:** Exposure to air causes immediate oxidation of volatile
+- **Nutrient Loss:** Exposure to air causes immediate oxidation of volatile
   compounds. While macronutrients (fiber, protein) remain stable, the
   therapeutic essential oils and delicate vitamins degrade quickly.
-* **Storage Method:** Store in an **airtight container in the freezer** to
+- **Storage Method:** Store in an **airtight container in the freezer** to
   extend usability up to **12 months**. If kept in the pantry, use within 6
   months. Never store near the stove or oven, as heat accelerates nutrient loss.
 

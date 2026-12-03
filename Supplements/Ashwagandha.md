@@ -58,9 +58,9 @@ Here is the nutritional profile for Ashwagandha Root Powder.
 | **Calcium**       | 23 mg     | 0.23 mg            |
 | **Vitamin C**     | 3.7 mg    | 0.04 mg            |
 
-The macronutrient and micronutrient content is negligible at typical supplement 
-doses (300–600 mg). The value of ashwagandha comes almost entirely from its 
-**phytochemicals** — withanolides, alkaloids, flavonoids, and saponins — rather 
+The macronutrient and micronutrient content is negligible at typical supplement
+doses (300–600 mg). The value of ashwagandha comes almost entirely from its
+**phytochemicals** — withanolides, alkaloids, flavonoids, and saponins — rather
 than from vitamins or minerals.
 
 ## Brands
@@ -118,8 +118,8 @@ whether you want the larger evidence base (KSM-66) or the higher potency per mg
 | **Sensoril** | ~10% (root + leaf) | **125–250 mg/day** | More sedating; good for evening/sleep  |
 | **Shoden**   | ~35% (root + leaf) | **120 mg/day**     | Highest concentration; smallest dose   |
 
-**Start low:** Take 300 mg KSM-66 (or 125 mg Sensoril) once daily for 1 to 2 
-weeks to assess tolerance, then increase to the full target dose if no GI upset 
+**Start low:** Take 300 mg KSM-66 (or 125 mg Sensoril) once daily for 1 to 2
+weeks to assess tolerance, then increase to the full target dose if no GI upset
 or drowsiness.
 
 ## Timing

@@ -55,12 +55,12 @@ A few specific commercial examples for reference:
 weeks, with full benefit at 4 to 8 weeks. Herbalists generally recommend
 courses of 6 to 12 weeks, **with breaks**.
 
-## Beaks 
- 
+## Beaks
+
 The general convention in Western herbalism for a venotonic of this profile is:
 
-* 1 or 2 weeks off after a 6 to 12-week course (most common)
-* Up to 3 or 4 weeks if the course was on the longer end (12 weeks) or if you're
+- 1 or 2 weeks off after a 6 to 12-week course (most common)
+- Up to 3 or 4 weeks if the course was on the longer end (12 weeks) or if you're
   combining it with other astringent/tonic herbs
 
 The rationale is to let the venous tone "set" without the herb driving it, and
@@ -73,11 +73,11 @@ Bottom line: There's no evidence-based standard. A reasonable default is 1–2
 weeks off per 6–12 weeks on, adjusted by how your symptoms respond. A
 practitioner can fine-tune this based on your specific situation.
 
-**Important caveat:** 
+**Important caveat:**
 
-As noted before, no controlled trials have established an evidence-based dose. 
-These are traditional/practitioner ranges only. If you're considering use, a 
-qualified herbalist or healthcare provider can help tailor the dose to your 
+As noted before, no controlled trials have established an evidence-based dose.
+These are traditional/practitioner ranges only. If you're considering use, a
+qualified herbalist or healthcare provider can help tailor the dose to your
 situation.
 
 ## Stone Root Tea  

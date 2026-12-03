@@ -3,7 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [T Cells](#t-cells)
-    - [Development in the Thymus](#development-in-the-thymus)
+  - [Development in the Thymus](#development-in-the-thymus)
   - [The T Cell Receptor (TCR)](#the-t-cell-receptor-tcr)
   - [Three Signals Required for Activation](#three-signals-required-for-activation)
   - [Major Subsets & Functions](#major-subsets--functions)
@@ -16,11 +16,11 @@
 
 # T Cells
 
-**T cells** (T lymphocytes) are the central orchestrators of **adaptive 
-immunity**. They originate in the **bone marrow** (like B cells) but mature in 
-the **[thymus](https://my.clevelandclinic.org/health/body/23016-thymus)**, hence 
-the "T." They cannot recognize free-floating antigens; they require peptides to 
-be **presented on MHC molecules** by another cell, 
+**T cells** (T lymphocytes) are the central orchestrators of **adaptive
+immunity**. They originate in the **bone marrow** (like B cells) but mature in
+the **[thymus](https://my.clevelandclinic.org/health/body/23016-thymus)**, hence
+the "T." They cannot recognize free-floating antigens; they require peptides to
+be **presented on MHC molecules** by another cell,
 making them inherently "cell-to-cell" communicators.
 
 ### Development in the Thymus
@@ -34,8 +34,8 @@ Thymic progenitors, from bone marrow, undergo a stepwise maturation.
 3. **Single-positive** → CD4⁺ (recognize MHC II) or CD8⁺ (recognize MHC I)
 4. Exit to peripheral lymphoid organs as **naïve T cells**
 
-This selection process is the immune system's "fingerprint" system. It is what 
-prevents most T cells from attacking the body's own tissues. When it fails → 
+This selection process is the immune system's "fingerprint" system. It is what
+prevents most T cells from attacking the body's own tissues. When it fails →
 **[autoimmunity](AutoImmunity.md)** (rheumatoid arthritis, lupus, etc.).
 
 ## The T Cell Receptor (TCR)

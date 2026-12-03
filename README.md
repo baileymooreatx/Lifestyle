@@ -13,10 +13,10 @@
 
 # Lifestyle  
 
-Ideas about how to improve health and wellbeing.   
+Ideas about how to improve health and wellbeing.  
 
-I found all of this information on the internet. The bulk of it came from 
-AI chatbots, so **caveat emptor**.   
+I found all of this information on the internet. The bulk of it came from
+AI chatbots, so **caveat emptor**.  
 
 - Pros and cons of drinking [Alkaline Water](Food/OtherFoods/AlkalineWater.md)
 - Measure [Blood Pressure](Body/BloodPressure.md) correctly
@@ -33,11 +33,11 @@ AI chatbots, so **caveat emptor**.
 
 - [Anti-inflammatory foods](Food/Anti-inflammatoryFoods.md) prevent disease  
 - [Eat more plants](Food/Eat30Plants.md) each week to improve health and the gut
-  [microbiome](./Body/Microbiome.md)    
+  [microbiome](./Body/Microbiome.md)  
 - Food and Drug Administration (FDA) [Nutrition Label Daily Values](Food/NutritionLabelDailyValues.md)
 - [High protein](Food/Protein/ProteinRichPlantFoods.md) foods not derived from animals
 - Improve [liver health](Body/Liver.md)  
-- How do [Non-Nutritive Sweeteners](Food/OtherFoods/Sweeteners.md) effect 
+- How do [Non-Nutritive Sweeteners](Food/OtherFoods/Sweeteners.md) effect
   insulin levels in the blood?
 - Healthy [nut](Food/Nuts/Nuts.md) choices and nuts to avoid  
 - [Peppers are fruit, but bananas are berries](Food/PlantClassification.md)
@@ -51,12 +51,12 @@ AI chatbots, so **caveat emptor**.
 
 ### Avoid these to improve your health  
 - [Added Sugar](./Avoid/Sugar.md) especially in beverages
-- [Alcohol](./Avoid/Alcohol.md) is a poison that hijacks your liver 
+- [Alcohol](./Avoid/Alcohol.md) is a poison that hijacks your liver
 - [Fried Foods](./Avoid/FriedFood.md)  
 - [Processed Meats](./Avoid/ProcessedMeat.md)  
 - [Refined carbohydrates](./Avoid/RefinedCarbohydrate.md)  
 - Excess [Salt](./Avoid/Salt.md) - more than 2,300 mg per day  
-- [Ultra-processed Foods](./Avoid/Ultra-processedFood.md) are food-like substances that are **considered 
+- [Ultra-processed Foods](./Avoid/Ultra-processedFood.md) are food-like substances that are **considered
   harmful**, more so than GOTO.  
 
 ## Weight Loss  
@@ -83,7 +83,7 @@ Summaries of books about health and wellness
 
 ## Dr. Eric Berg, DC
 
-From the YouTube channel of 
+From the YouTube channel of
 [Dr. Eric Berg](https://www.youtube.com/channel/UC3w193M5tYPJqF0Hi-7U-2g)  
 
 - [Recommended daily routine](Frameworks/DrEricBergDailyRoutine.md)  

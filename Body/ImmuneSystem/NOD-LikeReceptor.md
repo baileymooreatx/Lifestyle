@@ -13,24 +13,24 @@
 
 # NOD-Like Receptors (NLRs)
 
-**NLRs** are a family of **[cytosolic](Cytosol.md) pattern recognition 
-receptors** that detect microbial products, pathogen-associated molecular 
-Patterns (PAMPs), and host danger signals, damage-associated molecular 
-patterns (DAMPs), **inside** the cell, complementing the membrane-bound 
-[Toll-like receptors (TLRs)](Troll-LikeReceptor.md). They are sometimes called 
-**NACHT** (Nucleotide-binding domain, domain with **A**mino-acid repeats, 
+**NLRs** are a family of **[cytosolic](Cytosol.md) pattern recognition
+receptors** that detect microbial products, pathogen-associated molecular
+Patterns (PAMPs), and host danger signals, damage-associated molecular
+patterns (DAMPs), **inside** the cell, complementing the membrane-bound
+[Toll-like receptors (TLRs)](Troll-LikeReceptor.md). They are sometimes called
+**NACHT** (Nucleotide-binding domain, domain with **A**mino-acid repeats,
 **C**ysteine-**H**is-**T**hreonine) and **LRR** (Leucine-Rich Repeat) proteins.  
 
-**NOD** stands for "Nucleotide-binding and Oligomerization Domain." It refers to 
-the central domain of NLR proteins that binds ATP/GTP and drives ATP-dependent 
-**self-oligomerization** — the molecular "switch" that toggles the receptor from 
-an inactive monomer to an active oligomer capable of recruiting downstream 
-signaling partners (e.g., ASC for inflammasome assembly, or RIP2 for NF-κB 
+**NOD** stands for "Nucleotide-binding and Oligomerization Domain." It refers to
+the central domain of NLR proteins that binds ATP/GTP and drives ATP-dependent
+**self-oligomerization** — the molecular "switch" that toggles the receptor from
+an inactive monomer to an active oligomer capable of recruiting downstream
+signaling partners (e.g., ASC for inflammasome assembly, or RIP2 for NF-κB
 activation).
 
-The broader structural name for this domain is **NACHT** (NAIP, CIITA, HET-E, 
-TP1 — the four founding proteins in which this nucleotide-binding/oligomerization 
-motif was first identified). So "NOD domain" and "NACHT domain" are used 
+The broader structural name for this domain is **NACHT** (NAIP, CIITA, HET-E,
+TP1 — the four founding proteins in which this nucleotide-binding/oligomerization
+motif was first identified). So "NOD domain" and "NACHT domain" are used
 interchangeably.
 
 ## Structure
@@ -92,8 +92,8 @@ All NLRs share a common three-part architecture:
 ## Connection to the Microbiome
 
 NOD1 and NOD2 are expressed heavily in **intestinal epithelial cells** and
-directly sense bacterial peptidoglycan from the [gut lumen](../GutLumen.md), 
-making them a key molecular bridge between the microbiome and host immunity. A 
-healthy microbiome provides a steady "low-grade" peptidoglycan signal that keeps 
-NOD1/2 tone appropriate; dysbiosis (antibiotics, pathogenic overgrowth) disrupts 
+directly sense bacterial peptidoglycan from the [gut lumen](../GutLumen.md),
+making them a key molecular bridge between the microbiome and host immunity. A
+healthy microbiome provides a steady "low-grade" peptidoglycan signal that keeps
+NOD1/2 tone appropriate; dysbiosis (antibiotics, pathogenic overgrowth) disrupts
 this and can drive chronic intestinal inflammation.

@@ -249,7 +249,7 @@ portal vein, then enters systemic circulation. There it:
 This is one of the most clinically relevant systemic roles:
 
 - **Incretin secretion:** butyrate stimulates
-  [**GLP-1** and **PYY**](./SatietyHormones.md) release from enteroendocrine 
+  [**GLP-1** and **PYY**](./SatietyHormones.md) release from enteroendocrine
   cells via GPR41/GPR43, promoting satiety and insulin secretion.
 - **Peripheral insulin sensitivity:** butyrate upregulates AMPK and PGC-1α in
   skeletal muscle, enhancing mitochondrial function and glucose uptake. In mice,
@@ -328,7 +328,7 @@ for cholesterol and ketone body synthesis, and it accelerates gluconeogenesis.
 
 ## Keytone production
 
-Butyrate is a **direct precursor and stimulator of ketone body production**.   
+Butyrate is a **direct precursor and stimulator of ketone body production**.  
 The relationship works through several mechanisms.
 
 **Direct metabolic conversion:** Butyrate undergoes β-oxidation in the liver to
@@ -479,8 +479,8 @@ whole-body metabolic health.
 ## Obesity
 
 The relationship between butyrate and the gut microbiome in obesity is
-characterized by a **vicious cycle of depletion** and, when supplemented, 
-**partial restoration of a lean-like microbial community**, though with 
+characterized by a **vicious cycle of depletion** and, when supplemented,
+**partial restoration of a lean-like microbial community**, though with
 important caveats.
 
 ### Depletion in obesity
@@ -494,7 +494,7 @@ fat/sugar), which starves the cross-feeding networks that sustain BPB.
 A key paradox: some studies report **higher fecal butyrate** in obese
 individuals, but this likely reflects **reduced colonic absorption and microbial
 re-utilization** rather than increased production. Fasting **plasma** butyrate
-is inversely correlated with body mass index (BMI), confirming that systemic 
+is inversely correlated with body mass index (BMI), confirming that systemic
 butyrate availability is actually *lower* in obesity.
 
 ### How butyrate reshapes the microbiome in obesity
@@ -549,7 +549,7 @@ itself**.
 
 The core principle: **you can't effectively take butyrate directly** (most is
 absorbed in the small intestine before reaching the colon). Instead, you need to
-feed the bacteria that make it *in situ*. Eating fermentable fiber is the main 
+feed the bacteria that make it *in situ*. Eating fermentable fiber is the main
 route.  
 
 ### 1. Resistant Starch (most potent single substrate)
@@ -565,7 +565,7 @@ the abundance of bacteria carrying the **butyryl-CoA:acetate CoA-transferase
 - Cooked-then-cooled potatoes and rice (retrogradation converts starch to RS)
 - Cooked-then-cooled legumes
 - Raw oats / cold-rolled oats
-- Legumes: [lentils](../Food/Pulses/Lentil.md), [chickpeas](../Food/Pulses/Chickpea.md), 
+- Legumes: [lentils](../Food/Pulses/Lentil.md), [chickpeas](../Food/Pulses/Chickpea.md),
   [black beans](/Food/Pulses/BlackBean.md), [kidney beans](../Food/Pulses/KidneyBean.md)
 
 A 2024 *Nature* study confirmed that RS supplementation increased
@@ -574,24 +574,24 @@ production potential.
 
 ### 2. Prebiotic fibers (inulin, FOS, GOS, pectin, beta-glucan)
 
-[Inulin](../Supplements/Inulin.md) and related fructans (from **Jerusalem 
-artichoke, chicory root, garlic, onions, leeks, asparagus**) are the second-tier 
-butyrogenic substrate. They work partly through **cross-feeding**: 
-*Bifidobacterium* species ferment inulin to produce **acetate and lactate**, 
-which are then consumed by butyrate producers like *Faecalibacterium prausnitzii* 
-and *Roseburia* species. A 2024 intervention study showed Inulin-Type Fructans 
-(ITF) increased *but*-containing taxa governed by *Faecalibacterium* and 
+[Inulin](../Supplements/Inulin.md) and related fructans (from **Jerusalem
+artichoke, chicory root, garlic, onions, leeks, asparagus**) are the second-tier
+butyrogenic substrate. They work partly through **cross-feeding**:
+*Bifidobacterium* species ferment inulin to produce **acetate and lactate**,
+which are then consumed by butyrate producers like *Faecalibacterium prausnitzii*
+and *Roseburia* species. A 2024 intervention study showed Inulin-Type Fructans
+(ITF) increased *but*-containing taxa governed by *Faecalibacterium* and
 *Anaerostipes*.  
 
 **Key Sources:**  
 - Inulin powder
-- [Garlic](../Food/Vegetables/Garlic.md), [onions](../Food/Vegetables/Onion.md), leeks, 
+- [Garlic](../Food/Vegetables/Garlic.md), [onions](../Food/Vegetables/Onion.md), leeks,
   asparagus, chicory root, Jerusalem artichokes
 - Oats and barley (beta-glucan)
 - [Apples](../Food/Fruits/Apple.md), pears, citrus (pectin)
 - [Chia seeds](../Food/Seeds/Chia.md), [flaxseeds](../Food/Seeds/Flaxseed.md)
 
-A practical target: ≥30 g of total fiber/day, with a mix of at least 3 or 4 
+A practical target: ≥30 g of total fiber/day, with a mix of at least 3 or 4
 different fiber types to feed different bacterial species.
 
 > **Key insight:** *Bifidobacterium* doesn't make butyrate itself — it's the
@@ -600,10 +600,10 @@ different fiber types to feed different bacterial species.
 
 ### 3. Polyphenols
 
-Polyphenols found in **berries, green [tea](../Food/Drinks/Tea.md), 
-[coffee](../Food/Drinks/Coffee.md), [dark chocolate](../Food/OtherFoods/Cacao.md), 
-red grapes** act as prebiotic substrates that selectively enrich 
-butyrate-producing taxa. Coffee consumption (≥1 cup/day) is associated with 
+Polyphenols found in **berries, green [tea](../Food/Drinks/Tea.md),
+[coffee](../Food/Drinks/Coffee.md), [dark chocolate](../Food/OtherFoods/Cacao.md),
+red grapes** act as prebiotic substrates that selectively enrich
+butyrate-producing taxa. Coffee consumption (≥1 cup/day) is associated with
 greater diversity among butyrate producers.
 
 ### 4. Exercise
@@ -615,12 +615,12 @@ altered mucus composition, and anti-inflammatory signaling.
 
 ### 5. Fermented Foods & Multi-Strain Probiotics
 
-Fermented foods ([kefir](../Food/Fermented/Kefir.md), sauerkraut, 
-[kimchi](../Food/Fermented/Kimchi.md), [yogurt](../Food/Fermented/Yogurt.md)) introduce live 
-*Bifidobacterium* and *Lactobacillus* strains that participate in cross-feeding. 
-If supplementing, **multi-strain formulations** that include both 
-acetate-producers (*Bifidobacterium*) and lactate-producers (*Lactobacillus*) 
-outperform single-strain products for butyrate output, because they replicate 
+Fermented foods ([kefir](../Food/Fermented/Kefir.md), sauerkraut,
+[kimchi](../Food/Fermented/Kimchi.md), [yogurt](../Food/Fermented/Yogurt.md)) introduce live
+*Bifidobacterium* and *Lactobacillus* strains that participate in cross-feeding.
+If supplementing, **multi-strain formulations** that include both
+acetate-producers (*Bifidobacterium*) and lactate-producers (*Lactobacillus*)
+outperform single-strain products for butyrate output, because they replicate
 the cross-feeding cascade.
 
 ### 6. Intermittent Fasting
@@ -653,10 +653,10 @@ altered gut motility patterns.
 | 5            | Fermented foods daily                                                                                    | Supports bifidobacteria as acetate donors   |
 | 6            | Consider polyphenol-rich foods (berries, green tea, coffee)                                              | Selective prebiotic effect                  |
 
-Increase fiber gradually (over 2–3 weeks) to minimize gas and bloating while 
+Increase fiber gradually (over 2–3 weeks) to minimize gas and bloating while
 your microbiome adapts.  
 
-Time your resistant starch. Eating it with or after a meal, rather than on an 
+Time your resistant starch. Eating it with or after a meal, rather than on an
 empty stomach, improves colonic delivery.
 
 A ketogenic diet that's low in fiber will **suppress** butyrate production,
@@ -666,8 +666,8 @@ practical way to preserve the butyrate → ketone axis.
 
 ### Timeline  
 
-The timeline depends on what you're measuring (fecal butyrate vs. microbiome 
-composition vs. systemic effects), but the evidence breaks down roughly like 
+The timeline depends on what you're measuring (fecal butyrate vs. microbiome
+composition vs. systemic effects), but the evidence breaks down roughly like
 this.  
 
 #### Fecal butyrate (luminal)
@@ -694,19 +694,19 @@ plasma butyrate at 12 weeks with synbiotic).
 
 #### Key modifiers of the timeline
 
-- **Baseline microbiome** – Individuals who already carry BPB respond faster 
-  (as little as 1–2 weeks); those with depleted BPB (post-antibiotic, 
+- **Baseline microbiome** – Individuals who already carry BPB respond faster
+  (as little as 1–2 weeks); those with depleted BPB (post-antibiotic,
   low-fiber habit) may need 4–8 weeks for the community to re-establish.
-- **Dose and type of substrate** – Higher doses (≥20 g resistant starch/day) and 
-  mixed fiber combinations tend to produce faster and larger increases than 
+- **Dose and type of substrate** – Higher doses (≥20 g resistant starch/day) and
+  mixed fiber combinations tend to produce faster and larger increases than
   single low-dose fibers.
-- **Consistency** – The rat study (Moughan et al., 2007) showed butyrate 
-  production **increased progressively over 6 months** (6-fold at 6 mo vs. 0.5 
-  mo), suggesting the microbiome continues to "train" its butyrate capacity 
+- **Consistency** – The rat study (Moughan et al., 2007) showed butyrate
+  production **increased progressively over 6 months** (6-fold at 6 mo vs. 0.5
+  mo), suggesting the microbiome continues to "train" its butyrate capacity
   with ongoing substrate availability.
-- **Direct supplementation** – Sodium butyrate (4 g/day) produces metabolic 
-  effects (insulin sensitivity) within **4 weeks**, but interestingly 
-  *reduces* fecal butyrate (it's absorbed rather than fermented), so it doesn't 
+- **Direct supplementation** – Sodium butyrate (4 g/day) produces metabolic
+  effects (insulin sensitivity) within **4 weeks**, but interestingly
+  *reduces* fecal butyrate (it's absorbed rather than fermented), so it doesn't
   build the microbial capacity the way fiber does.
 
 #### Practical summary
@@ -719,6 +719,6 @@ plasma butyrate at 12 weeks with synbiotic).
 | Systemic (plasma) butyrate changes     | **4 to 12 weeks**          |
 | Maximal microbial "training" effect    | **3 to 6 months**          |
 
-Expect early signals within **~2 weeks**, solid gains by **4 to 6 weeks**, and 
-full microbiome remodeling over **2 to 3 months** of consistent high-fiber 
+Expect early signals within **~2 weeks**, solid gains by **4 to 6 weeks**, and
+full microbiome remodeling over **2 to 3 months** of consistent high-fiber
 intake.

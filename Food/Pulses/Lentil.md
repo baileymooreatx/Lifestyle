@@ -51,7 +51,7 @@ Tri-color lentils are a blend of green, brown, and red (or sometimes black) lent
 
 A standard serving delivers approximately **17.9 grams of protein**, which
 exceeds the protein content of two large eggs, making them an excellent meat
-alternative. They are also incredibly rich in dietary fiber, providing about 
+alternative. They are also incredibly rich in dietary fiber, providing about
 **15.6 grams per cup**, which accounts for nearly 60% of the recommended daily
 intake for adults. In terms of micronutrients, a single cup meets roughly **90%
 of the daily value for folate**, a critical B vitamin for DNA synthesis and red
@@ -69,8 +69,8 @@ maintain a steady heartbeat.
 The high fiber content in lentils helps maintain healthy blood lipid levels by
 significantly reducing **LDL (bad) cholesterol** and total cholesterol.
 Studies indicate that regular consumption can lower these markers without
-causing gastrointestinal distress. Additionally, lentils contain 
-**polyphenols**, powerful antioxidants that reduce inflammation and oxidative 
+causing gastrointestinal distress. Additionally, lentils contain
+**polyphenols**, powerful antioxidants that reduce inflammation and oxidative
 stress, further protecting the heart and blood vessels from damage.
 
 ## Blood Sugar and Diabetes Management
@@ -120,8 +120,8 @@ function.
 
 They also provide significant amounts of **thiamine (Vitamin B1)**,
 **Vitamin B6**, **phosphorus**, and **copper**. The presence of these minerals,
-alongside plant-based protein, makes lentils a comprehensive nutritional 
-tool for preventing deficiencies such as anemia and supporting overall metabolic 
+alongside plant-based protein, makes lentils a comprehensive nutritional
+tool for preventing deficiencies such as anemia and supporting overall metabolic
 health.
 
 ## Potential Considerations

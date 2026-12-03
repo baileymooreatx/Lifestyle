@@ -85,15 +85,15 @@ The evidence here is robust and dose-dependent.
 - A 2024 UK Biobank study (~500,000 participants) found that people who **always
   added table salt** to food had a **41% greater risk** of gastric cancer than
   those who rarely or never did.
-- The Stomach cancer Pooling (StoP) Project pooled analysis (2022) confirmed 
-  that salty taste preference, always using table salt, and high intake of 
+- The Stomach cancer Pooling (StoP) Project pooled analysis (2022) confirmed
+  that salty taste preference, always using table salt, and high intake of
   salt-preserved foods each independently increased risk.
 
 **Mechanism:** Salt directly damages the gastric mucosa (stomach lining),
-causing chronic inflammation and erosion. It also **potentiates *Helicobacter 
-pylori*** infection, the bacterium responsible for most gastric cancers, by 
-increasing its virulence and making the stomach lining more vulnerable. The 
-combination of **physical damage and bacterial synergy** is what drives the 
+causing chronic inflammation and erosion. It also **potentiates *Helicobacter
+pylori*** infection, the bacterium responsible for most gastric cancers, by
+increasing its virulence and making the stomach lining more vulnerable. The
+combination of **physical damage and bacterial synergy** is what drives the
 cancer risk.
 
 ## Bone Loss — The Calcium Drain
@@ -106,7 +106,7 @@ This is a less-discussed but well-supported effect.
 - This creates a **negative calcium balance**: more calcium leaves the body than
   comes in, so the body compensates by pulling calcium from bone.
 - A 2025 systematic review in *Frontiers in Endocrinology* confirmed that
-  excessive salt correlates with elevated urinary calcium and contributes to 
+  excessive salt correlates with elevated urinary calcium and contributes to
   **measurable bone mineral density loss** in postmenopausal women.
 - At the cellular level, sodium loading **uncouples bone remodeling**. It
   enhances osteoclast activity (bone breakdown), while reducing osteoblast
@@ -117,11 +117,11 @@ This is a less-discussed but well-supported effect.
 
 ## Gut Microbiome — The New Frontier
 
-Research from 2024 to 2026 has revealed that salt's effects extend well beyond 
+Research from 2024 to 2026 has revealed that salt's effects extend well beyond
 the cardiovascular system through the **gut-brain-immune axis**.
 
 - High-salt diets **deplete *Lactobacillus*** and other beneficial bacteria that
-  produce [short-chain fatty acids (SCFAs)](../Body/ShortChainFattyAcid.md), 
+  produce [short-chain fatty acids (SCFAs)](../Body/ShortChainFattyAcid.md),
   which normally keep inflammation in check.
 - The loss of SCFAs removes a brake on **Th17 inflammatory cells**, which then
   migrate systemically and drive vascular inflammation and blood pressure
@@ -131,7 +131,7 @@ the cardiovascular system through the **gut-brain-immune axis**.
   lipopolysaccharides (LPS) to enter the bloodstream and trigger **systemic
   low-grade inflammation**.
 - A 2026 study in *Frontiers in Microbiology* showed that high-salt diets in
-  salt-sensitive rats elevated pro-inflammatory cytokines and caused 
+  salt-sensitive rats elevated pro-inflammatory cytokines and caused
   **structural damage to the colon**.
 - A 2026 mouse study found that high-salt diets not only disrupted the
   microbiome but also **impaired memory**, likely through inflammation-mediated

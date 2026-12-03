@@ -222,7 +222,7 @@ expectation and participation rather than the brush type.
   publications and found **no reliable evidence** that any charcoal-based dental
   product whitens teeth beyond standard brushing.
 - A 2024 randomized controlled trial found charcoal toothpaste and powder
-  produced the same (minor) color change as a regular fluoride toothpaste, but 
+  produced the same (minor) color change as a regular fluoride toothpaste, but
   far less than peroxide-based whitening.
 - A 2021 integrative review concluded charcoal products have little effectiveness
   of tooth whitening, often lower when compared to other abrasive agents.
@@ -456,15 +456,15 @@ residual surface activity, while essential oils are better at *penetrating*
 established biofilm in hard-to-reach areas.
 
 ## [Dr. Eric Berg](https://www.youtube.com/@Drberg)  
- 
+
 [Natural remedies](https://www.drberg.com/blog/categories/health-concerns/natural-remedies)  
-Use [**Food Grade** 3% hydrogen peroxide](https://www.amazon.com/dp/B094TMM19Y/) 
-because it does not contain chemical stabilizers. This is **not** the same as 
+Use [**Food Grade** 3% hydrogen peroxide](https://www.amazon.com/dp/B094TMM19Y/)
+because it does not contain chemical stabilizers. This is **not** the same as
 the topical antiseptic.  
 
 ### Toothpaste  
 
-From this YouTube video about 
+From this YouTube video about
 [Toothpaste](https://www.youtube.com/watch?v=X9hOOqgbuNM)  
 
 | **Ingredient**                      | **Amount**   |
@@ -513,12 +513,12 @@ See [coconut oil pulling dangers and benefits](https://www.drberg.com/blog/cocon
 | [Coconut Oil](../Food/Fats/CoconutOil.md) | 3 tablespoon | 222 ml      |
 | Tea Tree Oil                        | 4 drops      | 1 ml        |
 | Xylitol                             | 1 teaspoon   | 24.64 ml    |
- 
+
 Swish 1 teaspoon in your mouth for 20 minutes before rinsing.
 
 ### Tartar Control Toothpaste
 
-From this YouTube video about 
+From this YouTube video about
 [Tartar Control Toothpaste](https://www.youtube.com/watch?v=TPjZvNA74ds)  
 
 | **Ingredient**                                                         | **Amount**            |
@@ -536,7 +536,7 @@ Brush with mixture for one or two minutes before rinsing.
 
 ### Teeth Whitening Paste
 
-From this YouTube video about 
+From this YouTube video about
 [Teeth Whitening Paste](https://www.youtube.com/watch?v=S8kPjMd8akI)  
 
 **NOTE: Using hydrogen peroxide on your teeth weakens the enamel**
@@ -574,7 +574,7 @@ against each other.
      toothpaste fluoride with Listerine, so you're relying on a rinse that's ~1/5
      the fluoride concentration of your toothpaste.
 3. **Two antiseptic mouthwashes (CPC and essential oils) are redundant.** They
-   target the same problem. The 2025 Colgate RCT found CPC + zinc 
+   target the same problem. The 2025 Colgate RCT found CPC + zinc
    outperformed an essential-oil rinse for plaque reduction. Pick one.
 
 ### Suggested Revised Routine
@@ -617,16 +617,16 @@ That's a bigger upgrade than any product swap.
 
 Perform these steps in the morning and before bed.  
 1. Rinse with CLOSYS® mouth rinse for one minute.  
-	» Do not rinse with water after this step.  
+    » Do not rinse with water after this step.  
 2. Brush with a soft toothbrush and use Crest® Regular Cavity Protection Toothpaste for two minutes.  
-	» Do not use Crest® with: whitening, tartar control, stannous fluoride, sodium monofluorophosphate or triclosan.  
-	» Keep toothbrush sanitary and clean. Keep it away from the toilet area.  
-	» Do not rinse with water after this step.  
-3. Rinse with LISTERINE® (30 to 60 Seconds). 
-	» Only use the Original or Cool Mint flavors with the ADA Shield.  
-	» Do not use LISTERINE® with plaque or tartar control, or whitening.  
-	» Do not rinse with water after this step.  
+    » Do not use Crest® with: whitening, tartar control, stannous fluoride, sodium monofluorophosphate or triclosan.  
+    » Keep toothbrush sanitary and clean. Keep it away from the toilet area.  
+    » Do not rinse with water after this step.  
+3. Rinse with LISTERINE® (30 to 60 Seconds).
+    » Only use the Original or Cool Mint flavors with the ADA Shield.  
+    » Do not use LISTERINE® with plaque or tartar control, or whitening.  
+    » Do not rinse with water after this step.  
 4. Rinse with ACT® Anticavity Fluoride Rinse for one minute. Only use the Mint, Cinnamon or Bubblegum flavors.  
-	» Avoid all other ACT® formulas.  
-	» Do not rinse with water after this step.  
-	» Try to avoid eating or drinking for 30 minutes after finishing with this step.  
+    » Avoid all other ACT® formulas.  
+    » Do not rinse with water after this step.  
+    » Try to avoid eating or drinking for 30 minutes after finishing with this step.  

@@ -35,10 +35,10 @@
 
 Unlike traditional green tea where leaves are discarded, matcha involves
 ingesting the whole leaf, which has been shade-grown to boost chlorophyll and
-amino acid production. This process creates a nutrient-dense 
-[superfood](../Superfood.md) that provides roughly **10 times the nutritional 
-value** of regular steeped green tea. A single serving (about 1 gram or ½ 
-teaspoon) delivers a concentrated dose of protein, amino acids, and essential 
+amino acid production. This process creates a nutrient-dense
+[superfood](../Superfood.md) that provides roughly **10 times the nutritional
+value** of regular steeped green tea. A single serving (about 1 gram or ½
+teaspoon) delivers a concentrated dose of protein, amino acids, and essential
 micronutrients.
 
 ## Key Nutrients
@@ -63,7 +63,7 @@ contains up to **137 times more antioxidants** than regular green tea.
 The primary catechin in matcha is **EGCG (epigallocatechin gallate)**, which
 makes up over 60% of its catechin content. EGCG is renowned for its ability to
 **neutralize free radicals**, reduce inflammation, and prevent cell damage
-linked to chronic diseases and aging. Because the leaves are shaded before 
+linked to chronic diseases and aging. Because the leaves are shaded before
 harvest, the antioxidant potential is maximized, offering superior protection
 against oxidative stress compared to other teas.
 
@@ -141,12 +141,12 @@ compounds is significantly higher than in steeped teas.
 Clinical studies indicate that regular consumption of matcha can significantly
 lower specific biomarkers associated with chronic disease:
 
-* **C-Reactive Protein (CRP):** A primary marker of systemic inflammation often
+- **C-Reactive Protein (CRP):** A primary marker of systemic inflammation often
   elevated in heart disease and arthritis. Matcha consumption has been linked to
   reduced CRP levels.
-* **Interleukin-6 (IL-6):** A cytokine that promotes inflammation. Research
+- **Interleukin-6 (IL-6):** A cytokine that promotes inflammation. Research
   shows EGCG suppresses IL-6 production in liver, fat, and brain tissues.
-* **TNF-α (Tumor Necrosis Factor-alpha):** Another potent inflammatory cytokine
+- **TNF-α (Tumor Necrosis Factor-alpha):** Another potent inflammatory cytokine
   that matcha helps modulate, potentially alleviating symptoms of metabolic
   syndromes like diabetes.
 
@@ -168,13 +168,13 @@ tea daily.
 Matcha's anti-inflammatory power is amplified by the synergy between its unique
 compounds.
 
-* **L-Theanine:** This amino acid reduces stress-induced inflammation. Since
+- **L-Theanine:** This amino acid reduces stress-induced inflammation. Since
   chronic stress triggers inflammatory responses, L-theanine's ability to
   promote calm directly lowers the body's inflammatory load.
-* **Chlorophyll:** The pigment responsible for matcha's vibrant green color acts
+- **Chlorophyll:** The pigment responsible for matcha's vibrant green color acts
   as a detoxifier, binding to heavy metals and toxins that can trigger immune
   responses and inflammation.
-* **Quercetin:** A flavonoid present in matcha that protects blood vessels and
+- **Quercetin:** A flavonoid present in matcha that protects blood vessels and
   further inhibits the release of histamines and inflammatory molecules.
 
 ### Practical Application
@@ -183,13 +183,13 @@ To maximize anti-inflammatory benefits, consistency is key. Studies suggest
 consuming **1–2 servings (2–4 grams)** of high-quality, ceremonial-grade matcha
 daily.
 
-* **Timing:** Drink it in the morning or early afternoon to leverage its
+- **Timing:** Drink it in the morning or early afternoon to leverage its
   metabolic and cognitive benefits alongside inflammation reduction.
-* **Preparation:** Use water heated to **175°F (80°C)** to preserve the delicate
+- **Preparation:** Use water heated to **175°F (80°C)** to preserve the delicate
   catechins; boiling water can degrade EGCG.
-* **Dietary Context:** Matcha works best as part of an anti-inflammatory diet
-  (e.g., alongside [turmeric](../Spices/Turmeric.md), [ginger](../Spices/Ginger.md), 
-  and omega-3s), complementing other natural remedies rather than replacing 
+- **Dietary Context:** Matcha works best as part of an anti-inflammatory diet
+  (e.g., alongside [turmeric](../Spices/Turmeric.md), [ginger](../Spices/Ginger.md),
+  and omega-3s), complementing other natural remedies rather than replacing
   medical treatment for acute conditions.
 
 A few practical notes:
@@ -226,12 +226,12 @@ Its effectiveness relies on the synergy between **EGCG** (a potent catechin) and
 Matcha drives weight loss through two primary biological pathways: *
 *thermogenesis** and **fat oxidation**.
 
-* **Thermogenesis Boost:** EGCG inhibits the enzyme **COMT**, which breaks down
+- **Thermogenesis Boost:** EGCG inhibits the enzyme **COMT**, which breaks down
   norepinephrine (a hormone that signals fat burning). By preserving
   norepinephrine, matcha can raise thermogenesis—the rate at which your body
   burns calories at rest—from a baseline of **8–10% to 35–43%** of daily energy
   expenditure.
-* **Fat Oxidation:** The combination of catechins and caffeine signals the body
+- **Fat Oxidation:** The combination of catechins and caffeine signals the body
   to pull energy from **fat stores** rather than carbohydrate reserves. Studies
   show this can increase the rate of fat burning by up to **17%** during
   moderate activity.
@@ -256,10 +256,10 @@ The weight loss benefits of matcha are **magnified by physical activity**.
 Consuming matcha **30–45 minutes before exercise** primes the body to utilize
 fat as fuel.
 
-* **Enhanced Performance:** A 2018 study found that women who consumed matcha
+- **Enhanced Performance:** A 2018 study found that women who consumed matcha
   before a 30-minute brisk walk experienced significantly higher fat oxidation
   rates compared to a placebo group.
-* **Endurance:** The **L-theanine** in matcha provides sustained energy without
+- **Endurance:** The **L-theanine** in matcha provides sustained energy without
   the "crash" of coffee, allowing for longer, more consistent workout sessions
   which further contributes to calorie deficit.
 
@@ -279,13 +279,13 @@ optimization, not a magic bullet for obesity.
 
 To maximize weight loss benefits:
 
-* **Dosage:** Consume **1 or 2 cups daily** (approx. 2–4 grams of powder) to
+- **Dosage:** Consume **1 or 2 cups daily** (approx. 2–4 grams of powder) to
   achieve the effective catechin dose of 300–600 mg used in studies.
-* **Timing:** Drink it in the **morning** to boost daily metabolism or *
+- **Timing:** Drink it in the **morning** to boost daily metabolism or *
   *pre-workout** to enhance fat burning.
-* **Preparation:** Avoid adding sugar or high-calorie milks. Stick to water or
+- **Preparation:** Avoid adding sugar or high-calorie milks. Stick to water or
   unsweetened plant milks to maintain the calorie deficit.
-* **Consistency:** Benefits accumulate over **8–12 weeks** of consistent daily
+- **Consistency:** Benefits accumulate over **8–12 weeks** of consistent daily
   use.
 
 ## How to Maximize Benefits
@@ -302,7 +302,7 @@ benefits. Avoid adding excessive sugar to maintain its low-calorie advantage.
 
 ## Storage
 
-To preserve its vibrant color, delicate flavor, and potent antioxidants, 
+To preserve its vibrant color, delicate flavor, and potent antioxidants,
 **matcha must be protected from its four main enemies: light, heat, air, and
 moisture.**
 
@@ -310,17 +310,17 @@ moisture.**
 
 The golden rule for storing matcha is **cool, dark, and airtight**.
 
-* **Airtight Container:** Oxygen is the primary cause of oxidation, which turns
+- **Airtight Container:** Oxygen is the primary cause of oxidation, which turns
   matcha brown and bitter. Always keep matcha in a sealed container. If the
   original packaging is resealable and opaque, it is sufficient; otherwise,
   transfer it to an **opaque, airtight tin or jar**.
-* **Darkness:** Light degrades chlorophyll and catechins rapidly. Store your
+- **Darkness:** Light degrades chlorophyll and catechins rapidly. Store your
   container in a **dark cupboard or pantry**, never on a countertop exposed to
   sunlight.
-* **Temperature:** Heat accelerates chemical breakdown. The ideal storage
+- **Temperature:** Heat accelerates chemical breakdown. The ideal storage
   temperature is between **3°C and 5°C (37°F–41°F)**, which is why refrigeration
   is often recommended for long-term freshness.
-* **Dry Environment:** Humidity causes clumping and mold. Keep matcha away from
+- **Dry Environment:** Humidity causes clumping and mold. Keep matcha away from
   kettles, stoves, or sinks where steam is present.
 
 ### Refrigeration vs. Freezing
@@ -328,14 +328,14 @@ The golden rule for storing matcha is **cool, dark, and airtight**.
 There is often debate about cold storage, but the consensus among tea masters is
 nuanced:
 
-* **Refrigeration (Recommended):** This is the **best method** for extending
+- **Refrigeration (Recommended):** This is the **best method** for extending
   freshness, especially for unopened tins or if you live in a warm/humid
   climate. It significantly slows oxidation.
-* *Crucial Step:* When removing matcha from the fridge, **let the container
+- *Crucial Step:* When removing matcha from the fridge, **let the container
   reach room temperature completely before opening**. Opening a cold tin
   immediately causes condensation to form inside, introducing moisture that
   ruins the powder.
-* **Freezing (Use with Caution):** Freezing is generally **not recommended** for
+- **Freezing (Use with Caution):** Freezing is generally **not recommended** for
   matcha you use daily. While it preserves unopened matcha for very long
   periods, the freeze-thaw cycle creates condensation risks and can alter the
   texture, leading to clumping. Only freeze unopened matcha if you do not plan
@@ -345,10 +345,10 @@ nuanced:
 
 Proper storage directly dictates how long matcha remains usable:
 
-* **Unopened:** When kept in a cool, dark place (or refrigerated), unopened
+- **Unopened:** When kept in a cool, dark place (or refrigerated), unopened
   matcha retains peak quality for **6–12 months**, though it remains safe to
   consume for up to **2 years**.
-* **Opened:** Once the seal is broken, the clock speeds up. For the best flavor
+- **Opened:** Once the seal is broken, the clock speeds up. For the best flavor
   and nutrient profile, consume opened matcha within **4–8 weeks**. It remains
   acceptable for **2–3 months** if strictly stored in an airtight container in
   the fridge, but the vibrancy will fade.
@@ -359,13 +359,13 @@ Matcha rarely "spoils" in a way that makes you sick (unless mold grows from
 moisture), but it does degrade in quality. Discard or repurpose for baking if
 you notice:
 
-* **Color Change:** Fresh matcha is **electric jade green**. If it turns dull,
+- **Color Change:** Fresh matcha is **electric jade green**. If it turns dull,
   olive, yellow, or brown, it has oxidized.
-* **Aroma Loss:** It should smell sweet and grassy. A **stale, musty, or
+- **Aroma Loss:** It should smell sweet and grassy. A **stale, musty, or
   hay-like** scent indicates age.
-* **Texture:** It should be a fine, silky powder. **Clumping** suggests moisture
+- **Texture:** It should be a fine, silky powder. **Clumping** suggests moisture
   exposure.
-* **Taste:** Fresh matcha is umami-rich and slightly sweet. Old matcha tastes
+- **Taste:** Fresh matcha is umami-rich and slightly sweet. Old matcha tastes
   **flat, overly bitter, or bland**.
 
 ## My Preferred Brand  

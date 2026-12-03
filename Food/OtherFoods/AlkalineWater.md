@@ -37,7 +37,7 @@ A 2016 study involving 100 adults found that consuming high-pH water after
 strenuous exercise resulted in a **6.3% reduction in blood viscosity**, compared
 to a 3.36% reduction with regular water. This suggests that alkaline water may
 improve blood flow and oxygen delivery throughout the body more effectively
-during rehydration. Additionally, some research indicates it may help buffer 
+during rehydration. Additionally, some research indicates it may help buffer
 **lactic acid** buildup during high-intensity workouts, potentially reducing
 muscle fatigue and enhancing recovery times.
 

@@ -43,7 +43,7 @@ source of:
   metabolism, red blood cell production, and nerve function.
 - **Potassium**: Essential for normal cellular function, fluid balance, nerve
   transmission, and muscle contraction.
-- **Fiber**: Provides dietary fiber, including prebiotics like 
+- **Fiber**: Provides dietary fiber, including prebiotics like
   [inulin](../../Supplements/Inulin.md) and **fructooligosaccharides (FOS)**.
 
 ## Powerful Antioxidants and Phytochemicals
@@ -203,7 +203,7 @@ time to grow.
 
 - **Warm Temperatures**: Storage temperatures above **70°F (21°C)** accelerate
   the onion's metabolic activity, depleting its stored energy and prompting it
-  to sprout. Ideally, onions should be kept between **45°F and 55°F** 
+  to sprout. Ideally, onions should be kept between **45°F and 55°F**
   (7°C–13°C).
 - **High Humidity and Moisture**: Onions are highly sensitive to moisture. Damp
   environments or storage near moisture-releasing produce (like potatoes)
@@ -213,9 +213,9 @@ time to grow.
   Exposure to sunlight or bright artificial light signals the bulb to grow
   shoots toward the source.
 - **Ethylene Gas**: While onions themselves emit low levels of ethylene, storing
-  them near high ethylene-producing fruits (like [apples](../Fruits/Apple.md), 
-  bananas, or citrus) can accelerate aging and sprouting. Conversely, storing 
-  onions near **potatoes** is detrimental because potatoes release significant 
+  them near high ethylene-producing fruits (like [apples](../Fruits/Apple.md),
+  bananas, or citrus) can accelerate aging and sprouting. Conversely, storing
+  onions near **potatoes** is detrimental because potatoes release significant
   moisture and gases that trigger onion sprouting.
 - **Age**: Even in perfect conditions, onions have a finite dormancy period. As
   they age, their natural resistance to sprouting diminishes, and they will

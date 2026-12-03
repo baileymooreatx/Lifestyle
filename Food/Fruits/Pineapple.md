@@ -21,7 +21,7 @@ Pineapple is a nutrient-dense tropical fruit that provides a rich profile of
 vitamins, minerals, and unique enzymes. A single cup (165g) of pineapple chunks
 contains approximately **82 calories**, **22g of carbohydrates**, **2.3g of
 fiber**, and **79mg of vitamin C**, which exceeds 100% of the daily recommended
-value. It is notably low in fat and sodium while being an excellent source of 
+value. It is notably low in fat and sodium while being an excellent source of
 **manganese**, providing over 100% of the daily requirement, which is essential
 for bone health and metabolism.
 
@@ -29,18 +29,18 @@ for bone health and metabolism.
 
 ### Digestive Support and Bromelain
 
-The most distinct nutritional advantage of pineapple is its content of 
-**bromelain**, a group of enzymes found nowhere else in such high 
-concentrations. Bromelain acts as a proteolytic enzyme, meaning it breaks down 
-protein molecules into amino acids and peptides, aiding significantly in 
-digestion and nutrient absorption. This enzyme is active in both acidic and 
-alkaline environments of the digestive tract, making it particularly useful for 
-individuals with pancreatic insufficiency. Additionally, the fruit's high fiber 
+The most distinct nutritional advantage of pineapple is its content of
+**bromelain**, a group of enzymes found nowhere else in such high
+concentrations. Bromelain acts as a proteolytic enzyme, meaning it breaks down
+protein molecules into amino acids and peptides, aiding significantly in
+digestion and nutrient absorption. This enzyme is active in both acidic and
+alkaline environments of the digestive tract, making it particularly useful for
+individuals with pancreatic insufficiency. Additionally, the fruit's high fiber
 content supports a healthy gut microbiome and promotes regularity.
 
 ### Immune Function and Antioxidant Protection
 
-Pineapple is a powerhouse for immune support due to its high concentration of 
+Pineapple is a powerhouse for immune support due to its high concentration of
 **vitamin C** and antioxidants like flavonoids and tannins. These compounds help
 combat oxidative stress and free radical damage, potentially reducing the risk
 of chronic conditions such as heart disease and certain cancers. Studies suggest
@@ -63,7 +63,7 @@ maintaining skin elasticity and health.
 
 Pineapple supports cardiovascular health through its potassium content, which
 helps regulate blood pressure, and bromelain, which may help prevent blood clots
-and break down cholesterol plaques. For bone health, the exceptionally high 
+and break down cholesterol plaques. For bone health, the exceptionally high
 **manganese** content is critical, as this mineral works alongside calcium to
 maintain bone density and strength. The fruit also aids in iron absorption due
 to its vitamin C content, helping to prevent anemia and support oxygen transport

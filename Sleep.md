@@ -20,7 +20,7 @@
 
 During normal sleep, **metabolic rate drops by roughly 15–35%**, reaching its
 lowest point during deep (slow-wave) sleep, which allows the body to conserve
-energy for cellular repair and tissue recovery. Sleep also tightly coordinates 
+energy for cellular repair and tissue recovery. Sleep also tightly coordinates
 **glucose and hormone regulation**: cerebral glucose use falls 30–40% in
 slow-wave sleep, growth hormone peaks early in the night, and cortisol rises
 toward the second half, together shaping insulin sensitivity across the 24-hour
@@ -29,7 +29,7 @@ cycle.
 Chronic sleep loss disrupts this balance. It **reduces insulin sensitivity by
 ~25%** after just one poor night, raises the appetite-stimulating hormone
 ghrelin, and lowers the satiety hormone leptin, driving increased hunger and
-caloric intake. Over time, these shifts promote 
+caloric intake. Over time, these shifts promote
 [insulin resistance](Body/InsulinResistance.md), [visceral fat](Body/VisceralFat.md)
 accumulation, and elevated risk of **type 2 diabetes** and obesity. In short,
 adequate, quality sleep is **essential** for maintaining stable blood sugar,
@@ -58,7 +58,7 @@ issues with restful sleep.
    cooling the core of the body. To fall asleep and stay asleep, body
    temperature
    needs to drop by about one degree. This amino acid also improves sleep
-   architecture, specifically restoring deep sleep. Tastes like sugar.   
+   architecture, specifically restoring deep sleep. Tastes like sugar.  
    Add 3 g of glycine powder to a beverage 30 minutes to an hour before bed.  
    **Advatages**:
    - **Faster sleep onset** – Studies show it reduces the time to fall asleep
@@ -111,7 +111,7 @@ issues with restful sleep.
 6. [Folate (L-methylfolate)](https://www.youtube.com/watch?v=aGH6eMNXF20&list=WL&index=11&t=577s),
    vitamin B9, supports melatonin production and reduces restless legs. Do not
    take
-   synthetic folate. Look for L-methylfolate or 5-MTHF, the bioactive forms.    
+   synthetic folate. Look for L-methylfolate or 5-MTHF, the bioactive forms.  
    Take 0.5 mg in the morning or at lunch.
 7. [5-HTP](https://www.youtube.com/watch?v=aGH6eMNXF20&list=WL&index=11&t=647s)
    can improve serotonin, melatonin, and sleep quality. This natural, amino acid
@@ -123,13 +123,13 @@ issues with restful sleep.
 
 ## Deep Sleep
 
-White noise and melatonin supplements generally help you *fall asleep*, but 
-do not reliably increase the *amount* of deep sleep. The most impactful, 
+White noise and melatonin supplements generally help you *fall asleep*, but
+do not reliably increase the *amount* of deep sleep. The most impactful,
 evidence-based levers for increasing deep (slow-wave) sleep follow.  
 
 ### Consistency & Light
 
-Go to bed and wake at the **same time every day**, including weekends. This 
+Go to bed and wake at the **same time every day**, including weekends. This
 anchors your circadian rhythm, which is the single biggest driver of slow-wave
 sleep.  
 
@@ -162,8 +162,8 @@ Get **bright sunlight exposure in the morning** and dim lights in the evening.
 
 ### Stress & Wind-down
 
-Chronic stress elevates nighttime cortisol, which directly competes with 
-melatonin. A 5 to 10 minute wind-down (slow breathing at 4–6 breaths/min, 
+Chronic stress elevates nighttime cortisol, which directly competes with
+melatonin. A 5 to 10 minute wind-down (slow breathing at 4–6 breaths/min,
 gentle stretching, journaling, reading) helps lower arousal.
 
 ### Duration
@@ -178,9 +178,9 @@ sign of poor sleep.
   night, which is where most deep sleep occurs. This is why post-menopausal
   women often report lighter, more interrupted sleep even when total hours are
   adequate.
-- **Aim for 7 to 9 hours total sleep.** The National Sleep Foundation and 
-  American Academy of Sleep Medicine still recommend this range for 50-year-old 
-  adults. Deep sleep naturally takes up a smaller *percentage* of that total as 
+- **Aim for 7 to 9 hours total sleep.** The National Sleep Foundation and
+  American Academy of Sleep Medicine still recommend this range for 50-year-old
+  adults. Deep sleep naturally takes up a smaller *percentage* of that total as
   you age.
 - **Track your 7-day average, not single nights.** Night-to-night variation and
   wearable error each run 20 to 30 minutes, so one low reading means little. If
@@ -190,13 +190,13 @@ sign of poor sleep.
   experience a steeper age-related decline in slow-wave sleep than women. The
   gap is small at 57 but grows noticeably by the 70s, where men average ~5% deep
   sleep vs. 15–20% for women.
-- **The sex difference in mid-50s is modest.** One large actigraphy study found 
+- **The sex difference in mid-50s is modest.** One large actigraphy study found
   **no significant sleep differences between men and women over 40**, suggesting
-  the hormonal advantage women had pre-menopause largely evens out. Another 
+  the hormonal advantage women had pre-menopause largely evens out. Another
   source notes the gap "narrows after menopause."
-- **Practical takeaway:** If you are getting **~40–60 minutes** of deep sleep 
-  on a 7 to 9 hour night, that's well within normal. If you are consistently 
-  below ~35 minutes and waking unrefreshed, it's worth a conversation with a 
+- **Practical takeaway:** If you are getting **~40–60 minutes** of deep sleep
+  on a 7 to 9 hour night, that's well within normal. If you are consistently
+  below ~35 minutes and waking unrefreshed, it's worth a conversation with a
   doctor. However, a single low night means nothing.
 
 ### Other

@@ -37,7 +37,7 @@ making them an excellent addition to a healthy diet.
 
 Mushrooms provide a substantial amount of **protein** relative to their calorie
 count, containing all **essential amino acids** such as leucine, valine, and
-lysine, which is rare for plant-based foods. They are an excellent source of 
+lysine, which is rare for plant-based foods. They are an excellent source of
 **dietary fiber**, including **beta-glucans**, a type of soluble fiber known for
 supporting heart health and regulating blood sugar. Despite their savory
 texture, mushrooms are very **low in calories** (approximately 15–20 calories
@@ -50,10 +50,10 @@ when exposed to ultraviolet (UV) light or sunlight. Just a few exposed mushrooms
 can provide the daily recommended intake, which is crucial for **bone health**
 and calcium absorption. They are also rich in **B vitamins**, including:
 
-* **Riboflavin (B2)** and **Niacin (B3)**: Essential for energy production and
+- **Riboflavin (B2)** and **Niacin (B3)**: Essential for energy production and
   red blood cell formation.
-* **Pantothenic Acid (B5)**: Supports the nervous system and hormone production.
-* **Folate (B9)**: Vital for cell division and DNA synthesis.
+- **Pantothenic Acid (B5)**: Supports the nervous system and hormone production.
+- **Folate (B9)**: Vital for cell division and DNA synthesis.
 
 In terms of minerals, mushrooms are a significant source of **selenium**, a
 potent antioxidant that supports the immune system and prevents cellular damage.
@@ -153,10 +153,10 @@ of fat-soluble vitamins like **Vitamin D**.
 
 #### 3. Boiling and Frying (Use with Caution)
 
-* **Boiling**: Causes the most significant loss of antioxidants and
+- **Boiling**: Causes the most significant loss of antioxidants and
   water-soluble vitamins due to leaching. To mitigate this, **consume the
   cooking liquid** (e.g., in soups or stews) rather than discarding it.
-* **Frying**: Deep frying or frying in excessive oil leads to a loss of protein
+- **Frying**: Deep frying or frying in excessive oil leads to a loss of protein
   and antioxidants while significantly increasing the fat and calorie content of
   the dish.
 
@@ -185,15 +185,15 @@ brief rinse.
 
 ### The Quick Rinse (Best for Most Varieties)
 
-The most efficient method for button, cremini, and portobello mushrooms is a 
+The most efficient method for button, cremini, and portobello mushrooms is a
 **rapid rinse under cool running water**.
 
-* **Technique**: Place mushrooms in a colander and rinse briefly while shaking
+- **Technique**: Place mushrooms in a colander and rinse briefly while shaking
   them to dislodge dirt.
-* **Drying**: Immediately pat them dry with a clean kitchen towel or paper
+- **Drying**: Immediately pat them dry with a clean kitchen towel or paper
   towels. This removes surface moisture, ensuring they brown properly when
   cooked rather than steaming.
-* **Benefit**: This method effectively removes pesticides and pathogens while
+- **Benefit**: This method effectively removes pesticides and pathogens while
   saving time compared to wiping each mushroom individually.
 
 ### Wiping or Brushing (Best for Delicate or Raw Use)
@@ -201,20 +201,20 @@ The most efficient method for button, cremini, and portobello mushrooms is a
 For very delicate varieties (like chanterelles) or mushrooms intended to be
 eaten **raw**, wiping is preferred to minimize any surface moisture.
 
-* **Technique**: Use a **damp cloth**, paper towel, or a **soft-bristled
+- **Technique**: Use a **damp cloth**, paper towel, or a **soft-bristled
   mushroom brush** to gently wipe away dirt.
-* **Application**: Ideal for removing grit from crevices without saturating the
+- **Application**: Ideal for removing grit from crevices without saturating the
   gills, which can trap water.
 
 ### Critical Rules for Washing
 
-* **Never Soak**: Unlike dried mushrooms, fresh mushrooms should **never be
+- **Never Soak**: Unlike dried mushrooms, fresh mushrooms should **never be
   submerged** or soaked in a bowl of water. Prolonged exposure allows water to
   penetrate the tissue, leading to a soggy texture and diluted flavor.
-* **Wash Just Before Cooking**: Do not wash mushrooms until you are ready to use
+- **Wash Just Before Cooking**: Do not wash mushrooms until you are ready to use
   them. Excess moisture accelerates spoilage, causing them to become slimy if
   stored after washing.
-* **Trim the Ends**: Before or after washing, trim the dry, woody ends of the
+- **Trim the Ends**: Before or after washing, trim the dry, woody ends of the
   stems where dirt is often trapped.
 
 In summary, a **quick rinse followed by immediate drying** is the most practical

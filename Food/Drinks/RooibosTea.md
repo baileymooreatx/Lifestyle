@@ -41,7 +41,7 @@ exclusively in this plant. This compound helps reduce oxidative stress and
 improves glucose metabolism. **Green rooibos** (unoxidized) contains up to **10
 times more aspalathin** than the more common red (oxidized) variety.
 
-The tea also provides significant amounts of **quercetin**, **luteolin**, and 
+The tea also provides significant amounts of **quercetin**, **luteolin**, and
 **orientin**. These flavonoids work synergistically to neutralize free radicals,
 reduce systemic inflammation, and support cellular health. Research suggests
 these antioxidants may offer protective benefits against chronic conditions such
@@ -54,7 +54,7 @@ serves as a dietary source of several essential minerals.
 
 Each cup provides measurable amounts of **calcium**, **manganese**,
 **magnesium**, and **iron**. These minerals are critical for maintaining bone
-density, supporting metabolic processes, and facilitating energy production. 
+density, supporting metabolic processes, and facilitating energy production.
 The presence of **fluoride** and **zinc** further contributes to dental health
 and immune function.
 
@@ -74,12 +74,12 @@ antioxidants **aspalathin** and **nothofagin**.
 Research indicates that rooibos reduces inflammation through several biological
 pathways.  
 
-* **Cytokine Reduction**: It significantly lowers the production of
+- **Cytokine Reduction**: It significantly lowers the production of
   pro-inflammatory markers such as **interleukin-6 (IL-6)**, **interleukin-1
   beta (IL-1β)**, and **tumor necrosis factor-alpha (TNF-α)**.
-* **Pathway Inhibition**: The tea inhibits the **NF-κB pathway**, a major
+- **Pathway Inhibition**: The tea inhibits the **NF-κB pathway**, a major
   regulator of the immune response that triggers inflammation when activated.
-* **Oxidative Stress Relief**: By neutralizing free radicals, it prevents the
+- **Oxidative Stress Relief**: By neutralizing free radicals, it prevents the
   oxidative stress that often initiates inflammatory cascades.
 
 ### Gut and Allergic Inflammation
@@ -87,10 +87,10 @@ pathways.
 Recent studies highlight specific benefits for digestive and allergic
 conditions.  
 
-* **Gut Health**: Fermented (red) rooibos has shown potent effects in protecting
+- **Gut Health**: Fermented (red) rooibos has shown potent effects in protecting
   the gut lining and reducing inflammation in intestinal cells, performing
   comparably to some steroid medications in lab models of colitis.
-* **Allergic Response**: Aspalathin inhibits mast cell activation, reducing the
+- **Allergic Response**: Aspalathin inhibits mast cell activation, reducing the
   release of histamine and other mediators responsible for allergic inflammation
   and conditions like atopic dermatitis.
 
@@ -98,10 +98,10 @@ conditions.
 
 While both varieties are anti-inflammatory, they act differently:
 
-* **Green Rooibos (Unfermented)**: Contains higher levels of **aspalathin**,
+- **Green Rooibos (Unfermented)**: Contains higher levels of **aspalathin**,
   making it particularly effective against oxidative stress and vascular
   inflammation.
-* **Red Rooibos (Fermented)**: Contains different polyphenols (such as
+- **Red Rooibos (Fermented)**: Contains different polyphenols (such as
   eriodictyol-glucosides) that may be more effective at soothing **gut
   inflammation** and strengthening the intestinal barrier.
 
@@ -151,18 +151,18 @@ pressure.
 The most significant interaction risk involves the **cytochrome P450 (CYP450)**
 enzyme system in the liver, which metabolizes many drugs.
 
-* **Mechanism**: Compounds in rooibos (such as quercetin and isovitexin) can
+- **Mechanism**: Compounds in rooibos (such as quercetin and isovitexin) can
   inhibit or induce specific CYP enzymes (notably **CYP3A4**, **CYP2C9**, and
   **CYP1A2**). This alters how quickly the body breaks down certain medications,
   potentially leading to toxic buildup or reduced effectiveness.
-* **Critical Medications**:
-    * **Immunosuppressants**: A documented case exists where rooibos consumption
-      reduced blood levels of **tacrolimus** (used in organ transplants),
-      leading to graft rejection. It may similarly affect **cyclosporine**.
-    * **Statins**: It may alter the metabolism of cholesterol-lowering drugs
-      like **atorvastatin**.
-    * **Chemotherapy**: Due to CYP450 modulation, it may interfere with the
-      efficacy of certain cancer treatments.
+- **Critical Medications**:
+  - **Immunosuppressants**: A documented case exists where rooibos consumption
+    reduced blood levels of **tacrolimus** (used in organ transplants),
+    leading to graft rejection. It may similarly affect **cyclosporine**.
+  - **Statins**: It may alter the metabolism of cholesterol-lowering drugs
+    like **atorvastatin**.
+  - **Chemotherapy**: Due to CYP450 modulation, it may interfere with the
+    efficacy of certain cancer treatments.
 
 ### Additive Physiological Effects
 
@@ -170,9 +170,9 @@ Rooibos has natural hypoglycemic (blood sugar lowering) and hypotensive (blood
 pressure lowering) properties, which can compound the effects of prescription
 drugs.
 
-* **Diabetes Medications**: When taken with insulin or oral hypoglycemics (e.g.,
+- **Diabetes Medications**: When taken with insulin or oral hypoglycemics (e.g.,
   hypoglycemia).
-* **Blood Pressure Medications**: It may enhance the effects of **ACE
+- **Blood Pressure Medications**: It may enhance the effects of **ACE
   inhibitors** and other antihypertensives, potentially causing blood pressure
   to fall dangerously low (hypotension).
 
@@ -181,20 +181,20 @@ drugs.
 Because rooibos exhibits mild **estrogenic activity** (acting like estrogen in
 the body), it may theoretically interfere with:
 
-* **Hormone Replacement Therapy (HRT)**.
-* **Breast Cancer Treatments**: Medications like **tamoxifen** or **anastrozole
+- **Hormone Replacement Therapy (HRT)**.
+- **Breast Cancer Treatments**: Medications like **tamoxifen** or **anastrozole
   ** (Arimidex) that rely on blocking or reducing estrogen could potentially be
   less effective, though clinical evidence is limited. Patients with
   hormone-sensitive cancers are often advised to exercise caution.
 
 ### Recommendations
 
-* **Consistency is Key**: If you drink rooibos regularly while on medication,
+- **Consistency is Key**: If you drink rooibos regularly while on medication,
   maintain a consistent daily amount rather than fluctuating, to help your
   doctor manage dosage.
-* **Timing**: Separating tea consumption from medication intake by at least 2–3
+- **Timing**: Separating tea consumption from medication intake by at least 2–3
   hours may reduce absorption issues, though it does not eliminate metabolic
   interactions.
-* **Consultation**: Always inform your healthcare provider if you consume large
+- **Consultation**: Always inform your healthcare provider if you consume large
   quantities of rooibos, especially if you are on drugs with a **narrow
   therapeutic index** (where small changes in blood level matter significantly).

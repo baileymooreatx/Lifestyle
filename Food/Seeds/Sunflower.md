@@ -62,16 +62,16 @@ and source.
 Raw sunflower seeds are particularly notable for their high concentrations of
 specific micronutrients.
 
-* **Vitamin E:** A potent antioxidant where one ounce provides approximately 37%
+- **Vitamin E:** A potent antioxidant where one ounce provides approximately 37%
   to 50% of the daily recommended intake. It protects cells from oxidative
   damage and supports skin health.
-* **Selenium:** Crucial for thyroid function and immune health, providing about
+- **Selenium:** Crucial for thyroid function and immune health, providing about
   40% of daily needs per ounce.
-* **Magnesium:** Essential for bone health, muscle function, and nerve
+- **Magnesium:** Essential for bone health, muscle function, and nerve
   regulation, offering about 28% of the daily value.
-* **B Vitamins:** Rich in thiamine (B1), niacin (B3), and B6, which are vital
+- **B Vitamins:** Rich in thiamine (B1), niacin (B3), and B6, which are vital
   for energy production and brain function.
-* **Other Minerals:** Significant sources of copper, manganese, phosphorus, and
+- **Other Minerals:** Significant sources of copper, manganese, phosphorus, and
   zinc.
 
 ## Heart and Metabolic Health
@@ -108,13 +108,13 @@ metabolism.
 While both forms are healthy, **raw sunflower seeds** generally offer a
 nutritional edge:
 
-* **Antioxidant Retention:** Roasting at high temperatures can reduce levels of
+- **Antioxidant Retention:** Roasting at high temperatures can reduce levels of
   vitamin E and phenolic antioxidants. Studies indicate raw seeds have higher
   total phenolic and flavonoid levels.
-* **Fat Integrity:** High heat during roasting can cause polyunsaturated fats to
+- **Fat Integrity:** High heat during roasting can cause polyunsaturated fats to
   oxidize, potentially forming harmful compounds. Raw seeds keep these healthy
   fats intact.
-* **Nutrient Bioavailability:** While roasting can break down phytates (
+- **Nutrient Bioavailability:** While roasting can break down phytates (
   improving mineral absorption slightly), the loss of sensitive vitamins and
   antioxidants in raw seeds is often considered a greater trade-off. However,
   raw seeds still provide highly bioavailable protein and fiber.
@@ -137,35 +137,35 @@ The best method depends on how quickly you plan to consume them.
 For immediate consumption, store raw seeds in an **airtight glass or ceramic
 container** in a cool, dark pantry.
 
-* **Temperature:** Keep between 59°F to 68°F (15°C to 20°C).
-* **Protection:** Ensure the container is opaque or kept in a cupboard away from
+- **Temperature:** Keep between 59°F to 68°F (15°C to 20°C).
+- **Protection:** Ensure the container is opaque or kept in a cupboard away from
   direct sunlight and heat sources like stoves.
-* **Note:** Shelled (hulled) seeds are more vulnerable to oxidation than
+- **Note:** Shelled (hulled) seeds are more vulnerable to oxidation than
   unshelled seeds and may spoil faster at room temperature.
 
 ### Long-Term (6 Months to 1+ Year)
 
-For maximum nutrient retention, especially for shelled raw seeds, **refrigeration 
+For maximum nutrient retention, especially for shelled raw seeds, **refrigeration
 or freezing** is superior.
 
-* **Refrigeration:** Extends freshness to 6 to 12 months. The consistent cold
+- **Refrigeration:** Extends freshness to 6 to 12 months. The consistent cold
   (below 40°F/4°C) significantly slows the oxidation of healthy fats.
-* **Freezing:** Preserves nutrients for up to **12 months or longer**. Freezing
+- **Freezing:** Preserves nutrients for up to **12 months or longer**. Freezing
   effectively halts the rancidity process, keeping vitamin E and phenolic
   antioxidants intact better than room temperature storage.
-* **Container Choice:** Use airtight, moisture-proof containers. Glass or
+- **Container Choice:** Use airtight, moisture-proof containers. Glass or
   ceramic is preferred over plastic, as seeds can absorb chemical odors and
   potential leachates from plastic over time.
 
 ## Critical Handling Tips
 
-* **Prevent Condensation:** When removing seeds from the freezer or fridge,
+- **Prevent Condensation:** When removing seeds from the freezer or fridge,
   allow the sealed container to reach **room temperature before opening**. This
   prevents warm, moist air from entering the cold container and condensing on
   the seeds, which can lead to mold growth and nutrient degradation.
-* **Avoid Light:** Ultraviolet (UV) light degrades oils and vitamins. If using
+- **Avoid Light:** Ultraviolet (UV) light degrades oils and vitamins. If using
   clear containers, store them in dark places.
-* **Check for Spoilage:** Discard seeds immediately if they develop a bitter,
+- **Check for Spoilage:** Discard seeds immediately if they develop a bitter,
   waxy, or paint-like smell, indicating the fats have oxidized (gone rancid).
 
 ## My Preferred Brand

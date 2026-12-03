@@ -85,7 +85,7 @@ Eggs are rich in micronutrients, with the yolk containing the vast majority of
 vitamins and minerals.
 
 - **[Choline](../../Supplements/Choline.md):** A single egg provides roughly
-  **147 mg** (about 27% of the daily adequate intake), which is crucial for 
+  **147 mg** (about 27% of the daily adequate intake), which is crucial for
   brain health and cell membrane function.
 - **B Vitamins:** Eggs are packed with B vitamins, particularly **vitamin B12**,
   riboflavin (B2), and folate. One egg offers about **0.45 mcg**
@@ -211,7 +211,7 @@ research has shifted this perspective.
 - **Heart Disease Risk:** For the majority of healthy people, moderate egg
   consumption (up to seven eggs per week) does not increase the risk of heart
   disease. The nutrient profile, including omega-3 fatty acids (in enriched
-  eggs) and [choline](../../Supplements/Choline.md), may actually support heart 
+  eggs) and [choline](../../Supplements/Choline.md), may actually support heart
   health by lowering triglycerides and reducing inflammation.
 - **Preparation Matters:** The health impact can depend on preparation; boiling
   or poaching is healthier than frying in saturated fats or serving with
@@ -361,7 +361,7 @@ The buoyancy of an egg is determined by the size of its internal **air cell**.
 
 ### Safety vs. Freshness
 
-It is crucial to distinguish between an egg that is **stale** and one that is 
+It is crucial to distinguish between an egg that is **stale** and one that is
 **spoiled**.
 
 - **Not a Guarantee of Spoilage:** A floating egg is definitely past its prime,

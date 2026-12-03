@@ -1,6 +1,6 @@
 # FDA Daily Values
 
-The FDA's Daily Values (DVs) for a 2,000-calorie diet which are the reference 
+The FDA's Daily Values (DVs) for a 2,000-calorie diet which are the reference
 amounts used to calculate the %DV on U.S. Nutrition Facts labels
 
 | **Nutrient**       | **Daily Value** |

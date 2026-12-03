@@ -31,7 +31,7 @@
 **Blackstrap molasses** is a nutrient-dense byproduct of sugarcane refining,
 distinguished from regular sugar by its high concentration of vitamins and
 minerals. Unlike refined sugar, which offers empty calories, blackstrap molasses
-provides significant amounts of **iron**, **calcium**, **magnesium**, and 
+provides significant amounts of **iron**, **calcium**, **magnesium**, and
 **potassium**.
 
 ## Nutrition Profile  
@@ -63,8 +63,8 @@ calcium is slightly higher, and potassium ranges wider by brand.
 
 ### Unsulfured Keynotes
 
-- **Iron** is the headline mineral, ranging from 3.6 to 4.8 mg depending on 
-  brand. Brer Rabbit lists 4.8 mg / 25% DV; Plantation and Golden Barrel 
+- **Iron** is the headline mineral, ranging from 3.6 to 4.8 mg depending on
+  brand. Brer Rabbit lists 4.8 mg / 25% DV; Plantation and Golden Barrel
   list ~3 to 3.6 mg / 20%.
 - **No sulfur dioxide** — the absence of SO₂ means iron is not partially bound,
   which is why unsulfured brands tend to show the higher end of the iron range.
@@ -92,10 +92,10 @@ single tablespoon typically provides:
   creation.
 - **Other Minerals**: Contains smaller amounts of manganese, copper, and
   selenium.
-- **Vitamins**: Provides modest amounts of **Vitamin B6** (approx. 8% DV), 
-  which 
+- **Vitamins**: Provides modest amounts of **Vitamin B6** (approx. 8% DV),
+  which
   helps combat fatigue and supports brain function.  
-- **Antioxidants**: Rich in antioxidants like phenolic acids and flavonoids. 
+- **Antioxidants**: Rich in antioxidants like phenolic acids and flavonoids.
 
 ## Sulfured vs. Unsulfured
 
@@ -180,7 +180,7 @@ oxidative stress, which are key factors in preventing heart disease.
 
 ## Dietary Considerations
 
-While nutritionally superior to white sugar, blackstrap molasses has a 
+While nutritionally superior to white sugar, blackstrap molasses has a
 **moderate glycemic index of roughly 55**. It should be consumed in moderation,
 particularly by individuals managing blood sugar levels, as it is still a
 concentrated source of sugar. Its strong, bittersweet flavor means it is often
@@ -211,11 +211,11 @@ acid**, a standard iron supplement.
 
 While beneficial, there are important precautions. Individuals with
 **hemochromatosis** (a condition causing iron overload) should avoid blackstrap
-molasses due to its high iron content. 
+molasses due to its high iron content.
 
-Diabetics should monitor their intake carefully as it still contains significant 
-sugar (approx. 12g per tablespoon). Overconsumption can lead to digestive issues 
-such as **loose stools**, diarrhea, or abdominal cramping due to its laxative 
+Diabetics should monitor their intake carefully as it still contains significant
+sugar (approx. 12g per tablespoon). Overconsumption can lead to digestive issues
+such as **loose stools**, diarrhea, or abdominal cramping due to its laxative
 effect.
 
 ## Storage
@@ -227,10 +227,10 @@ can degrade its vitamins and minerals over time.
 ### Cool, Dark, and Dry Environment  
 
 The best place to store molasses is in a **cool, dark pantry** or cupboard,
-ideally between **50 to 70°F (10 to 21°C)**. Heat and direct sunlight can 
-accelerate the degradation of sensitive nutrients like **Vitamin B6** and 
-antioxidants. Humidity is also a major enemy; because molasses is hygroscopic 
-(absorbs moisture), storing it in a damp area can lead to mold growth and 
+ideally between **50 to 70°F (10 to 21°C)**. Heat and direct sunlight can
+accelerate the degradation of sensitive nutrients like **Vitamin B6** and
+antioxidants. Humidity is also a major enemy; because molasses is hygroscopic
+(absorbs moisture), storing it in a damp area can lead to mold growth and
 spoilage.
 
 ### Airtight Sealing  

@@ -23,22 +23,22 @@ mg**.
 
 ## Highest Potassium Sources by Category
 
-| Food Item                                  | Serving Size | Potassium (mg) | % Daily Value |
-|:-------------------------------------------|:-------------|:---------------|:--------------|
-| **Beet Greens** (cooked)                   | 1 cup        | 1,309 mg       | 28%           |
-| **Potato** (baked, with skin)              | 1 medium     | 926–952 mg     | 20%           |
-| **Yam** (cooked)                           | 1 cup        | 911 mg         | 19%           |
-| **Acorn Squash** (cooked)                  | 1 cup        | 896 mg         | 19%           |
-| **Swiss Chard** (cooked)                   | 1 cup        | 961 mg         | 20%           |
-| **Spinach** (cooked)                       | 1 cup        | 840 mg         | 18%           |
-| **Dried Apricots**                         | ½ cup        | 755 mg         | 16%           |
-| **[Lentils](Pulses/Lentil.md)** (cooked) | 1 cup        | 731 mg         | 16%           |
-| **White Beans**                            | 1 cup        | 1,000+ mg      | ~21%          |
-| **Avocado**                                | 1 whole      | 975 mg         | 21%           |
-| **[Salmon](Protein/Salmon.md)** (cooked) | 3 oz         | 326 to 535 mg  | 7–11%         |
-| **Chicken Breast** (grilled)               | 3 oz         | 332 mg         | 7%            |
-| **Milk** (low-fat)                         | 1 cup        | 366 mg         | 8%            |
-| **Banana** (medium)                        | 1 fruit      | 422 mg         | 9%            |
+| Food Item                                     | Serving Size | Potassium (mg) | % Daily Value |
+|:----------------------------------------------|:-------------|:---------------|:--------------|
+| **Beet Greens** (cooked)                      | 1 cup        | 1,309 mg       | 28%           |
+| **Potato** (baked, with skin)                 | 1 medium     | 926–952 mg     | 20%           |
+| **Yam** (cooked)                              | 1 cup        | 911 mg         | 19%           |
+| **Acorn Squash** (cooked)                     | 1 cup        | 896 mg         | 19%           |
+| **Swiss Chard** (cooked)                      | 1 cup        | 961 mg         | 20%           |
+| **[Spinach](Vegetables/Spinach.md)** (cooked) | 1 cup        | 840 mg         | 18%           |
+| **Dried Apricots**                            | ½ cup        | 755 mg         | 16%           |
+| **[Lentils](Pulses/Lentil.md)** (cooked)      | 1 cup        | 731 mg         | 16%           |
+| **White Beans**                               | 1 cup        | 1,000+ mg      | ~21%          |
+| **[Avocado](Vegetables/Avocado.md)**          | 1 whole      | 975 mg         | 21%           |
+| **[Salmon](Protein/Salmon.md)** (cooked)      | 3 oz         | 326 to 535 mg  | 7–11%         |
+| **Chicken Breast** (grilled)                  | 3 oz         | 332 mg         | 7%            |
+| **Milk** (low-fat)                            | 1 cup        | 366 mg         | 8%            |
+| **Banana** (medium)                           | 1 fruit      | 422 mg         | 9%            |
 
 ## Key Food Groups
 

@@ -228,4 +228,4 @@ Even with perfect storage, coffee degrades over time:
 
 ## My Preferred Brand  
 
-[Ruta Maya Organic Coffee Medium Roast](https://www.amazon.com/Coffee-Medium-Roast-Whole-Original/)
+[Ruta Maya Organic Coffee Medium Roast](https://www.amazon.com/Coffee-Medium-Roast-Whole-Original/dp/B076PTTZ4N/)

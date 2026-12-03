@@ -51,7 +51,6 @@
       - [Systemic (plasma) butyrate](#systemic-plasma-butyrate)
       - [Key modifiers of the timeline](#key-modifiers-of-the-timeline)
       - [Practical summary](#practical-summary)
-  - [Questions](#questions)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

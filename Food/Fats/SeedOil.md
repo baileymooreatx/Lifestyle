@@ -265,7 +265,7 @@ that is largely independent of seed oil industry funding. The conflict of
 interest is a valid governance criticism, but it doesn't automatically
 invalidate the findings.
 
-## Summaryß
+## Summary  
 
 - **You don't need to avoid seed oils.** They're a source of essential fatty
   acids and, in RCTs, improve cholesterol profiles compared to saturated fats.

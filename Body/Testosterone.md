@@ -5,7 +5,7 @@
 - [Top Testosterone-Boosting Foods](#top-testosterone-boosting-foods)
     - [1. Oysters](#1-oysters)
     - [2. Eggs](#2-eggs)
-    - [3. Fatty Fish (Salmon, Tuna, Mackerel)](#3-fatty-fish-salmon-tuna-mackerel)
+    - [3. Fatty Fish](#3-fatty-fish)
     - [4. Spinach and Dark Leafy Greens](#4-spinach-and-dark-leafy-greens)
     - [5. Pomegranate](#5-pomegranate)
     - [6. Garlic and Onions](#6-garlic-and-onions)

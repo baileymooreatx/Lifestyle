@@ -2,7 +2,7 @@
 /.pymarkdown
 /.venv/
 /AGENTS.md
-/binary/
+/binary/*
 /Lifestyle.iml
 /requirements-dev.txt
 /scripts/

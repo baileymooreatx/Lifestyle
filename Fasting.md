@@ -82,7 +82,7 @@ Meals should be about four hours apart with **no snacking** in between.
   * [Coffee](Food/Drinks/Coffee.md)
   * Green tea
   * [Berberine](./Supplements/Berberine.md)
-  * Ashwaganda
+  * [Ashwagandha](Supplements/Ashwagandha.md)
   * [Ginger](Food/Spices/Ginger.md)
   * Some [mushrooms](Food/Vegetables/Mushroom.md)  
 

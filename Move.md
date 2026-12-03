@@ -15,7 +15,7 @@
 
 # Move!
 
-Get up to walk around at least once per hour. The consequences of sitting 
+Get up to [walk](Walk.md) around at least once per hour. The consequences of sitting 
 for long periods of time are detailed here.
 
 ## Cardiovascular Risks

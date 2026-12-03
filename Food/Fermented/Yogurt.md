@@ -65,7 +65,7 @@ mandatory starter species.
 ## Lactobacillis reuteri  
 Dr. Davis' [instructions](https://web.archive.org/web/20251214180108/https://drdavisinfinitehealth.com/2019/07/how-to-make-l-reuteri-yogurt-step-by-step/)  
 YouTube [video](https://www.youtube.com/watch?v=aHfqE_zLPxE)   
-[PDF Instructions](.binary/EricBerg-L-Reuteri-Yogurt-Recipe.pdf)  
+[PDF Instructions](../../binary/EricBerg-L-Reuteri-Yogurt-Recipe.pdf)  
 Starter microbes [BioGaia Gastrus Probiotic Capsules](https://www.amazon.com/dp/B0FDX7DYP2)
 
 ### Nutritional Profile (Estimated)

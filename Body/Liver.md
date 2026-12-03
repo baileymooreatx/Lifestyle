@@ -231,7 +231,7 @@ just days or weeks.
   accumulation and increases the risk of disease progression, including fibrosis 
   and cancer.
 - **Coffee Consumption:** There is some evidence suggesting
-  [coffee](./Drinks/Coffee) may have a **protective effect** against liver
+  [coffee](../Food/Drinks/Coffee.md) may have a **protective effect** against liver
   fibrosis, though it is based on observational data.
 
 ### Supplements

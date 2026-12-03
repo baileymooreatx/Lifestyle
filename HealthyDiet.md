@@ -79,7 +79,7 @@
    Avoid grazing throughout the day to keep insulin levels low, aiming for three
    distinct meals daily.
 6. Eat in the right order to prevent insulin spikes.
-   Drink apple cider vinegar and water before 20 minutes before each meal. 
+   Drink [apple cider vinegar](Food/Fermented/AppleCiderVinegar.md) and water before 20 minutes before each meal. 
    Consider adding [inulin](./Supplements/Inulin.md) to increase fiber.   
    1. [Fiber Firewall](https://www.youtube.com/watch?v=JdZBQWRBSpg&list=WL&index=11&t=799s)  
       Eat salad or vegetables first.
@@ -261,7 +261,7 @@ Drink 1 hour before bed, blended for best results.
 * Polyphenol rich foods
   * Berries
   * Pomegranate
-  * Dark chocolate (85% [cacao](Food/Protein/Cacao.md) or more)
+  * Dark chocolate (85% [cacao](Food/OtherFoods/Cacao.md) or more)
 * [Avocados](Food/Vegetables/Avocado.md)  
 
 See [Superfood](Food/Superfood.md).

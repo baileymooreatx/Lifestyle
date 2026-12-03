@@ -30,8 +30,9 @@ In the context of immunology, the lumen matters.
   [commensals](CommensalBacteria.md) and prevent their adhesion to or 
   translocation across the epithelium.
 - When barrier integrity fails ("leaky gut"), luminal contents (bacteria, PAMPs)
-  cross into the lamina propria and trigger inflammation — a key mechanism in 
-  Inflammatory Bowel Disease (IBD) and the dysbiosis-driven autoimmunity 
+  cross into the [lamina propria](ImmuneSystem/LaminaPropria.md) and trigger 
+  inflammation — a key mechanism in Inflammatory Bowel Disease (IBD) and the 
+  dysbiosis-driven autoimmunity 
 
 In short, the lumen is the "outside" of the body that happens to be
 topologically *inside* the intestinal tube. The immune system must treat it as

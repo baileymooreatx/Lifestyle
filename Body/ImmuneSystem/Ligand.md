@@ -37,7 +37,7 @@ The term appears throughout the immunology we've covered:
 | **NOD1**     | Tri-DAP (peptidoglycan fragment)                          |
 | **NOD2**     | MDP (peptidoglycan fragment)                              |
 | **Dectin-1** | β-1,3-glucan (fungal cell wall)                           |
-| **cGAS**     | [Cytosolic](./Cystol.md) dsDNA                            |
+| **cGAS**     | [Cytosolic](./Cytosol.md) dsDNA                            |
 | **BCR**      | Native antigen (protein, polysaccharide, lipid)           |
 | **TCR**      | Peptide + MHC (the combined pMHC complex is the "ligand") |
 | **PD-1**     | PD-L1 (the tumor's "brake" ligand)                        |

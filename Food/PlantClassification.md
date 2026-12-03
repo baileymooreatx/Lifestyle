@@ -103,7 +103,7 @@ differ by the **plant part** used and the **plant type**.
 
 | Category      | Botanical Origin      | Primary Plant Part            | Typical State | Examples                                                                         |
 |:--------------|:----------------------|:------------------------------|:--------------|:---------------------------------------------------------------------------------|
-| **Fruit**     | Mature Ovary          | Seed-bearing structure        | Fresh/Cooked  | [Apple](Fruits/Apple.md), [Tomato](Food/Fruits/Tomato.md), Cucumber               |
+| **Fruit**     | Mature Ovary          | Seed-bearing structure        | Fresh/Cooked  | [Apple](Fruits/Apple.md), [Tomato](Vegetables/Tomato.md), Cucumber               |
 | **Vegetable** | Various               | Roots, Stems, Leaves, Flowers | Fresh/Cooked  | Carrot, [Spinach](Vegetables/Spinach.md), [Broccoli](Vegetables/Broccoli.md) |
 | **Legume**    | Fabaceae Family       | Pod (fruit) & Seeds           | Cooked/Dried  | Beans, Peas, [Lentils](Pulses/Lentil.md)                                       |
 | **Herb**      | Herbaceous Plants     | Leaves                        | Fresh/Dried   | Basil, Mint, [Parsley](Herbs/Parsley.md)                                       |
